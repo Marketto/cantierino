@@ -50,7 +50,8 @@
       "dopo": {
         "altezza": 860,
         "html": "<header class=\"bar\"><span class=\"momo s\">M</span><h1 class=\"title\">Collega GitHub</h1><nav class=\"tools\"><button class=\"icon-btn\" aria-label=\"Aiuto\"><i class=\"ic ic-help\" aria-hidden=\"true\"></i></button></nav></header><main><p class=\"k center\">Passo 3 di 5</p><div class=\"steps\" aria-hidden=\"true\"><i></i><i></i><i class=\"on\"></i><i></i><i></i></div>\n<div class=\"hi\"><span class=\"momo m\">Momiji</span><p class=\"bubble\">Ora creiamo la chiave per leggere i tuoi progetti. Ci vuole un minuto!</p></div>\n<section class=\"card\"><h2>Crea il token su GitHub</h2><p class=\"muted\">Un token «fine-grained», uno per ogni proprietario (tu e ogni organizzazione).</p><p class=\"k\">Permessi da scegliere:</p>\n<ul class=\"perm\"><li>Metadata, Contents, Pull requests: <b>sola lettura</b></li><li>Issues: <b>lettura e scrittura</b> (serve per inviare le decisioni: vedi la proposta D)</li></ul><p class=\"note\">I repo da includere si scelgono su GitHub: nome, scadenza e permessi sono già compilati.</p>\n<div class=\"btns\"><a class=\"btn\" href=\"#\" target=\"_blank\" rel=\"noopener\"><i class=\"ic ic-share\" aria-hidden=\"true\"></i>Apri GitHub</a></div></section>\n<section class=\"card\"><label class=\"lab\" for=\"t\">Incolla qui il token</label><div class=\"pinrow\"><input class=\"inp\" id=\"t\" type=\"password\" value=\"github_pat_11A\" autocomplete=\"off\" spellcheck=\"false\" autocapitalize=\"off\"><button class=\"btn soft\" aria-label=\"Mostra il token\"><i class=\"ic ic-eye\" aria-hidden=\"true\"></i></button></div>\n<p class=\"k\"><i class=\"ic ic-check\" aria-hidden=\"true\"></i> Valido: vede <b>12 repo di Marketto</b></p><p class=\"note\">Hai anche repo di Tea-And-Thunder? Dopo questo passo aggiungi il loro token.</p><div class=\"btns\"><button class=\"btn soft\">Indietro</button><button class=\"btn\">Avanti</button></div></section></main>"
-      }
+      },
+      "esito": "si"
     },
     {
       "id": "A2",
@@ -74,7 +75,8 @@
       "dopo": {
         "altezza": 1000,
         "html": "<header class=\"bar\"><span class=\"momo s\">M</span><h1 class=\"title\">Collega GitHub</h1><nav class=\"tools\"><button class=\"icon-btn\" aria-label=\"Aiuto\"><i class=\"ic ic-help\" aria-hidden=\"true\"></i></button></nav></header><main><div class=\"hi\"><span class=\"momo m\">Momiji</span><p class=\"bubble\">Tre cose e siamo pronti.</p></div>\n<section class=\"card\"><h2><span class=\"num\">1</span>Token GitHub</h2><p class=\"k\">Uno per proprietario. <a href=\"#\">Come si crea?</a></p>\n<div class=\"own\"><span><b>Marketto</b><span class=\"k\">scade tra 89 giorni</span></span><span class=\"sig\"><i class=\"ic ic-check\" aria-hidden=\"true\"></i>valido · 12 repo</span></div><div class=\"own warnrow\"><span><b><i class=\"ic ic-info\" aria-hidden=\"true\"></i> Manca il token di Tea-And-Thunder</b><span class=\"k\">2 progetti sono suoi</span></span></div>\n<div class=\"btns start\"><button class=\"btn soft\"><i class=\"ic ic-plus\" aria-hidden=\"true\"></i>Aggiungi un proprietario</button></div></section>\n<section class=\"card\"><h2><span class=\"num\">2</span>PIN</h2><p class=\"k\">Da 6 a 12 cifre: cifra il token su questo dispositivo.</p>\n<label class=\"lab\" for=\"p1\">PIN</label><input class=\"inp\" id=\"p1\" type=\"password\" inputmode=\"numeric\" autocomplete=\"new-password\" aria-describedby=\"pinNote\"><label class=\"lab\" for=\"p2\">Ripeti il PIN</label><input class=\"inp\" id=\"p2\" type=\"password\" inputmode=\"numeric\" autocomplete=\"new-password\"><p class=\"note\" id=\"pinNote\">Meglio 8 cifre o più. Il PIN protegge da chi prende in mano il telefono, non da un furto dei dati del browser: usa token con scadenza breve.</p></section>\n<section class=\"card\"><h2><span class=\"num\">3</span>Dati dei progetti</h2><label class=\"lab\" for=\"r\">Repo privato con i dati</label><select id=\"r\" class=\"inp\"><option>Marketto/project-hub</option></select>\n<label class=\"lab\" for=\"f\">File</label><input class=\"inp\" id=\"f\" value=\"config/hub.json\"><p class=\"k\">Oppure <a href=\"#\">solo le statistiche dei repo</a>, senza file dati: poi scegli quali repo seguire.</p></section>\n<div class=\"btns\"><button class=\"btn block\">Collega</button></div></main>"
-      }
+      },
+      "esito": "scarta"
     },
     {
       "id": "B1",
@@ -98,7 +100,8 @@
       "dopo": {
         "altezza": 760,
         "html": "<header class=\"bar\"><span class=\"momo s\">M</span><h1 class=\"title\">Cantierino</h1></header><main class=\"center\"><div class=\"hero\"><span class=\"momo l\">Momiji</span><p class=\"bubble\">Bentornato! Inserisci il PIN.</p></div>\n<form><div class=\"dots\" aria-live=\"polite\"><i class=\"f\"></i><i class=\"f\"></i><i class=\"f\"></i><span class=\"sr\">3 cifre inserite</span></div>\n<div class=\"keypad\"><button type=\"button\" class=\"key\">1</button><button type=\"button\" class=\"key\">2</button><button type=\"button\" class=\"key\">3</button><button type=\"button\" class=\"key\">4</button><button type=\"button\" class=\"key\">5</button><button type=\"button\" class=\"key\">6</button><button type=\"button\" class=\"key\">7</button><button type=\"button\" class=\"key\">8</button><button type=\"button\" class=\"key\">9</button><button type=\"button\" class=\"key g\" aria-label=\"Sblocca con passkey\"><i class=\"ic ic-flag\" aria-hidden=\"true\"></i><br>Passkey</button><button type=\"button\" class=\"key\">0</button><button type=\"button\" class=\"key g\" aria-label=\"Cancella l'ultima cifra\">⌫</button></div>\n<button class=\"btn okbtn\">Sblocca</button></form><p class=\"err\" role=\"alert\">PIN errato: riprova.</p><button class=\"link\">Ho dimenticato il PIN</button><p class=\"note\">Porta a «Dimentica tutto»: poi reincolli il token.</p></main>"
-      }
+      },
+      "esito": "scarta"
     },
     {
       "id": "B2",
@@ -122,7 +125,8 @@
       "dopo": {
         "altezza": 760,
         "html": "<header class=\"bar\"><span class=\"momo s\">M</span><h1 class=\"title\">Cantierino</h1></header><main><div class=\"hero\"><span class=\"momo l\">Momiji</span><p class=\"bubble\">Bentornato!</p></div>\n<section class=\"card center\"><h2>Sblocca Cantierino</h2><p class=\"muted\">Il token GitHub è cifrato su questo dispositivo.</p>\n<button class=\"btn block\"><i class=\"ic ic-flag\" aria-hidden=\"true\"></i>Sblocca con impronta o volto</button><p class=\"note\">Compare solo se il browser supporta la passkey.</p><p class=\"k mt\">oppure</p>\n<form><label class=\"lab\" for=\"pin\">PIN</label><div class=\"pinrow\"><input class=\"inp\" id=\"pin\" type=\"password\" inputmode=\"numeric\" pattern=\"[0-9]*\" autocomplete=\"current-password\" enterkeyhint=\"done\" aria-describedby=\"pinErr\"><button class=\"btn soft\">Sblocca</button></div><p class=\"err\" id=\"pinErr\" role=\"alert\">PIN errato: riprova.</p></form>\n<button class=\"link\">Ho dimenticato il PIN</button><p class=\"note\">Porta a «Dimentica tutto»: poi reincolli il token.</p></section></main>"
-      }
+      },
+      "esito": "si"
     },
     {
       "id": "C1",
@@ -145,7 +149,8 @@
       "dopo": {
         "altezza": 920,
         "html": "<div class=\"sheetbox\"><div class=\"sheet-head\"><h2>Impostazioni</h2><button class=\"icon-btn\" aria-label=\"Chiudi\"><i class=\"ic ic-close\" aria-hidden=\"true\"></i></button></div><fieldset class=\"field\"><legend>GitHub</legend><div class=\"own\"><span><b>Marketto</b><span class=\"k\">scade tra 89 giorni</span></span><button class=\"btn soft\" aria-label=\"Rinnova il token di Marketto\">Rinnova</button></div><div class=\"own\"><span><b>Tea-And-Thunder</b><span class=\"sig w\"><i class=\"ic ic-info\" aria-hidden=\"true\"></i>scade tra 6 giorni</span></span><button class=\"btn\" aria-label=\"Rinnova il token di Tea-And-Thunder\">Rinnova</button></div>\n<div class=\"own warnrow\"><span><b><i class=\"ic ic-info\" aria-hidden=\"true\"></i> 2 repo non raggiungibili</b><span class=\"k\">il token di Marketto non li vede</span></span><button class=\"btn soft\">Correggi</button></div><button class=\"btn soft js\"><i class=\"ic ic-plus\" aria-hidden=\"true\"></i>Aggiungi un proprietario</button><p class=\"k\">Dati: Marketto/project-hub · config/hub.json</p>\n<p class=\"k\">Chiamate rimaste quest'ora: 4.990 su 5.000</p><div class=\"meter\" aria-hidden=\"true\"><i class=\"w99\"></i></div>\n<div class=\"btns start\"><button class=\"btn soft\">Cambia PIN</button><button class=\"btn soft\">Blocca ora</button></div></fieldset><label class=\"field\"><span>Lingua</span><select><option>Italiano</option></select></label><fieldset class=\"field\"><legend>Tema</legend><p class=\"k\">(come oggi)</p></fieldset>\n<button class=\"btn danger js\"><i class=\"ic ic-trash\" aria-hidden=\"true\"></i>Dimentica tutto</button></div>"
-      }
+      },
+      "esito": "scarta"
     },
     {
       "id": "C2",
@@ -169,7 +174,8 @@
       "dopo": {
         "altezza": 1120,
         "html": "<div class=\"sheetbox\"><div class=\"sheet-head\"><h2>Impostazioni</h2><button class=\"icon-btn\" aria-label=\"Chiudi\"><i class=\"ic ic-close\" aria-hidden=\"true\"></i></button></div><button class=\"rowlink\"><span><i class=\"ic ic-cloud\" aria-hidden=\"true\"></i> GitHub <span class=\"k\">collegato · 2 proprietari</span></span><span aria-hidden=\"true\">›</span></button><label class=\"field\"><span>Lingua</span><select><option>Italiano</option></select></label><fieldset class=\"field\"><legend>Tema</legend><p class=\"k\">(come oggi)</p></fieldset></div>\n<div class=\"sheetbox\"><div class=\"sheet-head\"><button class=\"icon-btn\" aria-label=\"Indietro\">‹</button><h2 class=\"grow\">GitHub</h2></div>\n<section class=\"card\"><p class=\"ml0\"><b><i class=\"ic ic-check\" aria-hidden=\"true\"></i> Collegato</b> · aggiornato alle 16:42</p><p class=\"k\">4.990 chiamate rimaste su 5.000</p></section>\n<div class=\"own\"><span><b>Marketto</b><span class=\"k\">scade tra 89 giorni</span></span><button class=\"btn soft\" aria-label=\"Rinnova il token di Marketto\">Rinnova</button></div><div class=\"own\"><span><b>Tea-And-Thunder</b><span class=\"sig w\"><i class=\"ic ic-info\" aria-hidden=\"true\"></i>scade tra 6 giorni</span></span><button class=\"btn\" aria-label=\"Rinnova il token di Tea-And-Thunder\">Rinnova</button></div><div class=\"own warnrow\"><span><b><i class=\"ic ic-info\" aria-hidden=\"true\"></i> 2 repo non raggiungibili</b><span class=\"k\">il token di Marketto non li vede</span></span><button class=\"btn soft\">Correggi</button></div><p class=\"k\">Dati: Marketto/project-hub · config/hub.json <a href=\"#\">Cambia</a></p>\n<div class=\"btns start\"><button class=\"btn soft\">Cambia PIN</button><button class=\"btn soft\">Blocca ora</button></div>\n<button class=\"btn danger js\"><i class=\"ic ic-trash\" aria-hidden=\"true\"></i>Dimentica tutto</button></div>"
-      }
+      },
+      "esito": "si"
     },
     {
       "id": "D1",
@@ -192,7 +198,8 @@
       "dispositivo": "phone",
       "dopo": {
         "testo": "Primo avvio: «Token di lettura (Marketto)», «Token di lettura (Tea-And-Thunder)», poi «Token per inviare le decisioni (Marketto/project-hub)». Le impostazioni li mostrano in due gruppi: Lettura e Decisioni."
-      }
+      },
+      "esito": "scarta"
     },
     {
       "id": "D2",
@@ -215,7 +222,8 @@
       "dispositivo": "phone",
       "dopo": {
         "testo": "Passo del token: «Issues: lettura e scrittura su tutti i repo scelti (serve per inviare le decisioni)». Nessun token aggiuntivo."
-      }
+      },
+      "esito": "si"
     }
   ]
 }

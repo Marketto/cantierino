@@ -9,9 +9,10 @@ Scelte del proprietario (2026-11-30): mascotte Momiji (panda rosso), musica con 
 ## CONN — Collegamento a GitHub
 - R-CONN-01 (R20) La PWA chiama direttamente api.github.com (CORS) con un token fine-grained dell'utente. Nessun server.
   - Permessi in lettura: Metadata, Contents, Issues, Pull requests.
-  - Permesso in scrittura: solo Issues sul repo dati.
+  - Permesso in scrittura: Issues, su tutti i repo del token (un token fine-grained ha gli stessi permessi su tutti i repo che include). L'app scrive solo nel repo dati; il passo del token lo dice chiaramente (proposta 2026-11-30, D2).
 - R-CONN-02 (R14, R20) Il token resta solo sul dispositivo, cifrato (R-SEC-03). Non finisce mai in URL, log, export o cache del service worker.
 - R-CONN-03 Si possono collegare più token, uno per proprietario (utente e organizzazioni): un token fine-grained vale per un solo proprietario.
+- R-CONN-05 (proposta A1) Primo avvio a passi: crea il token (link a GitHub con nome, scadenza e permessi già compilati), incollalo e verificalo (proprietario e repo visibili), «aggiungi un altro proprietario», PIN, repo e file dati oppure «solo statistiche» con i repo da seguire, passkey facoltativa.
 - R-CONN-04 Quando il token sta per scadere o viene rifiutato (401/403) compare un avviso con il passo guidato per rinnovarlo.
 
 ## DATI — Dati dei progetti
@@ -53,7 +54,9 @@ Scelte del proprietario (2026-11-30): mascotte Momiji (panda rosso), musica con 
 ## SEC — Sicurezza
 - R-SEC-01 (R20) Content Security Policy con `connect-src` limitato ad api.github.com. Il service worker non intercetta e non mette in cache le risposte dell'API. `privacy-check` verde.
 - R-SEC-02 «Dimentica tutto» cancella token, cache e impostazioni.
-- R-SEC-03 Token e cache sono cifrati con AES-GCM e una chiave derivata dal PIN (PBKDF2). Dove il browser lo supporta, sblocco con passkey (WebAuthn PRF). Il PIN si chiede a ogni apertura: le app su marketto.github.io condividono l'origine.
+- R-SEC-04 (proposta B2) Sblocco: pulsante «Sblocca con impronta o volto» se c'è la passkey, sotto il PIN (tastiera numerica). PIN errato → messaggio; dopo 5 errori attesa crescente. «Ho dimenticato il PIN» → «Dimentica tutto». Il PIN protegge dall'accesso al dispositivo, non da un furto dei dati del browser: l'app consiglia 8+ cifre e token a scadenza breve.
+- R-SEC-05 (proposta C2) Impostazioni → riga «GitHub › stato» → pagina con stato e chiamate rimaste, proprietari con scadenza e «Rinnova», repo non raggiungibili, token mancanti, repo dati, Cambia PIN, Blocca ora, Dimentica tutto.
+- R-SEC-03 Token, impostazioni e cache sono cifrati con AES-GCM e una chiave dati casuale, custodita due volte: cifrata con la chiave del PIN (PBKDF2) e, dove il browser lo supporta, con quella della passkey (WebAuthn PRF). Cambiare PIN non ricifra i dati. Il PIN si chiede a ogni apertura: le app su marketto.github.io condividono l'origine.
 
 ## TOUR — Wizard (R13)
 - R-TOUR-01 Passi del primo avvio:
