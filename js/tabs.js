@@ -38,5 +38,5 @@ export function setupTabs({ onChange } = {}) {
 export function setTodayBadge(n) {
   const b = document.getElementById("todayBadge"), sr = document.getElementById("todayBadgeSr");
   b.hidden = !n; b.textContent = n ? String(n) : "";
-  sr.textContent = n ? t("tabs.pending", { n }) : "";
+  sr.textContent = n ? ", " + t("tabs.pending", { n }) : "";
 }

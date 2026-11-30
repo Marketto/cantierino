@@ -40,10 +40,7 @@
       <div class="mascot" id="mascot" role="button" tabindex="0" data-i18n-aria="mascot.tap"></div>
       <p class="bubble" id="bubble" aria-live="polite"></p>
     </section>
-    <section class="card">
-      <h2 data-i18n="today.title"></h2>
-      <p class="muted" data-i18n="today.empty"></p>
-    </section>
+    <div class="view" id="todayBody"></div>
   </section>
   <section class="view" id="view-projects" role="tabpanel" aria-labelledby="tab-projects" hidden>
     <section class="card">
@@ -76,6 +73,7 @@
       <h2 id="settingsT" data-i18n="ui.settings"></h2>
       <button class="icon-btn" value="close" data-i18n-aria="ui.close"><i class="ic ic-close" aria-hidden="true"></i></button>
     </div>
+    <button type="button" class="rowlink" id="ghRow"><span><i class="ic ic-cloud" aria-hidden="true"></i> <span data-i18n="gh.title"></span> <span class="k" id="ghSummary"></span></span><span aria-hidden="true">›</span></button>
     <label class="field"><span data-i18n="ui.language"></span><select id="lang"></select></label>
     <fieldset class="field">
       <legend data-i18n="theme.title"></legend>
@@ -85,14 +83,6 @@
         <label><input type="radio" name="theme" value="dark"><span><i class="ic ic-moon" aria-hidden="true"></i><span data-i18n="theme.dark"></span></span></label>
         <label><input type="radio" name="theme" value="contrast"><span><i class="ic ic-contrast" aria-hidden="true"></i><span data-i18n="theme.contrast"></span></span></label>
         <label><input type="radio" name="theme" value="cb"><span><i class="ic ic-eye" aria-hidden="true"></i><span data-i18n="theme.cb"></span></span></label>
-      </div>
-    </fieldset>
-    <fieldset class="field">
-      <legend data-i18n="backup.title"></legend>
-      <div class="btns start">
-        <button class="btn soft" type="button" id="exportBtn"><i class="ic ic-install" aria-hidden="true"></i><span data-i18n="backup.export"></span></button>
-        <button class="btn soft" type="button" id="importBtn"><i class="ic ic-upload" aria-hidden="true"></i><span data-i18n="backup.import"></span></button>
-        <input type="file" id="importFile" accept="application/json,.json" hidden>
       </div>
     </fieldset>
     <label class="check" id="statsRow"><input type="checkbox" id="stats"><span data-i18n="usage.toggle"></span></label>

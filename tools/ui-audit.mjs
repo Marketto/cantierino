@@ -8,6 +8,7 @@ import { createServer } from "node:http";
 import { readFile, mkdir } from "node:fs/promises";
 import { join, extname, resolve, sep } from "node:path";
 import { createRequire } from "node:module";
+import { routeGitHub } from "./ui-fixtures.mjs";
 
 const ROOT = resolve(process.cwd());
 const AXE = await readFile(createRequire(import.meta.url).resolve("axe-core/axe.min.js"), "utf8");
@@ -48,6 +49,8 @@ const layout = () => {
   }
   for (let i = 0; i < scope.length; i++) for (let j = i + 1; j < scope.length; j++) {
     const a = scope[i].getBoundingClientRect(), b = scope[j].getBoundingClientRect();
+    // La barra delle schede è fissa in basso: il contenuto le scorre sotto per scelta, non è una sovrapposizione.
+    if (!!scope[i].closest(".tabbar") !== !!scope[j].closest(".tabbar")) continue;
     if (scope[i].contains(scope[j]) || scope[j].contains(scope[i]) || scope[i].closest("label") === scope[j].closest("label") && scope[i].closest("label")) continue;
     const ox = Math.min(a.right, b.right) - Math.max(a.left, b.left), oy = Math.min(a.bottom, b.bottom) - Math.max(a.top, b.top);
     if (ox > 2 && oy > 2) out.push(`sovrapposti: ${name(scope[i])} / ${name(scope[j])}`);
@@ -74,23 +77,35 @@ for (const run of RUNS) {
     if (!localStorage.getItem(`${id}:theme`)) localStorage.setItem(`${id}:theme`, th);
     if (lang && !localStorage.getItem(`${id}:lang`)) localStorage.setItem(`${id}:lang`, lang);
   }, [ID, run.theme, run.lang || ""]);
+  await routeGitHub(ctx); // GitHub finto: dati inventati, nessuna rete
   const page = await ctx.newPage();
   const errors = []; page.on("pageerror", e => errors.push(e.message));
   await page.goto(URL0); await page.waitForTimeout(600);
-  // Primo avvio: consenso (solo una volta per tema, a 390 px).
-  if (w === 390) {
-    if (await page.locator("dialog#gate[open]").count()) {
-      await audit(page, `consenso ${theme}@${w}`);
-      if (SHOTS) await page.screenshot({ path: `${SHOTS}/consenso-${theme}-${w}.png` });
-      await page.check("#gateOk"); await page.check("#gateDisc"); await page.click("#gateGo"); await page.waitForTimeout(400);
-    }
+  const shot = async name => { if (SHOTS) await page.screenshot({ path: `${SHOTS}/${name}-${theme}-${w}.png` }); };
+  const full = w === 390; // i passi del primo avvio si controllano a 390 px in ogni tema
+  if (full && await page.locator("dialog#gate[open]").count()) {
+    await audit(page, `consenso ${theme}@${w}`); await shot("consenso");
+  }
+  while (await page.locator("dialog#gate[open]").count()) { await page.check("#gateOk"); await page.check("#gateDisc"); await page.click("#gateGo"); await page.waitForTimeout(300); }
+  // Collegamento a passi (R-CONN-05): token → PIN → dati (→ passkey, se il browser la offre).
+  await page.waitForSelector("dialog#connect[open]");
+  if (full) { await audit(page, `collegamento-token ${theme}@${w}`); await shot("collegamento-token"); }
+  await page.fill("#tok", "github_pat_" + "x".repeat(40)); await page.click("#verify"); await page.waitForSelector("#connect .own");
+  await page.click("#next");
+  if (full) { await audit(page, `collegamento-pin ${theme}@${w}`); await shot("collegamento-pin"); }
+  await page.fill("#p1", "12345678"); await page.fill("#p2", "12345678"); await page.click("#next");
+  if (full) { await audit(page, `collegamento-dati ${theme}@${w}`); await shot("collegamento-dati"); }
+  await page.selectOption("#drepo", "demo/dati-progetti"); await page.click("#next");
+  await page.waitForFunction(() => !document.querySelector("dialog#connect[open]") || document.querySelector("#connect #skip"));
+  if (await page.locator("#connect #skip").count()) await page.click("#connect #skip");
+  await page.waitForTimeout(800);
+  if (full) {
     if (await page.locator(".tour").count()) {
       await page.click('.tour [data-t="next"]'); await page.waitForTimeout(300);
       await audit(page, `wizard ${theme}@${w}`);
       if (SHOTS) await page.screenshot({ path: `${SHOTS}/wizard-${theme}-${w}.png` });
     }
   }
-  while (await page.locator("dialog#gate[open]").count()) { await page.check("#gateOk"); await page.check("#gateDisc"); await page.click("#gateGo"); await page.waitForTimeout(300); }
   while (await page.locator(".tour").count()) { await page.keyboard.press("Escape"); await page.waitForTimeout(150); }
   // Le tre schede (R-UI-01): ognuna controllata in ogni tema e larghezza.
   for (const tab of ["today", "projects", "activity"]) {
@@ -99,9 +114,21 @@ for (const run of RUNS) {
     if (SHOTS) await page.screenshot({ path: `${SHOTS}/${tab}-${theme}-${w}.png`, fullPage: true });
   }
   await page.click("#tab-today");
+  // Decidi (R-DEC): finestra con anteprima.
+  await page.click("#tab-today"); await page.click('[data-act="decide"]'); await page.waitForTimeout(200);
+  await audit(page, `decidi ${theme}@${w}`); await shot("decidi");
+  await page.keyboard.press("Escape"); await page.waitForTimeout(150);
   await page.click("#settingsBtn"); await page.waitForTimeout(200);
   await audit(page, `impostazioni ${theme}@${w}`);
-  if (SHOTS && w === 390) await page.screenshot({ path: `${SHOTS}/impostazioni-${theme}-${w}.png` });
+  if (full) await shot("impostazioni");
+  // Pagina GitHub (R-SEC-05) e sblocco (R-SEC-04).
+  await page.click("#ghRow"); await page.waitForTimeout(200);
+  await audit(page, `github ${theme}@${w}`); if (full) await shot("github");
+  if (full) {
+    await page.click("#lockBtn"); await page.waitForSelector("dialog#unlock[open]");
+    await audit(page, `sblocco ${theme}@${w}`); await shot("sblocco");
+    await page.fill("#pin", "12345678"); await page.click("#pinGo"); await page.waitForFunction(() => !document.querySelector("dialog#unlock[open]"));
+  }
   for (const e of errors) add(`errore ${e}`, `errore JavaScript: ${e}`);
   await ctx.close();
 }
