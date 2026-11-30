@@ -1,0 +1,221 @@
+{
+  "id": "cantierino-2026-11-30-collegamento",
+  "titolo": "Cantierino: collegamento a GitHub",
+  "app": "Cantierino",
+  "contesto": "Obiettivo: le schermate per collegare GitHub al primo avvio, sbloccare l'app col PIN a ogni apertura e gestire il collegamento nelle impostazioni (R-CONN, R-SEC-03, R-TOUR-01, R-LIVE-02). Tre coppie di alternative: per ognuna puoi dire sì a una sola. La logica è già pronta e testata (cifratura col PIN, lettura di hub.json, query unica, issue di decisione). Palette indaco e senape; Momiji è ancora un segnaposto; scadenze e numeri sono d'esempio. Revisione indipendente applicata: permessi dei token detti come stanno davvero (vedi D), PIN con avviso onesto (protegge da chi prende il telefono, non da un furto dei dati del browser: meglio 8+ cifre e token a scadenza breve), «PIN dimenticato» porta a «Dimentica tutto», messaggio di PIN errato, avvisi per repo non raggiungibili e token mancanti, campi con tastiera e completamento giusti. Prima di costruire: la scadenza del token forse non è leggibile dal browser (si verifica; altrimenti si mostra solo «valido» e si avvisa al primo rifiuto) e la passkey richiede una chiave dati custodita due volte (PIN e passkey).",
+  "colori": {
+    "chiaro": {
+      "--bg": "#f5f4f8",
+      "--card": "#ffffff",
+      "--ink": "#23253a",
+      "--muted": "#585a72",
+      "--line": "#dcdbe8",
+      "--accent": "#3d4a9e",
+      "--on": "#ffffff",
+      "--soft": "#f6e7b8"
+    },
+    "scuro": {
+      "--bg": "#171a2b",
+      "--card": "#232741",
+      "--ink": "#eef0ff",
+      "--muted": "#c3c6e0",
+      "--line": "#363b5c",
+      "--accent": "#a9b4ff",
+      "--on": "#171a2b",
+      "--soft": "#3a3320"
+    }
+  },
+  "css": "html:root{--bg:#f5f4f8;--surface:#ffffff;--ink:#23253a;--muted:#585a72;--line:#dcdbe8;--accent:#3d4a9e;--accent-ink:#ffffff;--soft:#f6e7b8;--soft-ink:#5a4300;--warn:#8a5a00;--danger:#b3261e;--focus:#3d4a9e}.momo{display:grid;place-items:center;border-radius:50%;background:var(--soft);color:var(--soft-ink);font-weight:700;border:var(--border) solid var(--line);flex:none}.momo.s{width:var(--tap);height:var(--tap);font-size:.7rem}.momo.m{width:64px;height:64px;font-size:.8rem}.momo.l{width:150px;height:150px}.hi{display:flex;align-items:center;gap:var(--s3)}.hi .bubble{text-align:left;margin:0}.hi .bubble::before{display:none}.tabbar{position:sticky;bottom:0;display:grid;grid-template-columns:repeat(var(--n,4),1fr);background:var(--surface);border-top:var(--border) solid var(--line);width:100%}.tab{min-width:0;overflow-wrap:break-word;text-align:center;display:grid;justify-items:center;align-content:center;gap:2px;min-height:60px;padding:var(--s1);border:0;background:none;color:var(--muted);font:inherit;font-size:.75rem;position:relative;cursor:pointer}.tab .ic{font-size:1.3rem;padding:4px 18px;border-radius:999px}.tab[aria-current]{color:var(--soft-ink);font-weight:700}.tab[aria-current] .ic{background:var(--soft)}.tab .badge{position:absolute;top:4px;left:calc(50% + 10px)}.toptabs{display:flex;gap:var(--s1);padding:var(--s2) var(--s4) 0;max-width:var(--max);margin:0 auto;width:100%;overflow-x:auto}.toptabs .tab{grid-auto-flow:column;gap:var(--s2);min-height:var(--tap);padding:0 var(--s3);border-radius:999px;font-size:.9rem}.toptabs .tab .ic{padding:0;font-size:1.1rem}.toptabs .tab[aria-current]{background:var(--accent);color:var(--accent-ink)}.toptabs .tab[aria-current] .ic{background:none}.toptabs .tab .badge{position:static}.badge{display:inline-grid;place-items:center;min-width:20px;height:20px;padding:0 6px;border-radius:999px;background:var(--accent);color:var(--accent-ink);font-size:.72rem;font-weight:700;font-style:normal}.toptabs .tab[aria-current] .badge{background:var(--accent-ink);color:var(--accent)}.k{font-size:.8rem;color:var(--muted);margin:0}.dec h2,.proj h2{margin:0;font-size:1rem}.dec p{margin:var(--s1) 0 var(--s3)}.sig{display:inline-flex;align-items:center;gap:var(--s1);font-size:.82rem;padding:2px 10px;border-radius:999px;background:var(--soft);color:var(--soft-ink);border:1px solid var(--line)}.sig.w{color:var(--warn);background:var(--bg);border-color:var(--warn)}.sigs{display:flex;flex-wrap:wrap;gap:var(--s1);margin:var(--s2) 0}.pri{font-size:.78rem;font-weight:700;border:var(--border) solid var(--line);border-radius:8px;padding:0 6px}.ph{display:flex;align-items:center;gap:var(--s2);justify-content:space-between}.prog{height:8px;background:var(--line);border-radius:999px;overflow:hidden;margin:var(--s2) 0 var(--s1)}.prog i{display:block;height:100%;background:var(--accent);border-radius:999px}.spark{display:flex;align-items:flex-end;gap:2px;height:28px;margin-top:var(--s2)}.spark i{flex:1;background:var(--accent);opacity:.75;border-radius:2px 2px 0 0;min-height:2px}.sec{margin:var(--s2) 0 0;font-size:1rem}.mini-list{list-style:none;margin:0;padding:0;display:grid;gap:var(--s2)}.mini-list li{display:flex;align-items:center;gap:var(--s2);justify-content:space-between;padding:var(--s2) var(--s3);background:var(--surface);border:var(--border) solid var(--line);border-radius:var(--radius-s)}.mini-list li span{min-width:0}.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:var(--s2)}.stats div{background:var(--surface);border:var(--border) solid var(--line);border-radius:var(--radius-s);padding:var(--s2);text-align:center}.stats b{display:block;font-size:1.3rem}.chips{display:flex;gap:var(--s2);overflow-x:auto}.chips .btn{flex:none;white-space:nowrap;padding:0 var(--s4);font-weight:600}.inline-dec{margin-top:var(--s3);padding:var(--s3);border-radius:var(--radius-s);background:var(--soft);color:var(--soft-ink);display:grid;gap:var(--s2)}.inline-dec p{margin:0;color:var(--ink)}.inp{width:100%;min-height:var(--tap);border-radius:var(--radius-s);border:var(--border) solid var(--line);padding:0 var(--s3);background:var(--bg);color:var(--ink);font:inherit}.lab{font-weight:700;display:block;margin:var(--s3) 0 var(--s1)}.steps{display:flex;gap:6px;justify-content:center;margin:var(--s2) 0}.steps i{width:8px;height:8px;border-radius:50%;background:var(--line)}.steps i.on{background:var(--accent);width:22px;border-radius:999px}.perm{margin:var(--s2) 0;padding-left:1.2em}.perm li{margin:2px 0}.num{display:inline-grid;place-items:center;width:28px;height:28px;border-radius:50%;background:var(--accent);color:var(--accent-ink);font-weight:700;font-size:.9rem;margin-right:var(--s2)}.dots{display:flex;gap:14px;justify-content:center;margin:var(--s3) 0}.dots i{width:16px;height:16px;border-radius:50%;border:var(--border) solid var(--accent)}.dots i.f{background:var(--accent)}.keypad{display:grid;grid-template-columns:repeat(3,72px);gap:var(--s3);justify-content:center}.key{height:64px;border-radius:50%;border:var(--border) solid var(--line);background:var(--surface);color:var(--ink);font:inherit;font-size:1.5rem;font-weight:600}.key.g{border-color:transparent;background:none;font-size:.8rem;color:var(--muted)}.center{text-align:center}.btn.block{width:100%}.btn.danger{background:var(--surface);color:var(--danger);border-color:var(--danger)}.own{display:flex;align-items:center;gap:var(--s2);justify-content:space-between;padding:var(--s2) var(--s3);border:var(--border) solid var(--line);border-radius:var(--radius-s);background:var(--bg);margin-top:var(--s2)}.own b{display:block}.meter{height:10px;border-radius:999px;background:var(--line);overflow:hidden;margin:var(--s1) 0}.meter i{display:block;height:100%;background:var(--accent)}.rowlink{display:flex;align-items:center;justify-content:space-between;min-height:56px;padding:0 var(--s3);border:var(--border) solid var(--line);border-radius:var(--radius-s);background:var(--bg);font-weight:700}.sheetbox{background:var(--surface);border:var(--border) solid var(--line);border-radius:var(--radius);margin:var(--s4);padding:var(--s4) var(--s5);display:grid;gap:var(--s3)}.sheetbox h2{margin:0;font-size:1.2rem}.own{flex-wrap:wrap}.own>span{min-width:0;overflow-wrap:anywhere;flex:1 1 10rem}.warnrow{border-color:var(--warn)}.err{color:var(--danger);font-weight:700;margin:var(--s1) 0 0}.note{font-size:.85rem;color:var(--muted);margin:var(--s2) 0 0}.pinrow{display:flex;gap:var(--s2);flex-wrap:wrap}.pinrow .inp{flex:1 1 9rem}.mt{margin-top:var(--s3)}.ml0{margin:0}.grow{flex:1}.js{justify-self:start}.okbtn{margin-top:var(--s3)}.w99{width:99%}.rowlink{width:100%;font:inherit;color:var(--ink);cursor:pointer}",
+  "proposte": [
+    {
+      "id": "A1",
+      "gruppo": "avvio",
+      "titolo": "Primo avvio a passi, uno alla volta",
+      "descrizione": "Dopo benvenuto e privacy, Momiji guida in 5 passi: crea il token (con i permessi e il pulsante che apre GitHub), incollalo, scegli il PIN, scegli il repo dati, giro delle schede. Il token si verifica subito.",
+      "regole": [
+        "R12",
+        "R13"
+      ],
+      "lavoro": "medio",
+      "pro": [
+        "Una cosa per schermata (R12)",
+        "Spiega i permessi proprio quando servono",
+        "Come il wizard delle altre app (R13)"
+      ],
+      "contro": [
+        "Più tocchi per arrivare in fondo",
+        "Per un secondo proprietario si ripete il passo del token"
+      ],
+      "dispositivo": "phone",
+      "dopo": {
+        "altezza": 860,
+        "html": "<header class=\"bar\"><span class=\"momo s\">M</span><h1 class=\"title\">Collega GitHub</h1><nav class=\"tools\"><button class=\"icon-btn\" aria-label=\"Aiuto\"><i class=\"ic ic-help\" aria-hidden=\"true\"></i></button></nav></header><main><p class=\"k center\">Passo 3 di 5</p><div class=\"steps\" aria-hidden=\"true\"><i></i><i></i><i class=\"on\"></i><i></i><i></i></div>\n<div class=\"hi\"><span class=\"momo m\">Momiji</span><p class=\"bubble\">Ora creiamo la chiave per leggere i tuoi progetti. Ci vuole un minuto!</p></div>\n<section class=\"card\"><h2>Crea il token su GitHub</h2><p class=\"muted\">Un token «fine-grained», uno per ogni proprietario (tu e ogni organizzazione).</p><p class=\"k\">Permessi da scegliere:</p>\n<ul class=\"perm\"><li>Metadata, Contents, Pull requests: <b>sola lettura</b></li><li>Issues: <b>lettura e scrittura</b> (serve per inviare le decisioni: vedi la proposta D)</li></ul><p class=\"note\">I repo da includere si scelgono su GitHub: nome, scadenza e permessi sono già compilati.</p>\n<div class=\"btns\"><a class=\"btn\" href=\"#\" target=\"_blank\" rel=\"noopener\"><i class=\"ic ic-share\" aria-hidden=\"true\"></i>Apri GitHub</a></div></section>\n<section class=\"card\"><label class=\"lab\" for=\"t\">Incolla qui il token</label><div class=\"pinrow\"><input class=\"inp\" id=\"t\" type=\"password\" value=\"github_pat_11A\" autocomplete=\"off\" spellcheck=\"false\" autocapitalize=\"off\"><button class=\"btn soft\" aria-label=\"Mostra il token\"><i class=\"ic ic-eye\" aria-hidden=\"true\"></i></button></div>\n<p class=\"k\"><i class=\"ic ic-check\" aria-hidden=\"true\"></i> Valido: vede <b>12 repo di Marketto</b></p><p class=\"note\">Hai anche repo di Tea-And-Thunder? Dopo questo passo aggiungi il loro token.</p><div class=\"btns\"><button class=\"btn soft\">Indietro</button><button class=\"btn\">Avanti</button></div></section></main>"
+      }
+    },
+    {
+      "id": "A2",
+      "gruppo": "avvio",
+      "titolo": "Primo avvio in un'unica scheda",
+      "descrizione": "Una pagina con tre blocchi numerati: token (con «Aggiungi un proprietario»), PIN, repo e file dati, poi «Collega». Il wizard resta per benvenuto, privacy e giro delle schede.",
+      "regole": [
+        "R12",
+        "R13"
+      ],
+      "lavoro": "medio",
+      "pro": [
+        "Vedi tutto quello che serve in una volta",
+        "Più proprietari subito, senza ripetere passi"
+      ],
+      "contro": [
+        "Pagina lunga sul telefono",
+        "Le istruzioni per creare il token stanno dietro un link"
+      ],
+      "dispositivo": "phone",
+      "dopo": {
+        "altezza": 1000,
+        "html": "<header class=\"bar\"><span class=\"momo s\">M</span><h1 class=\"title\">Collega GitHub</h1><nav class=\"tools\"><button class=\"icon-btn\" aria-label=\"Aiuto\"><i class=\"ic ic-help\" aria-hidden=\"true\"></i></button></nav></header><main><div class=\"hi\"><span class=\"momo m\">Momiji</span><p class=\"bubble\">Tre cose e siamo pronti.</p></div>\n<section class=\"card\"><h2><span class=\"num\">1</span>Token GitHub</h2><p class=\"k\">Uno per proprietario. <a href=\"#\">Come si crea?</a></p>\n<div class=\"own\"><span><b>Marketto</b><span class=\"k\">scade tra 89 giorni</span></span><span class=\"sig\"><i class=\"ic ic-check\" aria-hidden=\"true\"></i>valido · 12 repo</span></div><div class=\"own warnrow\"><span><b><i class=\"ic ic-info\" aria-hidden=\"true\"></i> Manca il token di Tea-And-Thunder</b><span class=\"k\">2 progetti sono suoi</span></span></div>\n<div class=\"btns start\"><button class=\"btn soft\"><i class=\"ic ic-plus\" aria-hidden=\"true\"></i>Aggiungi un proprietario</button></div></section>\n<section class=\"card\"><h2><span class=\"num\">2</span>PIN</h2><p class=\"k\">Da 6 a 12 cifre: cifra il token su questo dispositivo.</p>\n<label class=\"lab\" for=\"p1\">PIN</label><input class=\"inp\" id=\"p1\" type=\"password\" inputmode=\"numeric\" autocomplete=\"new-password\" aria-describedby=\"pinNote\"><label class=\"lab\" for=\"p2\">Ripeti il PIN</label><input class=\"inp\" id=\"p2\" type=\"password\" inputmode=\"numeric\" autocomplete=\"new-password\"><p class=\"note\" id=\"pinNote\">Meglio 8 cifre o più. Il PIN protegge da chi prende in mano il telefono, non da un furto dei dati del browser: usa token con scadenza breve.</p></section>\n<section class=\"card\"><h2><span class=\"num\">3</span>Dati dei progetti</h2><label class=\"lab\" for=\"r\">Repo privato con i dati</label><select id=\"r\" class=\"inp\"><option>Marketto/project-hub</option></select>\n<label class=\"lab\" for=\"f\">File</label><input class=\"inp\" id=\"f\" value=\"config/hub.json\"><p class=\"k\">Oppure <a href=\"#\">solo le statistiche dei repo</a>, senza file dati: poi scegli quali repo seguire.</p></section>\n<div class=\"btns\"><button class=\"btn block\">Collega</button></div></main>"
+      }
+    },
+    {
+      "id": "B1",
+      "gruppo": "sblocco",
+      "titolo": "Sblocco con tastierino",
+      "descrizione": "A ogni apertura: Momiji, i pallini del PIN e un tastierino grande; il tasto passkey in basso a sinistra, dove il browser la supporta.",
+      "regole": [
+        "R09",
+        "R11"
+      ],
+      "lavoro": "medio",
+      "pro": [
+        "Familiare, come il blocco del telefono",
+        "Tasti grandi, comodo con una mano"
+      ],
+      "contro": [
+        "La passkey è un tasto secondario",
+        "Tastierino da costruire e rendere accessibile da tastiera"
+      ],
+      "dispositivo": "phone",
+      "dopo": {
+        "altezza": 760,
+        "html": "<header class=\"bar\"><span class=\"momo s\">M</span><h1 class=\"title\">Cantierino</h1></header><main class=\"center\"><div class=\"hero\"><span class=\"momo l\">Momiji</span><p class=\"bubble\">Bentornato! Inserisci il PIN.</p></div>\n<form><div class=\"dots\" aria-live=\"polite\"><i class=\"f\"></i><i class=\"f\"></i><i class=\"f\"></i><span class=\"sr\">3 cifre inserite</span></div>\n<div class=\"keypad\"><button type=\"button\" class=\"key\">1</button><button type=\"button\" class=\"key\">2</button><button type=\"button\" class=\"key\">3</button><button type=\"button\" class=\"key\">4</button><button type=\"button\" class=\"key\">5</button><button type=\"button\" class=\"key\">6</button><button type=\"button\" class=\"key\">7</button><button type=\"button\" class=\"key\">8</button><button type=\"button\" class=\"key\">9</button><button type=\"button\" class=\"key g\" aria-label=\"Sblocca con passkey\"><i class=\"ic ic-flag\" aria-hidden=\"true\"></i><br>Passkey</button><button type=\"button\" class=\"key\">0</button><button type=\"button\" class=\"key g\" aria-label=\"Cancella l'ultima cifra\">⌫</button></div>\n<button class=\"btn okbtn\">Sblocca</button></form><p class=\"err\" role=\"alert\">PIN errato: riprova.</p><button class=\"link\">Ho dimenticato il PIN</button><p class=\"note\">Porta a «Dimentica tutto»: poi reincolli il token.</p></main>"
+      }
+    },
+    {
+      "id": "B2",
+      "gruppo": "sblocco",
+      "titolo": "Sblocco con passkey in primo piano",
+      "descrizione": "Pulsante grande «Sblocca con impronta o volto»; sotto, il campo PIN con la tastiera numerica del telefono.",
+      "regole": [
+        "R09",
+        "R12"
+      ],
+      "lavoro": "medio",
+      "pro": [
+        "Un tocco quando c'è la passkey",
+        "Tastiera del sistema: meno codice, accessibile già così"
+      ],
+      "contro": [
+        "Senza passkey il pulsante grande si nasconde e resta solo il campo",
+        "Più «modulo» che «app»"
+      ],
+      "dispositivo": "phone",
+      "dopo": {
+        "altezza": 760,
+        "html": "<header class=\"bar\"><span class=\"momo s\">M</span><h1 class=\"title\">Cantierino</h1></header><main><div class=\"hero\"><span class=\"momo l\">Momiji</span><p class=\"bubble\">Bentornato!</p></div>\n<section class=\"card center\"><h2>Sblocca Cantierino</h2><p class=\"muted\">Il token GitHub è cifrato su questo dispositivo.</p>\n<button class=\"btn block\"><i class=\"ic ic-flag\" aria-hidden=\"true\"></i>Sblocca con impronta o volto</button><p class=\"note\">Compare solo se il browser supporta la passkey.</p><p class=\"k mt\">oppure</p>\n<form><label class=\"lab\" for=\"pin\">PIN</label><div class=\"pinrow\"><input class=\"inp\" id=\"pin\" type=\"password\" inputmode=\"numeric\" pattern=\"[0-9]*\" autocomplete=\"current-password\" enterkeyhint=\"done\" aria-describedby=\"pinErr\"><button class=\"btn soft\">Sblocca</button></div><p class=\"err\" id=\"pinErr\" role=\"alert\">PIN errato: riprova.</p></form>\n<button class=\"link\">Ho dimenticato il PIN</button><p class=\"note\">Porta a «Dimentica tutto»: poi reincolli il token.</p></section></main>"
+      }
+    },
+    {
+      "id": "C1",
+      "gruppo": "impostazioni",
+      "titolo": "GitHub dentro la finestra Impostazioni",
+      "descrizione": "In cima alle Impostazioni la sezione GitHub: proprietari con scadenza del token e «Rinnova», repo dati, chiamate rimaste, Cambia PIN, Blocca ora. «Dimentica tutto» in fondo, in rosso.",
+      "regole": [
+        "R09",
+        "R12"
+      ],
+      "lavoro": "piccolo",
+      "pro": [
+        "Tutto in un posto",
+        "Scadenze dei token a colpo d'occhio (R-CONN-04)"
+      ],
+      "contro": [
+        "Finestra lunga: lingua e tema scendono in basso"
+      ],
+      "dispositivo": "phone",
+      "dopo": {
+        "altezza": 920,
+        "html": "<div class=\"sheetbox\"><div class=\"sheet-head\"><h2>Impostazioni</h2><button class=\"icon-btn\" aria-label=\"Chiudi\"><i class=\"ic ic-close\" aria-hidden=\"true\"></i></button></div><fieldset class=\"field\"><legend>GitHub</legend><div class=\"own\"><span><b>Marketto</b><span class=\"k\">scade tra 89 giorni</span></span><button class=\"btn soft\" aria-label=\"Rinnova il token di Marketto\">Rinnova</button></div><div class=\"own\"><span><b>Tea-And-Thunder</b><span class=\"sig w\"><i class=\"ic ic-info\" aria-hidden=\"true\"></i>scade tra 6 giorni</span></span><button class=\"btn\" aria-label=\"Rinnova il token di Tea-And-Thunder\">Rinnova</button></div>\n<div class=\"own warnrow\"><span><b><i class=\"ic ic-info\" aria-hidden=\"true\"></i> 2 repo non raggiungibili</b><span class=\"k\">il token di Marketto non li vede</span></span><button class=\"btn soft\">Correggi</button></div><button class=\"btn soft js\"><i class=\"ic ic-plus\" aria-hidden=\"true\"></i>Aggiungi un proprietario</button><p class=\"k\">Dati: Marketto/project-hub · config/hub.json</p>\n<p class=\"k\">Chiamate rimaste quest'ora: 4.990 su 5.000</p><div class=\"meter\" aria-hidden=\"true\"><i class=\"w99\"></i></div>\n<div class=\"btns start\"><button class=\"btn soft\">Cambia PIN</button><button class=\"btn soft\">Blocca ora</button></div></fieldset><label class=\"field\"><span>Lingua</span><select><option>Italiano</option></select></label><fieldset class=\"field\"><legend>Tema</legend><p class=\"k\">(come oggi)</p></fieldset>\n<button class=\"btn danger js\"><i class=\"ic ic-trash\" aria-hidden=\"true\"></i>Dimentica tutto</button></div>"
+      }
+    },
+    {
+      "id": "C2",
+      "gruppo": "impostazioni",
+      "titolo": "GitHub in una pagina a parte",
+      "descrizione": "Nelle Impostazioni una riga «GitHub › collegato · 2 proprietari» apre una pagina con stato, chiamate rimaste, proprietari, repo dati, PIN e «Dimentica tutto».",
+      "regole": [
+        "R09",
+        "R12"
+      ],
+      "lavoro": "medio",
+      "pro": [
+        "Impostazioni corte come oggi",
+        "Lo stato del collegamento ha un suo riepilogo"
+      ],
+      "contro": [
+        "Un tocco in più per rinnovare un token",
+        "L'avviso di scadenza deve comparire anche in «Oggi»"
+      ],
+      "dispositivo": "phone",
+      "dopo": {
+        "altezza": 1120,
+        "html": "<div class=\"sheetbox\"><div class=\"sheet-head\"><h2>Impostazioni</h2><button class=\"icon-btn\" aria-label=\"Chiudi\"><i class=\"ic ic-close\" aria-hidden=\"true\"></i></button></div><button class=\"rowlink\"><span><i class=\"ic ic-cloud\" aria-hidden=\"true\"></i> GitHub <span class=\"k\">collegato · 2 proprietari</span></span><span aria-hidden=\"true\">›</span></button><label class=\"field\"><span>Lingua</span><select><option>Italiano</option></select></label><fieldset class=\"field\"><legend>Tema</legend><p class=\"k\">(come oggi)</p></fieldset></div>\n<div class=\"sheetbox\"><div class=\"sheet-head\"><button class=\"icon-btn\" aria-label=\"Indietro\">‹</button><h2 class=\"grow\">GitHub</h2></div>\n<section class=\"card\"><p class=\"ml0\"><b><i class=\"ic ic-check\" aria-hidden=\"true\"></i> Collegato</b> · aggiornato alle 16:42</p><p class=\"k\">4.990 chiamate rimaste su 5.000</p></section>\n<div class=\"own\"><span><b>Marketto</b><span class=\"k\">scade tra 89 giorni</span></span><button class=\"btn soft\" aria-label=\"Rinnova il token di Marketto\">Rinnova</button></div><div class=\"own\"><span><b>Tea-And-Thunder</b><span class=\"sig w\"><i class=\"ic ic-info\" aria-hidden=\"true\"></i>scade tra 6 giorni</span></span><button class=\"btn\" aria-label=\"Rinnova il token di Tea-And-Thunder\">Rinnova</button></div><div class=\"own warnrow\"><span><b><i class=\"ic ic-info\" aria-hidden=\"true\"></i> 2 repo non raggiungibili</b><span class=\"k\">il token di Marketto non li vede</span></span><button class=\"btn soft\">Correggi</button></div><p class=\"k\">Dati: Marketto/project-hub · config/hub.json <a href=\"#\">Cambia</a></p>\n<div class=\"btns start\"><button class=\"btn soft\">Cambia PIN</button><button class=\"btn soft\">Blocca ora</button></div>\n<button class=\"btn danger js\"><i class=\"ic ic-trash\" aria-hidden=\"true\"></i>Dimentica tutto</button></div>"
+      }
+    },
+    {
+      "id": "D1",
+      "gruppo": "permessi",
+      "titolo": "Due token: uno in lettura per i progetti, uno per il repo dati",
+      "descrizione": "Per ogni proprietario un token in sola lettura (Metadata, Contents, Pull requests, Issues). In più un token solo per il repo dati con Issues in scrittura, per inviare le decisioni.",
+      "regole": [
+        "R14",
+        "R20"
+      ],
+      "lavoro": "medio",
+      "pro": [
+        "Nessun permesso di scrittura sui repo dei progetti",
+        "Se il token di lettura viene rubato, non si può scrivere nulla"
+      ],
+      "contro": [
+        "Un token in più da creare e rinnovare",
+        "Primo avvio un po' più lungo"
+      ],
+      "dispositivo": "phone",
+      "dopo": {
+        "testo": "Primo avvio: «Token di lettura (Marketto)», «Token di lettura (Tea-And-Thunder)», poi «Token per inviare le decisioni (Marketto/project-hub)». Le impostazioni li mostrano in due gruppi: Lettura e Decisioni."
+      }
+    },
+    {
+      "id": "D2",
+      "gruppo": "permessi",
+      "titolo": "Un token per proprietario, con Issues in scrittura",
+      "descrizione": "Un solo token per proprietario con Issues in lettura e scrittura su tutti i repo scelti: serve per inviare le decisioni al repo dati. Lo diciamo chiaramente nel passo del token.",
+      "regole": [
+        "R14",
+        "R20"
+      ],
+      "lavoro": "piccolo",
+      "pro": [
+        "Un token in meno da gestire",
+        "Primo avvio più corto"
+      ],
+      "contro": [
+        "Il token può creare issue in tutti i repo scelti, non solo nel repo dati",
+        "Va aggiornato R-CONN-01 (oggi chiede scrittura solo sul repo dati)"
+      ],
+      "dispositivo": "phone",
+      "dopo": {
+        "testo": "Passo del token: «Issues: lettura e scrittura su tutti i repo scelti (serve per inviare le decisioni)». Nessun token aggiuntivo."
+      }
+    }
+  ]
+}
