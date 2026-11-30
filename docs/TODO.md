@@ -2,7 +2,7 @@
 
 `pages.yml` non pubblica finché i punti segnati con 🔒 non sono fatti.
 
-- [ ] 🔒 Ridisegnare la mascotte Momiji (panda rosso) in `js/mascot.js` (skill `mascotte-e-icone`), poi `npm run icons` (R01, R04).
+- [x] 🔒 Momiji (panda rosso con elmetto) in `js/mascot.js`, icone rigenerate su indaco scuro (R01, R04).
 - [x] Requisiti in `docs/REQUISITI.md`; lista d'esempio sostituita dalle 3 schede (vuote finché non c'è il collegamento a GitHub).
 - [ ] Export/import di impostazioni e istantanea senza token (R-DATI-04): `js/logic/backup.js` va adattato, l'interfaccia è stata tolta.
 - [ ] 🔒 Adattare privacy e condizioni a quello che fa l'app: `locales/legal/*.json`, togliere le parti tra [parentesi] (R14).
