@@ -21,3 +21,7 @@
 .ic-info::before { content: "\e012"; }
 .ic-upload::before { content: "\e013"; }
 .ic-cloud::before { content: "\e014"; }
+.ic-today::before { content: "\e015"; }
+.ic-folder::before { content: "\e016"; }
+.ic-chart::before { content: "\e017"; }
+.ic-flag::before { content: "\e018"; }

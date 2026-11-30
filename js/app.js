@@ -14,26 +14,16 @@ import { gate, showLegal } from "./legal.js";
 import * as usage from "./usage.js";
 import { setMusic, wanted, playing } from "./music.js";
 import { load, save } from "./store.js";
-import { addItem, removeItem } from "./logic/items.js";
 import { makeBackup, readBackup } from "./logic/backup.js";
+import { setupTabs, setTodayBadge } from "./tabs.js";
 
 const $ = s => document.querySelector(s);
 let state = load();
 let mascot = { say: (ev) => toast(t(`mascot.ev.${ev}`)) }; // senza mascotte i messaggi diventano avvisi
 
 function render() {
-  $("#list").replaceChildren(...state.items.map(i => {
-    const li = document.createElement("li");
-    const span = Object.assign(document.createElement("span"), { textContent: i.text });
-    const del = document.createElement("button");
-    del.type = "button"; del.className = "icon-btn"; del.setAttribute("aria-label", t("home.remove", { item: i.text }));
-    del.innerHTML = '<i class="ic ic-trash" aria-hidden="true"></i>';
-    del.onclick = () => { state = removeItem(state, i.id); save(state); render(); mascot.say("removed", "think"); };
-    li.append(span, del);
-    return li;
-  }));
-  $("#count").textContent = t("home.count", { n: state.items.length });
   $("#ver").textContent = t("ui.version", { v: APP_VERSION });
+  setTodayBadge(0); // decisioni in attesa: arrivano col collegamento a GitHub (R-CONN, R-DEC)
 }
 
 function setupSettings() {
@@ -95,13 +85,7 @@ async function start() {
     if (wanted()) addEventListener("pointerdown", e => { if (!btn.contains(e.target) && !playing()) { setMusic(true); paint(); } }, { once: true });
   }
 
-  $("#add").onsubmit = e => {
-    e.preventDefault();
-    const before = state.items.length;
-    state = addItem(state, $("#item").value);
-    if (state.items.length > before) { save(state); $("#item").value = ""; render(); mascot.say("added"); usage.track("add"); }
-    else mascot.say("empty", "think");
-  };
+  setupTabs();
   render();
 
   const ok = await gate({ mascotSvg: CONFIG.mascot ? mascotSVG({ size: 72 }) : "", askStats: usage.available() && usage.consent() === null });

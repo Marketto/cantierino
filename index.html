@@ -34,21 +34,28 @@
 </header>
 
 <main id="main" tabindex="-1">
-  <section class="hero">
-    <div class="mascot" id="mascot" role="button" tabindex="0" data-i18n-aria="mascot.tap"></div>
-    <p class="bubble" id="bubble" aria-live="polite"></p>
+  <!-- R-UI-01 (proposta P4): Oggi, Progetti, Attività. Impostazioni nell'ingranaggio. -->
+  <section class="view" id="view-today" role="tabpanel" aria-labelledby="tab-today">
+    <section class="hero">
+      <div class="mascot" id="mascot" role="button" tabindex="0" data-i18n-aria="mascot.tap"></div>
+      <p class="bubble" id="bubble" aria-live="polite"></p>
+    </section>
+    <section class="card">
+      <h2 data-i18n="today.title"></h2>
+      <p class="muted" data-i18n="today.empty"></p>
+    </section>
   </section>
-
-  <section class="card" id="listCard">
-    <h2 data-i18n="home.title"></h2>
-    <p class="muted" data-i18n="home.text"></p>
-    <form id="add" class="row">
-      <label class="sr" for="item" data-i18n="home.placeholder"></label>
-      <input id="item" autocomplete="off" data-i18n-placeholder="home.placeholder">
-      <button class="btn" type="submit"><i class="ic ic-plus" aria-hidden="true"></i><span data-i18n="home.add"></span></button>
-    </form>
-    <ul id="list" class="list"></ul>
-    <p class="muted" id="count"></p>
+  <section class="view" id="view-projects" role="tabpanel" aria-labelledby="tab-projects" hidden>
+    <section class="card">
+      <h2 data-i18n="projects.title"></h2>
+      <p class="muted" data-i18n="projects.empty"></p>
+    </section>
+  </section>
+  <section class="view" id="view-activity" role="tabpanel" aria-labelledby="tab-activity" hidden>
+    <section class="card">
+      <h2 data-i18n="activity.title"></h2>
+      <p class="muted" data-i18n="activity.empty"></p>
+    </section>
   </section>
 </main>
 
@@ -57,6 +64,11 @@
   <button class="link" id="legalBtn" type="button" data-i18n="legal.open"></button>
   <span data-i18n="ui.privacy"></span>
 </footer>
+<nav class="tabbar" id="tabs" role="tablist" data-i18n-aria="tabs.label">
+  <button class="tab" id="tab-today" type="button" role="tab" aria-controls="view-today" aria-selected="true"><i class="ic ic-today" aria-hidden="true"></i><span data-i18n="tabs.today"></span><i class="badge" id="todayBadge" aria-hidden="true" hidden></i><span class="sr" id="todayBadgeSr"></span></button>
+  <button class="tab" id="tab-projects" type="button" role="tab" aria-controls="view-projects" aria-selected="false" tabindex="-1"><i class="ic ic-folder" aria-hidden="true"></i><span data-i18n="tabs.projects"></span></button>
+  <button class="tab" id="tab-activity" type="button" role="tab" aria-controls="view-activity" aria-selected="false" tabindex="-1"><i class="ic ic-chart" aria-hidden="true"></i><span data-i18n="tabs.activity"></span></button>
+</nav>
 
 <dialog id="settings" aria-labelledby="settingsT">
   <form method="dialog" class="sheet">

@@ -88,6 +88,20 @@ main:focus { outline: none; }
 .foot { display: flex; flex-wrap: wrap; justify-content: center; align-items: center; gap: var(--s1) var(--s3); color: var(--muted); font-size: .85rem; padding: var(--s3) var(--s4) var(--s5); text-align: center; }
 .ver { font-variant-numeric: tabular-nums; }
 
+/* Schede (R-UI-01, proposta P4): barra in basso, sempre visibile */
+.tabbar { position: sticky; bottom: 0; z-index: 10; display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); background: var(--surface);
+  border-top: var(--border) solid var(--line); box-shadow: var(--shadow); }
+.tab { position: relative; display: grid; justify-items: center; align-content: center; gap: 2px; min-height: 60px; padding: var(--s1);
+  border: 0; background: none; color: var(--muted); font: inherit; font-size: .8rem; text-align: center; overflow-wrap: break-word; min-width: 0; cursor: pointer; }
+.tab .ic { font-size: 1.3rem; padding: 4px 18px; border-radius: 999px; }
+.tab[aria-selected="true"] { color: var(--ink); font-weight: 700; }
+.tab[aria-selected="true"] .ic { background: var(--soft); color: var(--soft-ink); }
+.tab .badge { position: absolute; top: 4px; left: calc(50% + 10px); }
+.badge { display: inline-grid; place-items: center; min-width: 20px; height: 20px; padding: 0 6px; border-radius: 999px;
+  background: var(--accent); color: var(--accent-ink); font-size: .72rem; font-weight: 700; font-style: normal; }
+.view { display: grid; grid-template-columns: minmax(0, 1fr); gap: var(--s4); align-content: start; }
+@media (min-width: 900px) { .tabbar { max-width: var(--max); width: 100%; margin: 0 auto; border: var(--border) solid var(--line); border-bottom: 0; border-radius: var(--radius-s) var(--radius-s) 0 0; } }
+
 /* Finestre */
 dialog { border: var(--border) solid var(--line); border-radius: var(--radius); padding: 0; background: var(--surface); color: var(--ink);
   width: min(560px, calc(100vw - 2 * var(--s4))); max-height: calc(100dvh - 2 * var(--s4)); box-shadow: var(--shadow); }

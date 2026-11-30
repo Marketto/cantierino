@@ -41,11 +41,11 @@ Scelte del proprietario (2026-11-30): mascotte Momiji (panda rosso), musica con 
   - PR aperte da più di N giorni.
 
 ## UI — Schermate
-- R-UI-01 (R12) Quattro schede, ognuna con un'azione principale:
-  - **Decisioni**: decidi;
-  - **Progetti**: apri il dettaglio, con grafico a 30 giorni, PR, issue, «Apri su GitHub»;
-  - **Attività**: filtra per priorità;
-  - **Impostazioni**: collega GitHub.
+- R-UI-01 (R12) Tre schede in basso, si apre sempre su «Oggi» (proposta 2026-11-30, P4):
+  - **Oggi**: decisioni in attesa (il loro numero sulla scheda), scadenze vicine, P1 fermi, PR vecchie (R-PRIO-01); azione: decidi;
+  - **Progetti**: card per priorità con avanzamento, attività recente e le decisioni del progetto; tocco = dettaglio con grafico a 30 giorni, PR, issue, cambio di priorità (R-DEC-02), «Apri su GitHub»;
+  - **Attività**: filtra per priorità.
+  - Impostazioni nell'ingranaggio in alto (collega GitHub, limite di chiamate R-LIVE-02, tema, lingua). Una decisione mostrata in «Oggi» e in «Progetti» è la stessa: stato unico.
 - R-UI-02 Palette indaco e senape (proposta 2026-11-30, P5), diversa da quella delle altre app. Tema chiaro, scuro, alto contrasto e per daltonici. Contrasto AA, bersagli ≥ 44 px, animazioni spente con «riduci movimento» (R09–R11).
 - R-UI-03 (R01, R02) Momiji commenta con frasi brevi e gentili: aggiornamento riuscito, decisione inviata, tutto in pari.
 - R-UI-04 (R16) Musica leggera a tema, spenta finché l'utente non la accende, pulsante sempre visibile.
@@ -62,7 +62,7 @@ Scelte del proprietario (2026-11-30): mascotte Momiji (panda rosso), musica con 
   3. come creare il token, con i permessi elencati;
   4. incolla il token e scegli il PIN;
   5. scegli repo e file dati, oppure «solo statistiche»;
-  6. giro delle 4 schede.
+  6. giro delle 3 schede.
 
 ## PRI — Privacy
 - R-PRI-01 Nessun dato di progetto nel repo dell'app. L'app parla solo con GitHub. Nessuna statistica d'uso (`goatcounter` vuoto).

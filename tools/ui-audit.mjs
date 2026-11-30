@@ -92,9 +92,13 @@ for (const run of RUNS) {
   }
   while (await page.locator("dialog#gate[open]").count()) { await page.check("#gateOk"); await page.check("#gateDisc"); await page.click("#gateGo"); await page.waitForTimeout(300); }
   while (await page.locator(".tour").count()) { await page.keyboard.press("Escape"); await page.waitForTimeout(150); }
-  await page.fill("#item", "Elemento di prova con un nome abbastanza lungo da andare a capo"); await page.click("#add button[type=submit]"); await page.waitForTimeout(200);
-  await audit(page, `principale ${theme}@${w}`);
-  if (SHOTS) await page.screenshot({ path: `${SHOTS}/principale-${theme}-${w}.png`, fullPage: true });
+  // Le tre schede (R-UI-01): ognuna controllata in ogni tema e larghezza.
+  for (const tab of ["today", "projects", "activity"]) {
+    await page.click(`#tab-${tab}`); await page.waitForTimeout(150);
+    await audit(page, `${tab} ${theme}@${w}`);
+    if (SHOTS) await page.screenshot({ path: `${SHOTS}/${tab}-${theme}-${w}.png`, fullPage: true });
+  }
+  await page.click("#tab-today");
   await page.click("#settingsBtn"); await page.waitForTimeout(200);
   await audit(page, `impostazioni ${theme}@${w}`);
   if (SHOTS && w === 390) await page.screenshot({ path: `${SHOTS}/impostazioni-${theme}-${w}.png` });
