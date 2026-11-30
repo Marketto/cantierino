@@ -46,7 +46,7 @@ Scelte del proprietario (2026-11-30): mascotte Momiji (panda rosso), musica con 
   - **Progetti**: apri il dettaglio, con grafico a 30 giorni, PR, issue, «Apri su GitHub»;
   - **Attività**: filtra per priorità;
   - **Impostazioni**: collega GitHub.
-- R-UI-02 Tema chiaro, scuro, alto contrasto e per daltonici. Contrasto AA, bersagli ≥ 44 px, animazioni spente con «riduci movimento» (R09–R11).
+- R-UI-02 Palette indaco e senape (proposta 2026-11-30, P5), diversa da quella delle altre app. Tema chiaro, scuro, alto contrasto e per daltonici. Contrasto AA, bersagli ≥ 44 px, animazioni spente con «riduci movimento» (R09–R11).
 - R-UI-03 (R01, R02) Momiji commenta con frasi brevi e gentili: aggiornamento riuscito, decisione inviata, tutto in pari.
 - R-UI-04 (R16) Musica leggera a tema, spenta finché l'utente non la accende, pulsante sempre visibile.
 
