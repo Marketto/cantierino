@@ -1,0 +1,191 @@
+{
+  "id": "cantierino-2026-11-30-schede-v2",
+  "titolo": "Cantierino: struttura (una sola) e palette",
+  "app": "Cantierino",
+  "contesto": "Seconda versione. Nella prima pagina P1, P2 e P3 erano alternative ma si potevano approvare tutte: ora sono nello stesso gruppo e puoi dire sì a una sola (lo strumento di app-forge è stato corretto). In più c'è P4, la sintesi delle tre. Le strutture sono mostrate in colori neutri: la palette si sceglie a parte in P5 (rosso acero, indaco o petrolio; niente rosa, pesca o crema). Dati inventati. Le correzioni della revisione della prima pagina restano.",
+  "colori": {
+    "chiaro": {
+      "--bg": "#f6f6f7",
+      "--card": "#ffffff",
+      "--ink": "#26262b",
+      "--muted": "#5c5c66",
+      "--line": "#dedee3",
+      "--accent": "#4a4a55",
+      "--on": "#ffffff",
+      "--soft": "#ebebef"
+    },
+    "scuro": {
+      "--bg": "#18181b",
+      "--card": "#24242a",
+      "--ink": "#f2f2f5",
+      "--muted": "#c4c4cc",
+      "--line": "#3a3a42",
+      "--accent": "#c9c9d6",
+      "--on": "#18181b",
+      "--soft": "#2e2e36"
+    }
+  },
+  "css": "html:root{--bg:#f6f6f7;--surface:#ffffff;--ink:#26262b;--muted:#5c5c66;--line:#dedee3;--accent:#4a4a55;--accent-ink:#ffffff;--soft:#ebebef;--soft-ink:#2f2f38;--warn:#8a5a00;--focus:#4a4a55;--shadow:0 6px 18px rgb(40 40 50 / .10)}.momo{display:grid;place-items:center;border-radius:50%;background:var(--soft);color:var(--soft-ink);font-weight:700;border:var(--border) solid var(--line);flex:none}.momo.s{width:var(--tap);height:var(--tap);font-size:.7rem}.momo.m{width:64px;height:64px;font-size:.8rem}.momo.l{width:150px;height:150px}.hi{display:flex;align-items:center;gap:var(--s3)}.hi .bubble{text-align:left;margin:0}.hi .bubble::before{display:none}.tabbar{position:sticky;bottom:0;display:grid;grid-template-columns:repeat(var(--n,4),1fr);background:var(--surface);border-top:var(--border) solid var(--line);width:100%}.tab{min-width:0;overflow-wrap:break-word;text-align:center;display:grid;justify-items:center;align-content:center;gap:2px;min-height:60px;padding:var(--s1);border:0;background:none;color:var(--muted);font:inherit;font-size:.75rem;position:relative;cursor:pointer}.tab .ic{font-size:1.3rem;padding:4px 18px;border-radius:999px}.tab[aria-current]{color:var(--soft-ink);font-weight:700}.tab[aria-current] .ic{background:var(--soft)}.tab .badge{position:absolute;top:4px;left:calc(50% + 10px)}.toptabs{display:flex;gap:var(--s1);padding:var(--s2) var(--s4) 0;max-width:var(--max);margin:0 auto;width:100%;overflow-x:auto}.toptabs .tab{grid-auto-flow:column;gap:var(--s2);min-height:var(--tap);padding:0 var(--s3);border-radius:999px;font-size:.9rem}.toptabs .tab .ic{padding:0;font-size:1.1rem}.toptabs .tab[aria-current]{background:var(--accent);color:var(--accent-ink)}.toptabs .tab[aria-current] .ic{background:none}.toptabs .tab .badge{position:static}.badge{display:inline-grid;place-items:center;min-width:20px;height:20px;padding:0 6px;border-radius:999px;background:var(--accent);color:var(--accent-ink);font-size:.72rem;font-weight:700;font-style:normal}.toptabs .tab[aria-current] .badge{background:var(--accent-ink);color:var(--accent)}.k{font-size:.8rem;color:var(--muted);margin:0}.dec h2,.proj h2{margin:0;font-size:1rem}.dec p{margin:var(--s1) 0 var(--s3)}.sig{display:inline-flex;align-items:center;gap:var(--s1);font-size:.82rem;padding:2px 10px;border-radius:999px;background:var(--soft);color:var(--soft-ink);border:1px solid var(--line)}.sig.w{color:var(--warn);background:var(--bg);border-color:var(--warn)}.sigs{display:flex;flex-wrap:wrap;gap:var(--s1);margin:var(--s2) 0}.pri{font-size:.78rem;font-weight:700;border:var(--border) solid var(--line);border-radius:8px;padding:0 6px}.ph{display:flex;align-items:center;gap:var(--s2);justify-content:space-between}.prog{height:8px;background:var(--line);border-radius:999px;overflow:hidden;margin:var(--s2) 0 var(--s1)}.prog i{display:block;height:100%;background:var(--accent);border-radius:999px}.spark{display:flex;align-items:flex-end;gap:2px;height:28px;margin-top:var(--s2)}.spark i{flex:1;background:var(--accent);opacity:.75;border-radius:2px 2px 0 0;min-height:2px}.sec{margin:var(--s2) 0 0;font-size:1rem}.mini-list{list-style:none;margin:0;padding:0;display:grid;gap:var(--s2)}.mini-list li{display:flex;align-items:center;gap:var(--s2);justify-content:space-between;padding:var(--s2) var(--s3);background:var(--surface);border:var(--border) solid var(--line);border-radius:var(--radius-s)}.mini-list li span{min-width:0}.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:var(--s2)}.stats div{background:var(--surface);border:var(--border) solid var(--line);border-radius:var(--radius-s);padding:var(--s2);text-align:center}.stats b{display:block;font-size:1.3rem}.chips{display:flex;gap:var(--s2);overflow-x:auto}.chips .btn{flex:none;white-space:nowrap;padding:0 var(--s4);font-weight:600}.inline-dec{margin-top:var(--s3);padding:var(--s3);border-radius:var(--radius-s);background:var(--soft);color:var(--soft-ink);display:grid;gap:var(--s2)}.inline-dec p{margin:0;color:var(--ink)}",
+  "proposte": [
+    {
+      "id": "P1",
+      "titolo": "Quattro schede in basso, si apre su «Decisioni»",
+      "descrizione": "Le 4 schede come da requisiti, con il numero di decisioni in attesa sulla prima. All'apertura vedi subito cosa ti aspetta, una scheda per decisione con il pulsante «Decidi».",
+      "regole": [
+        "R11",
+        "R12",
+        "R13"
+      ],
+      "lavoro": "medio",
+      "pro": [
+        "Fedele a R-UI-01: nessun requisito da cambiare",
+        "Schema da app per telefono che conosci già",
+        "Le decisioni, il motivo dell'app, sono la prima cosa"
+      ],
+      "contro": [
+        "Impostazioni occupa una scheda anche se la usi di rado",
+        "Le scadenze e i progetti fermi stanno in un'altra scheda"
+      ],
+      "dispositivo": "phone",
+      "prima": {
+        "altezza": 620,
+        "alt": "Schermata attuale: il modello di partenza",
+        "html": "<header class='bar'><span class='momo s'>M</span><h1 class='title'>Cantierino</h1><nav class='tools'><button class='icon-btn' aria-label='Condividi'><i class='ic ic-share' aria-hidden='true'></i></button><button class='icon-btn' aria-label='Aiuto'><i class='ic ic-help' aria-hidden='true'></i></button><button class='icon-btn' aria-label='Impostazioni'><i class='ic ic-settings' aria-hidden='true'></i></button></nav></header><main><section class='hero'><div class='momo l'>Momiji</div><p class='bubble'>Ciao! Cominciamo?</p></section><section class='card'><h2>La tua lista</h2><p class='muted'>Scrivi qualcosa e premi Aggiungi.</p><form class='row'><input placeholder='Nuova voce'><button class='btn' type='button'><i class='ic ic-plus' aria-hidden='true'></i>Aggiungi</button></form><ul class='list'><li><span>Esempio</span><button class='icon-btn' aria-label='Elimina'><i class='ic ic-trash' aria-hidden='true'></i></button></li></ul></section></main>"
+      },
+      "dopo": {
+        "altezza": 700,
+        "html": "<header class='bar'><span class='momo s'>M</span><h1 class='title'>Decisioni</h1><nav class='tools'><button class='icon-btn' aria-label='Aggiorna'><i class='ic ic-refresh' aria-hidden='true'></i></button><button class='icon-btn' aria-label='Musica'><i class='ic ic-music-off' aria-hidden='true'></i></button><button class='icon-btn' aria-label='Aiuto'><i class='ic ic-help' aria-hidden='true'></i></button></nav></header><main><div class='hi'><span class='momo m'>Momiji</span><p class='bubble'>3 decisioni ti aspettano. Una alla volta!</p></div><article class='card dec'><p class='k'>Orto smart · P1</p><h2>Sensori: MQTT o HTTP?</h2><div class='sigs'><span class='sig w'><i class='ic ic-info' aria-hidden='true'></i>in attesa da 12 giorni</span></div><div class='btns'><button class='btn'>Decidi</button></div></article><article class='card dec'><p class='k'>Gioco pixel · P1</p><h2>Pubblicare la demo a dicembre?</h2><div class='sigs'><span class='sig'>in attesa da 2 giorni</span></div><div class='btns'><button class='btn'>Decidi</button></div></article><article class='card dec'><p class='k'>Diario di viaggio · P2</p><h2>Rinnovare il dominio?</h2><div class='sigs'><span class='sig'>inviata, in attesa di applicazione</span></div></article><p class='k'>Aggiornato alle 16:42</p></main><nav class='tabbar' aria-label='Schede'><button class='tab' aria-current='page'><i class='ic ic-check' aria-hidden='true'></i>Decisioni<i class='badge' aria-hidden='true'>3</i><span class='sr'>, 3 in attesa</span></button><button class='tab'><i class='ic ic-cloud' aria-hidden='true'></i>Progetti</button><button class='tab'><i class='ic ic-refresh' aria-hidden='true'></i>Attività</button><button class='tab'><i class='ic ic-settings' aria-hidden='true'></i>Impostazioni</button></nav>"
+      },
+      "gruppo": "struttura"
+    },
+    {
+      "id": "P2",
+      "titolo": "Scheda «Oggi» + Progetti + Attività, impostazioni nell'ingranaggio",
+      "descrizione": "La prima scheda raccoglie tutto ciò che chiede attenzione: decisioni, scadenze, progetti P1 fermi, PR vecchie. Le impostazioni tornano nell'ingranaggio in alto, come nelle altre app del modello.",
+      "regole": [
+        "R11",
+        "R12",
+        "R13"
+      ],
+      "lavoro": "medio",
+      "pro": [
+        "Una sola schermata risponde a «cosa devo fare oggi?»",
+        "Tre schede, più spazio e meno scelte",
+        "Impostazioni come nelle altre tue app"
+      ],
+      "contro": [
+        "Cambia R-UI-01 (da 4 a 3 schede)",
+        "La scheda «Oggi» si allunga se i segnali sono tanti",
+        "Cambia anche il giro guidato (R-TOUR-01: 3 schede invece di 4)"
+      ],
+      "dispositivo": "phone",
+      "dopo": {
+        "altezza": 760,
+        "html": "<header class='bar'><span class='momo s'>M</span><h1 class='title'>Oggi</h1><nav class='tools'><button class='icon-btn' aria-label='Aggiorna'><i class='ic ic-refresh' aria-hidden='true'></i></button><button class='icon-btn' aria-label='Musica'><i class='ic ic-music-off' aria-hidden='true'></i></button><button class='icon-btn' aria-label='Impostazioni'><i class='ic ic-settings' aria-hidden='true'></i></button></nav></header><main><div class='hi'><span class='momo m'>Momiji</span><p class='bubble'>Due cose urgenti, il resto procede bene.</p></div><h2 class='sec'>Da decidere <i class='badge' aria-hidden='true'>3</i><span class='sr'>, 3 in attesa</span></h2><ul class='mini-list'><li><span><b>Sensori: MQTT o HTTP?</b><br><span class='k'>Orto smart · da 12 giorni</span></span><button class='btn'>Decidi</button></li><li><span><b>Demo a dicembre?</b><br><span class='k'>Gioco pixel · da 2 giorni</span></span><button class='btn'>Decidi</button></li><li><span><b>Rinnovare il dominio?</b><br><span class='k'>Diario di viaggio · inviata</span></span></li></ul><h2 class='sec'>Da tenere d'occhio</h2><div class='sigs'><span class='sig w'><i class='ic ic-info' aria-hidden='true'></i>Orto smart (P1) fermo da 9 giorni</span><span class='sig w'><i class='ic ic-info' aria-hidden='true'></i>Gioco pixel: scadenza tra 13 giorni</span><span class='sig w'><i class='ic ic-info' aria-hidden='true'></i>2 PR aperte da più di 7 giorni</span></div><h2 class='sec'>Ultimi 7 giorni</h2><div class='stats'><div><b>34</b><span class='k'>commit</span></div><div><b>3</b><span class='k'>PR aperte</span></div><div><b>2</b><span class='k'>progetti attivi</span></div></div></main><nav class='tabbar' style='--n:3' aria-label='Schede'><button class='tab' aria-current='page'><i class='ic ic-check' aria-hidden='true'></i>Oggi<i class='badge' aria-hidden='true'>3</i><span class='sr'>, 3 in attesa</span></button><button class='tab'><i class='ic ic-cloud' aria-hidden='true'></i>Progetti</button><button class='tab'><i class='ic ic-refresh' aria-hidden='true'></i>Attività</button></nav>"
+      },
+      "gruppo": "struttura"
+    },
+    {
+      "id": "P3",
+      "titolo": "Una sola pagina di progetti, decisioni dentro ogni progetto",
+      "descrizione": "Niente schede: una lista di progetti ordinata per priorità, ognuno con avanzamento, attività recente e le sue decisioni. Tocchi la scheda del progetto per il dettaglio. Filtri in alto; impostazioni nell’ingranaggio.",
+      "regole": [
+        "R10",
+        "R11",
+        "R12",
+        "R13"
+      ],
+      "lavoro": "medio",
+      "pro": [
+        "La più semplice: una pagina sola",
+        "Ogni decisione si vede nel suo contesto (avanzamento, attività)"
+      ],
+      "contro": [
+        "Cambia R-UI-01 (niente schede) e il giro guidato R-TOUR-01",
+        "Con molti progetti le decisioni finiscono in fondo alla pagina",
+        "Nessuna vista d’insieme dell’attività",
+        "Ogni scheda di progetto ha più azioni"
+      ],
+      "dispositivo": "phone",
+      "dopo": {
+        "altezza": 760,
+        "html": "<header class='bar'><span class='momo s'>M</span><h1 class='title'>Cantierino</h1><nav class='tools'><button class='icon-btn' aria-label='Aggiorna'><i class='ic ic-refresh' aria-hidden='true'></i></button><button class='icon-btn' aria-label='Musica'><i class='ic ic-music-off' aria-hidden='true'></i></button><button class='icon-btn' aria-label='Impostazioni'><i class='ic ic-settings' aria-hidden='true'></i></button></nav></header><main><div class='hi'><span class='momo m'>Momiji</span><p class='bubble'>4 progetti, 2 aspettano te.</p></div><div class='chips' role='group' aria-label='Filtro'><button class='btn' aria-pressed='true'><i class='ic ic-check' aria-hidden='true'></i>Tutti</button><button class='btn soft' aria-pressed='false'>Da decidere</button><button class='btn soft' aria-pressed='false'>P1</button></div><article class='card proj'><div class='ph'><h2>Orto smart</h2><span class='pri'>P1</span></div><div class='sigs'><span class='sig w'><i class='ic ic-info' aria-hidden='true'></i>fermo da 9 giorni</span></div><div class='spark' aria-hidden='true'><i style='height:60%'></i><i style='height:40%'></i><i style='height:80%'></i><i style='height:20%'></i><i style='height:0'></i><i style='height:0'></i><i style='height:0'></i></div><div class='inline-dec'><p><b>Sensori: MQTT o HTTP?</b> · da 12 giorni</p><div class='btns'><button class='btn'>Decidi</button></div></div></article><article class='card proj'><div class='ph'><h2>Gioco pixel</h2><span class='pri'>P1</span></div><div class='prog' aria-hidden='true'><i style='width:80%'></i></div><p class='k'>80%</p><div class='sigs'><span class='sig w'><i class='ic ic-info' aria-hidden='true'></i>scadenza tra 13 giorni</span></div><div class='spark' aria-hidden='true'><i style='height:30%'></i><i style='height:70%'></i><i style='height:90%'></i><i style='height:50%'></i><i style='height:100%'></i><i style='height:60%'></i><i style='height:80%'></i></div><div class='inline-dec'><p><b>Pubblicare la demo a dicembre?</b> · da 2 giorni</p><div class='btns'><button class='btn'>Decidi</button></div></div></article><article class='card proj'><div class='ph'><h2>Diario di viaggio</h2><span class='pri'>P2</span></div><div class='prog' aria-hidden='true'><i style='width:45%'></i></div><p class='k'>45% · 1 decisione inviata</p></article></main>"
+      },
+      "gruppo": "struttura"
+    },
+    {
+      "id": "P4",
+      "gruppo": "struttura",
+      "titolo": "Sintesi: «Oggi» + Progetti con le decisioni dentro + Attività",
+      "descrizione": "La struttura di P2 (si apre su «Oggi», con il numero di decisioni sulla scheda come in P1), ma la scheda Progetti usa le card di P3: avanzamento, attività e decisioni del progetto insieme. Impostazioni nell'ingranaggio.",
+      "regole": [
+        "R10",
+        "R11",
+        "R12",
+        "R13"
+      ],
+      "lavoro": "medio",
+      "pro": [
+        "Prende il meglio delle tre: «cosa faccio oggi» e il contesto di ogni progetto",
+        "Decidi da «Oggi» o dentro il progetto, la decisione è la stessa",
+        "Tre schede, impostazioni come nelle altre tue app"
+      ],
+      "contro": [
+        "Cambia R-UI-01 e il giro guidato R-TOUR-01 (3 schede)",
+        "Una decisione compare in due posti: va tenuta allineata"
+      ],
+      "dispositivo": "phone",
+      "dopo": {
+        "altezza": 760,
+        "html": "<header class='bar'><span class='momo s'>M</span><h1 class='title'>Progetti</h1><nav class='tools'><button class='icon-btn' aria-label='Aggiorna'><i class='ic ic-refresh' aria-hidden='true'></i></button><button class='icon-btn' aria-label='Musica'><i class='ic ic-music-off' aria-hidden='true'></i></button><button class='icon-btn' aria-label='Impostazioni'><i class='ic ic-settings' aria-hidden='true'></i></button></nav></header><main><div class='chips' role='group' aria-label='Filtro'><button class='btn' aria-pressed='true'><i class='ic ic-check' aria-hidden='true'></i>Tutti</button><button class='btn soft' aria-pressed='false'>Con decisioni</button><button class='btn soft' aria-pressed='false'>P1</button></div><article class='card proj'><div class='ph'><h2>Orto smart</h2><span class='pri'>P1</span></div><div class='sigs'><span class='sig w'><i class='ic ic-info' aria-hidden='true'></i>fermo da 9 giorni</span></div><div class='spark' aria-hidden='true'><i style='height:60%'></i><i style='height:40%'></i><i style='height:80%'></i><i style='height:20%'></i><i style='height:0'></i><i style='height:0'></i><i style='height:0'></i></div><div class='inline-dec'><p><b>Sensori: MQTT o HTTP?</b> · da 12 giorni</p><div class='btns'><button class='btn'>Decidi</button></div></div></article><article class='card proj'><div class='ph'><h2>Gioco pixel</h2><span class='pri'>P1</span></div><div class='prog' aria-hidden='true'><i style='width:80%'></i></div><p class='k'>80%</p><div class='sigs'><span class='sig w'><i class='ic ic-info' aria-hidden='true'></i>scadenza tra 13 giorni</span></div><div class='spark' aria-hidden='true'><i style='height:30%'></i><i style='height:70%'></i><i style='height:90%'></i><i style='height:50%'></i><i style='height:100%'></i><i style='height:60%'></i><i style='height:80%'></i></div><div class='inline-dec'><p><b>Pubblicare la demo a dicembre?</b> · da 2 giorni</p><div class='btns'><button class='btn'>Decidi</button></div></div></article><article class='card proj'><div class='ph'><h2>Diario di viaggio</h2><span class='pri'>P2</span></div><div class='prog' aria-hidden='true'><i style='width:45%'></i></div><p class='k'>45% · 1 decisione inviata</p></article></main><nav class='tabbar' style='--n:3' aria-label='Schede'><button class='tab'><i class='ic ic-check' aria-hidden='true'></i>Oggi<i class='badge' aria-hidden='true'>3</i><span class='sr'>, 3 in attesa</span></button><button class='tab' aria-current='page'><i class='ic ic-cloud' aria-hidden='true'></i>Progetti</button><button class='tab'><i class='ic ic-refresh' aria-hidden='true'></i>Attività</button></nav>"
+      }
+    },
+    {
+      "id": "P5",
+      "titolo": "Palette dei colori",
+      "descrizione": "Tre palette nuove, diverse da quelle delle tue app (rosa, pesca, crema, azzurro, blu notte, viola, menta). Anteprima sulla scheda «Oggi». Tutte con contrasti AA; il tema scuro, l'alto contrasto e quello per daltonici si ricavano dalla scelta.",
+      "regole": [
+        "R04",
+        "R09",
+        "R10"
+      ],
+      "lavoro": "piccolo",
+      "pro": [
+        "Cantierino si riconosce subito tra le tue app"
+      ],
+      "contro": [
+        "L'icona dell'app e la mascotte vanno ridisegnate sulla palette scelta"
+      ],
+      "dispositivo": "phone",
+      "varianti": [
+        {
+          "id": "A",
+          "titolo": "Acero e muschio",
+          "dopo": {
+            "altezza": 760,
+            "css": "html:root{--bg:#f7f6f0;--surface:#ffffff;--ink:#2a3226;--muted:#5b6455;--line:#dfe3d4;--accent:#b02e1f;--accent-ink:#ffffff;--soft:#e3ebd9;--soft-ink:#2f4a22;--warn:#8a5a00;--focus:#b02e1f;--shadow:0 6px 18px rgb(40 40 50 / .10)}",
+            "html": "<header class='bar'><span class='momo s'>M</span><h1 class='title'>Oggi</h1><nav class='tools'><button class='icon-btn' aria-label='Aggiorna'><i class='ic ic-refresh' aria-hidden='true'></i></button><button class='icon-btn' aria-label='Musica'><i class='ic ic-music-off' aria-hidden='true'></i></button><button class='icon-btn' aria-label='Impostazioni'><i class='ic ic-settings' aria-hidden='true'></i></button></nav></header><main><div class='hi'><span class='momo m'>Momiji</span><p class='bubble'>Due cose urgenti, il resto procede bene.</p></div><h2 class='sec'>Da decidere <i class='badge' aria-hidden='true'>3</i><span class='sr'>, 3 in attesa</span></h2><ul class='mini-list'><li><span><b>Sensori: MQTT o HTTP?</b><br><span class='k'>Orto smart · da 12 giorni</span></span><button class='btn'>Decidi</button></li><li><span><b>Demo a dicembre?</b><br><span class='k'>Gioco pixel · da 2 giorni</span></span><button class='btn'>Decidi</button></li><li><span><b>Rinnovare il dominio?</b><br><span class='k'>Diario di viaggio · inviata</span></span></li></ul><h2 class='sec'>Da tenere d'occhio</h2><div class='sigs'><span class='sig w'><i class='ic ic-info' aria-hidden='true'></i>Orto smart (P1) fermo da 9 giorni</span><span class='sig w'><i class='ic ic-info' aria-hidden='true'></i>Gioco pixel: scadenza tra 13 giorni</span><span class='sig w'><i class='ic ic-info' aria-hidden='true'></i>2 PR aperte da più di 7 giorni</span></div><h2 class='sec'>Ultimi 7 giorni</h2><div class='stats'><div><b>34</b><span class='k'>commit</span></div><div><b>3</b><span class='k'>PR aperte</span></div><div><b>2</b><span class='k'>progetti attivi</span></div></div></main><nav class='tabbar' style='--n:3' aria-label='Schede'><button class='tab' aria-current='page'><i class='ic ic-check' aria-hidden='true'></i>Oggi<i class='badge' aria-hidden='true'>3</i><span class='sr'>, 3 in attesa</span></button><button class='tab'><i class='ic ic-cloud' aria-hidden='true'></i>Progetti</button><button class='tab'><i class='ic ic-refresh' aria-hidden='true'></i>Attività</button></nav>"
+          }
+        },
+        {
+          "id": "B",
+          "titolo": "Indaco e senape",
+          "dopo": {
+            "altezza": 760,
+            "css": "html:root{--bg:#f5f4f8;--surface:#ffffff;--ink:#23253a;--muted:#585a72;--line:#dcdbe8;--accent:#3d4a9e;--accent-ink:#ffffff;--soft:#f6e7b8;--soft-ink:#5a4300;--warn:#8a5a00;--focus:#3d4a9e;--shadow:0 6px 18px rgb(40 40 50 / .10)}",
+            "html": "<header class='bar'><span class='momo s'>M</span><h1 class='title'>Oggi</h1><nav class='tools'><button class='icon-btn' aria-label='Aggiorna'><i class='ic ic-refresh' aria-hidden='true'></i></button><button class='icon-btn' aria-label='Musica'><i class='ic ic-music-off' aria-hidden='true'></i></button><button class='icon-btn' aria-label='Impostazioni'><i class='ic ic-settings' aria-hidden='true'></i></button></nav></header><main><div class='hi'><span class='momo m'>Momiji</span><p class='bubble'>Due cose urgenti, il resto procede bene.</p></div><h2 class='sec'>Da decidere <i class='badge' aria-hidden='true'>3</i><span class='sr'>, 3 in attesa</span></h2><ul class='mini-list'><li><span><b>Sensori: MQTT o HTTP?</b><br><span class='k'>Orto smart · da 12 giorni</span></span><button class='btn'>Decidi</button></li><li><span><b>Demo a dicembre?</b><br><span class='k'>Gioco pixel · da 2 giorni</span></span><button class='btn'>Decidi</button></li><li><span><b>Rinnovare il dominio?</b><br><span class='k'>Diario di viaggio · inviata</span></span></li></ul><h2 class='sec'>Da tenere d'occhio</h2><div class='sigs'><span class='sig w'><i class='ic ic-info' aria-hidden='true'></i>Orto smart (P1) fermo da 9 giorni</span><span class='sig w'><i class='ic ic-info' aria-hidden='true'></i>Gioco pixel: scadenza tra 13 giorni</span><span class='sig w'><i class='ic ic-info' aria-hidden='true'></i>2 PR aperte da più di 7 giorni</span></div><h2 class='sec'>Ultimi 7 giorni</h2><div class='stats'><div><b>34</b><span class='k'>commit</span></div><div><b>3</b><span class='k'>PR aperte</span></div><div><b>2</b><span class='k'>progetti attivi</span></div></div></main><nav class='tabbar' style='--n:3' aria-label='Schede'><button class='tab' aria-current='page'><i class='ic ic-check' aria-hidden='true'></i>Oggi<i class='badge' aria-hidden='true'>3</i><span class='sr'>, 3 in attesa</span></button><button class='tab'><i class='ic ic-cloud' aria-hidden='true'></i>Progetti</button><button class='tab'><i class='ic ic-refresh' aria-hidden='true'></i>Attività</button></nav>"
+          }
+        },
+        {
+          "id": "C",
+          "titolo": "Petrolio e ambra",
+          "dopo": {
+            "altezza": 760,
+            "css": "html:root{--bg:#f3f7f6;--surface:#ffffff;--ink:#1e2e2e;--muted:#4f6262;--line:#d3e1df;--accent:#126a6a;--accent-ink:#ffffff;--soft:#fbe3b5;--soft-ink:#6a4200;--warn:#8a5a00;--focus:#126a6a;--shadow:0 6px 18px rgb(40 40 50 / .10)}",
+            "html": "<header class='bar'><span class='momo s'>M</span><h1 class='title'>Oggi</h1><nav class='tools'><button class='icon-btn' aria-label='Aggiorna'><i class='ic ic-refresh' aria-hidden='true'></i></button><button class='icon-btn' aria-label='Musica'><i class='ic ic-music-off' aria-hidden='true'></i></button><button class='icon-btn' aria-label='Impostazioni'><i class='ic ic-settings' aria-hidden='true'></i></button></nav></header><main><div class='hi'><span class='momo m'>Momiji</span><p class='bubble'>Due cose urgenti, il resto procede bene.</p></div><h2 class='sec'>Da decidere <i class='badge' aria-hidden='true'>3</i><span class='sr'>, 3 in attesa</span></h2><ul class='mini-list'><li><span><b>Sensori: MQTT o HTTP?</b><br><span class='k'>Orto smart · da 12 giorni</span></span><button class='btn'>Decidi</button></li><li><span><b>Demo a dicembre?</b><br><span class='k'>Gioco pixel · da 2 giorni</span></span><button class='btn'>Decidi</button></li><li><span><b>Rinnovare il dominio?</b><br><span class='k'>Diario di viaggio · inviata</span></span></li></ul><h2 class='sec'>Da tenere d'occhio</h2><div class='sigs'><span class='sig w'><i class='ic ic-info' aria-hidden='true'></i>Orto smart (P1) fermo da 9 giorni</span><span class='sig w'><i class='ic ic-info' aria-hidden='true'></i>Gioco pixel: scadenza tra 13 giorni</span><span class='sig w'><i class='ic ic-info' aria-hidden='true'></i>2 PR aperte da più di 7 giorni</span></div><h2 class='sec'>Ultimi 7 giorni</h2><div class='stats'><div><b>34</b><span class='k'>commit</span></div><div><b>3</b><span class='k'>PR aperte</span></div><div><b>2</b><span class='k'>progetti attivi</span></div></div></main><nav class='tabbar' style='--n:3' aria-label='Schede'><button class='tab' aria-current='page'><i class='ic ic-check' aria-hidden='true'></i>Oggi<i class='badge' aria-hidden='true'>3</i><span class='sr'>, 3 in attesa</span></button><button class='tab'><i class='ic ic-cloud' aria-hidden='true'></i>Progetti</button><button class='tab'><i class='ic ic-refresh' aria-hidden='true'></i>Attività</button></nav>"
+          }
+        }
+      ]
+    }
+  ]
+}
