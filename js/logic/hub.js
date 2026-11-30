@@ -45,3 +45,10 @@ export function signals(p, stats = {}, today, lim = LIMITS) {
 
 /** Totale delle decisioni in attesa (numero sulla scheda «Oggi»). */
 export const pendingCount = projects => projects.reduce((n, p) => n + p.pending.length, 0);
+
+/** Modalità «solo statistiche» (R-DATI-05): progetti ricavati dai repo scelti. */
+export const projectsFromRepos = repos => sortProjects(repos.map(repo => ({ id: repo.split("/")[1], name: repo.split("/")[1], repo, priority: "P2",
+  status: "", progress: null, milestone: "", deadline: null, pending: [], partOf: null })));
+
+/** Giorni alla scadenza di un token (null se non nota). */
+export const daysLeft = (iso, today) => (iso ? daysBetween(today, iso.slice(0, 10)) : null);

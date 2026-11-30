@@ -40,3 +40,15 @@ test("gh: errori → cosa fare", () => {
   assert.equal(classify(404).kind, "missing");
   assert.equal(classify(502).kind, "retry");
 });
+
+import { parseVerify, newTokenUrl, openIssuesRequest } from "../js/logic/gh.js";
+test("gh: verifica token, link di creazione, issue aperte", () => {
+  const v = parseVerify([{ full_name: "org/a" }, { full_name: "me/b" }, { full_name: "org/c" }], "2027-02-28 10:00:00 UTC");
+  assert.deepEqual(v.owners, ["org", "me"]);
+  assert.equal(v.expires, "2027-02-28T10:00:00.000Z");
+  assert.equal(parseVerify([], null).expires, null);
+  const u = new URL(newTokenUrl("org"));
+  assert.equal(u.searchParams.get("issues"), "write");
+  assert.equal(u.searchParams.get("target_name"), "org");
+  assert.match(openIssuesRequest("me/hub").url, /labels=cantierino%3Adecisione/);
+});

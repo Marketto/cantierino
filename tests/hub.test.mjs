@@ -29,3 +29,10 @@ test("hub: segnali con numeri, mai solo colore", () => {
   assert.deepEqual(signals({ ...a, deadline: "2026-11-25", pending: [] }, {}, "2026-11-30"), [{ type: "overdue", days: 5 }]);
   assert.equal(daysBetween("2026-11-30", "2026-12-01"), 1);
 });
+
+import { projectsFromRepos, daysLeft } from "../js/logic/hub.js";
+test("hub: solo statistiche e giorni alla scadenza", () => {
+  assert.deepEqual(projectsFromRepos(["me/zeta", "me/alfa"]).map(p => p.id), ["alfa", "zeta"]);
+  assert.equal(daysLeft("2026-12-06T00:00:00Z", "2026-11-30"), 6);
+  assert.equal(daysLeft(null, "2026-11-30"), null);
+});

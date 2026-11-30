@@ -68,3 +68,31 @@ export function classify(status, headers = {}) {
   if (status === 404) return { kind: "missing" };
   return status >= 500 ? { kind: "retry" } : { kind: "other" };
 }
+
+/** Verifica di un token: i repo che vede (il proprietario si ricava da qui, non da /user). */
+export const verifyRequest = () => ({ url: `${API}/user/repos?per_page=100&sort=pushed` });
+
+/** Repo visti + scadenza (header che il browser può non esporre: allora null). */
+export function parseVerify(repos, expiration) {
+  const list = (Array.isArray(repos) ? repos : []).map(r => r.full_name).filter(Boolean);
+  const count = {};
+  for (const r of list) { const o = r.split("/")[0]; count[o] = (count[o] || 0) + 1; }
+  const owners = Object.keys(count).sort((a, b) => count[b] - count[a]);
+  const t = expiration ? Date.parse(expiration.replace(" UTC", "Z").replace(" ", "T")) : NaN;
+  return { owners, repos: list, expires: Number.isNaN(t) ? null : new Date(t).toISOString() };
+}
+
+/** Link per creare un token fine-grained già compilato (D2: Issues in scrittura). I repo si scelgono su GitHub. */
+export function newTokenUrl(owner) {
+  const p = new URLSearchParams({ name: "Cantierino", description: "Cruscotto Cantierino: lettura dei progetti e invio delle decisioni (issue).",
+    expires_in: "90", metadata: "read", contents: "read", pull_requests: "read", issues: "write" });
+  if (owner) p.set("target_name", owner);
+  return `https://github.com/settings/personal-access-tokens/new?${p}`;
+}
+
+/** Decisioni inviate e non ancora applicate (R-DEC-03): issue aperte con le nostre etichette. */
+export function openIssuesRequest(repo) {
+  const { owner, name } = split(repo);
+  return { url: `${API}/repos/${owner}/${name}/issues?state=open&per_page=100&labels=${encodeURIComponent(LABELS.decision)}` };
+}
+export const issueCreateUrl = repo => { const { owner, name } = split(repo); return `${API}/repos/${owner}/${name}/issues`; };

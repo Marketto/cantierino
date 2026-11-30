@@ -18,3 +18,19 @@ test("vault: PIN da 6 a 12 cifre", async () => {
   assert.ok(!validPin("12345") && !validPin("12345a") && !validPin(""));
   await assert.rejects(seal("x", "12"), /bad-pin/);
 });
+
+import { createVault, unlockWithPin, unlockWithPrf, changePin, addPrf, updateSecrets, newDataKey } from "../js/logic/vault.js";
+test("cassaforte: chiave dati custodita da PIN e passkey, cambio PIN senza ricifrare", async () => {
+  const o = { iter: 1000 };
+  const { record, dataKey } = await createVault({ tokens: { me: "t" } }, "123456", o);
+  assert.deepEqual((await unlockWithPin(record, "123456")).secrets, { tokens: { me: "t" } });
+  const prf = newDataKey();
+  const r2 = await addPrf(record, dataKey, "cred1", prf);
+  assert.equal((await unlockWithPrf(r2, prf)).dataKey, dataKey);
+  await assert.rejects(unlockWithPrf(r2, newDataKey()), /wrong-key/);
+  const r3 = await changePin(r2, dataKey, "87654321", o);
+  assert.equal(r3.secrets, r2.secrets, "dati non ricifrati");
+  await assert.rejects(unlockWithPin(r3, "123456"), /wrong-pin/);
+  const r4 = await updateSecrets(r3, dataKey, { tokens: {} });
+  assert.deepEqual((await unlockWithPin(r4, "87654321")).secrets, { tokens: {} });
+});
