@@ -8,7 +8,7 @@ export const HUB = {
   coordinator: { statusUpdated: day(1) },
   projects: [
     { id: "gioco", name: "Gioco pixel", repo: "demo/gioco-pixel", priority: "P1", progress: 80, milestone: "demo pubblica", deadline: day(-10), status: "livelli 1–3 pronti", pending: ["Pubblicare la demo a dicembre?"] },
-    { id: "orto", name: "Orto smart", repo: "demo/orto-smart", priority: "P1", progress: 35, status: "sensori in prova", pending: [{ text: "Sensori: MQTT o HTTP?", since: day(12) }] },
+    { id: "orto", name: "Orto smart", repo: "demo/orto-smart", priority: "P1", progress: 35, status: "sensori in prova", pending: [{ text: "Sensori: MQTT o HTTP?", since: day(12), info: "MQTT consuma meno batteria ma serve un broker; HTTP è più semplice e già pronto sul server." }] },
     { id: "diario", name: "Diario di viaggio con un nome abbastanza lungo da andare a capo", repo: "demo/diario-viaggio", priority: "P2", progress: 45, pending: ["Rinnovare il dominio?"] },
     { id: "ricette", name: "Ricette", repo: "demo/ricette", priority: "P3", progress: null, pending: [] },
   ],

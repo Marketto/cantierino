@@ -44,8 +44,8 @@ export function dataFileRequest(repo, path, etag) {
 }
 
 /** R-DEC-01: issue di decisione nel repo dati. */
-export function decisionIssue(project, question, answer) {
-  return { title: `[${project.id}] ${question}`.slice(0, 250), body: `Progetto: ${project.name}\nDecisione: ${question}\n\nRisposta: ${answer}`, labels: [LABELS.decision] };
+export function decisionIssue(project, question, answer, info = "") {
+  return { title: `[${project.id}] ${question}`.slice(0, 250), body: `Progetto: ${project.name}\nDecisione: ${question}${info ? `\nContesto: ${info}` : ""}\n\nRisposta: ${answer}`, labels: [LABELS.decision] };
 }
 
 /** R-DEC-02: issue di cambio priorità. */

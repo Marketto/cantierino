@@ -36,3 +36,8 @@ test("hub: solo statistiche e giorni alla scadenza", () => {
   assert.equal(daysLeft("2026-12-06T00:00:00Z", "2026-11-30"), 6);
   assert.equal(daysLeft(null, "2026-11-30"), null);
 });
+
+test("decisioni: il contesto (info) passa, ripulito; le stringhe semplici hanno info vuota", () => {
+  const h = parseHub({ projects: [{ id: "x", name: "X", repo: "me/x", pending: ["Solo titolo", { text: "Con contesto", info: "  Due righe per capire.  " }] }] });
+  assert.deepEqual(h.projects[0].pending.map(d => d.info), ["", "Due righe per capire."]);
+});

@@ -52,3 +52,9 @@ test("gh: verifica token, link di creazione, issue aperte", () => {
   assert.equal(u.searchParams.get("target_name"), "org");
   assert.match(openIssuesRequest("me/hub").url, /labels=cantierino%3Adecisione/);
 });
+
+test("decisionIssue: il contesto finisce nel corpo dell'issue solo se c'è", () => {
+  const p = { id: "orto", name: "Orto" };
+  assert.match(decisionIssue(p, "MQTT?", "Sì", "Più leggero sui sensori.").body, /Contesto: Più leggero sui sensori\./);
+  assert.doesNotMatch(decisionIssue(p, "MQTT?", "Sì").body, /Contesto/);
+});

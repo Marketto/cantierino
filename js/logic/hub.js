@@ -4,8 +4,9 @@ const DAY = 86400000;
 const day = s => { const t = Date.parse(String(s ?? "").slice(0, 10) + "T00:00:00Z"); return Number.isNaN(t) ? null : t; };
 export const daysBetween = (from, to) => Math.round((day(to) - day(from)) / DAY);
 
-/** Decisione in attesa: stringa o { text, since }. */
-const pend = x => typeof x === "string" ? { text: x, since: null } : x && typeof x.text === "string" ? { text: x.text, since: x.since ?? null } : null;
+/** Decisione in attesa: stringa o { text, since, info }. info = contesto breve (meno di 30 parole) per decidere. */
+const pend = x => typeof x === "string" ? { text: x, since: null, info: "" }
+  : x && typeof x.text === "string" ? { text: x.text, since: x.since ?? null, info: typeof x.info === "string" ? x.info.trim().slice(0, 400) : "" } : null;
 
 /** Valida e normalizza hub.json. Lancia «bad-hub» se non è un file dati usabile. */
 export function parseHub(text) {

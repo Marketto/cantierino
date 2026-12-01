@@ -57,7 +57,7 @@ function setupActions() {
     const sent = () => { render(); mascot.say("sent", "wow"); usage.track("decision"); };
     if (b.dataset.act === "decide" && p) {
       if (!data.secrets()?.data) return toast(t("dec.needData"));
-      decide(p, p.pending[+b.dataset.i].text, { onSent: sent });
+      { const x = p.pending[+b.dataset.i]; decide(p, x.text, { onSent: sent, info: x.info }); }
     }
     if (b.dataset.act === "project" && p) showProject(p, snap, { onSent: sent });
     if (b.dataset.act === "filter") { setFilter(b.dataset.f); render(); document.querySelector(`[data-f="${b.dataset.f}"]`)?.focus(); }

@@ -23,7 +23,7 @@ const commitDaysOf = (snap, p) => snap.stats[p.repo]?.commitDays || [];
 /** Elenco piatto delle decisioni in attesa, con lo stato «inviata». */
 export function pendingList(snap) {
   const sent = new Set(snap.sent || []);
-  return snap.hub.projects.flatMap(p => p.pending.map((d, i) => ({ p, i, text: d.text, since: d.since, sent: sent.has(decisionTitle(p, d.text)) })));
+  return snap.hub.projects.flatMap(p => p.pending.map((d, i) => ({ p, i, text: d.text, since: d.since, info: d.info, sent: sent.has(decisionTitle(p, d.text)) })));
 }
 const toDecide = snap => pendingList(snap).filter(d => !d.sent).length;
 export const badgeCount = snap => (snap ? toDecide(snap) : 0);
@@ -39,7 +39,7 @@ function problems(snap) {
 
 function decisionRow(d) {
   const meta = [d.p.name, d.since ? t("dec.since", { days: daysBetween(d.since, localDay()) }) : ""].filter(Boolean).join(" · ");
-  return `<li><span><b>${esc(d.text)}</b><br><span class="k">${esc(meta)}</span>${d.sent ? `<br>${chip(t("dec.sent"), false)}` : ""}</span>
+  return `<li><span><b>${esc(d.text)}</b>${d.info ? `<br><span class="dec-info">${esc(d.info)}</span>` : ""}<br><span class="k">${esc(meta)}</span>${d.sent ? `<br>${chip(t("dec.sent"), false)}` : ""}</span>
     ${d.sent ? "" : `<button type="button" class="btn" data-act="decide" data-p="${esc(d.p.id)}" data-i="${d.i}" aria-label="${esc(t("dec.decideOn", { text: d.text }))}">${esc(t("dec.decide"))}</button>`}</li>`;
 }
 
@@ -75,7 +75,7 @@ export function renderProjects(el, snap) {
       ${p.progress != null ? `<div class="prog" aria-hidden="true"><i data-w="${p.progress}"></i></div><p class="k">${esc(t("proj.progress", { n: p.progress }))}${p.milestone ? " · " + esc(p.milestone) : ""}</p>` : ""}
       ${sig.length ? `<div class="sigs">${sig.map(s => chip(signalText(p, s))).join("")}</div>` : ""}
       ${st ? bars(daily(st.commitDays, today, 14), "proj.chart14") : `<p class="k">${ic("info")} ${esc(t("proj.noAccess"))}</p>`}
-      ${pend.map(d => `<div class="inline-dec"><p><b>${esc(d.text)}</b></p><div class="btns"><button type="button" class="btn" data-act="decide" data-p="${esc(p.id)}" data-i="${p.pending.indexOf(d)}" aria-label="${esc(t("dec.decideOn", { text: d.text }))}">${esc(t("dec.decide"))}</button></div></div>`).join("")}
+      ${pend.map(d => `<div class="inline-dec"><p><b>${esc(d.text)}</b></p>${d.info ? `<p class="dec-info">${esc(d.info)}</p>` : ""}<div class="btns"><button type="button" class="btn" data-act="decide" data-p="${esc(p.id)}" data-i="${p.pending.indexOf(d)}" aria-label="${esc(t("dec.decideOn", { text: d.text }))}">${esc(t("dec.decide"))}</button></div></div>`).join("")}
       <div class="btns"><button type="button" class="btn soft" data-act="project" data-p="${esc(p.id)}" aria-label="${esc(t("proj.detailsOf", { name: p.name }))}">${esc(t("proj.details"))}</button></div></article>`;
   }).join("") || `<p class="muted">${esc(t("projects.none"))}</p>`;
 }

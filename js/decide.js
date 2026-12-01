@@ -24,12 +24,12 @@ async function send(payload, d, onSent) {
 }
 
 /** «Decidi»: scelte rapide + testo, anteprima di quello che verrà creato, conferma. */
-export function decide(project, text, { onSent } = {}) {
+export function decide(project, text, { onSent, info = "" } = {}) {
   const d = sheet("decide");
   const quick = ["yes", "no", "later"];
   d.innerHTML = `<form method="dialog" class="sheet">
     <div class="sheet-head"><h2 id="decideT">${esc(t("dec.title"))}</h2><button class="icon-btn" value="close" aria-label="${esc(t("ui.close"))}">${ic("close")}</button></div>
-    <p class="k">${esc(project.name)}</p><p><b>${esc(text)}</b></p>
+    <p class="k">${esc(project.name)}</p><p><b>${esc(text)}</b></p>${info ? `<p class="dec-info">${esc(info)}</p>` : ""}
     <fieldset class="field"><legend>${esc(t("dec.answer"))}</legend><div class="seg">${quick.map((q, i) =>
       `<label><input type="radio" name="q" value="${esc(t("dec.q." + q))}"${i === 0 ? " checked" : ""}><span>${esc(t("dec.q." + q))}</span></label>`).join("")}</div></fieldset>
     <label class="field"><span>${esc(t("dec.note"))}</span><textarea id="decNote" class="inp ta" maxlength="2000"></textarea></label>
@@ -37,7 +37,7 @@ export function decide(project, text, { onSent } = {}) {
     <div class="btns"><button class="btn soft" value="close">${esc(t("dec.cancel"))}</button><button type="button" class="btn" data-send>${ic("check")}${esc(t("dec.send"))}</button></div></form>`;
   const payload = () => {
     const q = d.querySelector('input[name="q"]:checked').value, note = d.querySelector("#decNote").value.trim();
-    return decisionIssue(project, text, note ? `${q}. ${note}` : q);
+    return decisionIssue(project, text, note ? `${q}. ${note}` : q, info);
   };
   const prev = () => { const p = payload(); d.querySelector("#decPrev").textContent = t("dec.previewText", { repo: data.secrets().data.repo, title: p.title }); };
   d.querySelector("form").addEventListener("input", prev); prev();

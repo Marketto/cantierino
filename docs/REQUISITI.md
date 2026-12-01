@@ -17,7 +17,7 @@ Scelte del proprietario (2026-11-30): mascotte Momiji (panda rosso), musica con 
 
 ## DATI — Dati dei progetti
 - R-DATI-01 (R18) I dati «umani» si leggono da un file JSON in un repo privato dell'utente (predefinito `hub.json`). Campi:
-  - `projects[]`: id, name, repo, priority, status, progress, milestone, deadline, pending[], partOf;
+  - `projects[]`: id, name, repo, priority, status, progress, milestone, deadline, pending[] (stringa o `{ text, since, info }`: `info` = contesto in meno di 30 parole, mostrato sotto la decisione), partOf;
   - `coordinator.statusUpdated`.
 - R-DATI-02 Un file facoltativo `local-stats.json` nello stesso repo porta i dati che l'API non conosce (modifiche non salvate, ahead/behind), con la propria data.
 - R-DATI-03 (R06) L'ultimo dato è in cache cifrata in IndexedDB: offline l'app lo mostra con «aggiornato alle…».

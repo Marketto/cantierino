@@ -199,6 +199,7 @@ details summary { cursor: pointer; min-height: var(--tap); display: flex; align-
 .spark i { flex: 1; background: var(--accent); border-radius: 2px 2px 0 0; min-height: 2px; }
 .inline-dec { margin-top: var(--s3); padding: var(--s3); border-radius: var(--radius-s); background: var(--soft); color: var(--soft-ink); display: grid; gap: var(--s2); }
 .inline-dec p { margin: 0; }
+.dec-info { font-size: .92rem; line-height: 1.4; margin: 0; }
 .chips { display: flex; gap: var(--s2); overflow-x: auto; padding-bottom: 2px; }
 .chips .btn { flex: none; white-space: nowrap; padding: 0 var(--s4); }
 .warncard { border-color: var(--warn); }
