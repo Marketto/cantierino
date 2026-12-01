@@ -2,11 +2,15 @@
 // La nuova versione resta in attesa e si attiva alla prossima apertura, o subito se l'app manda "skipWaiting".
 const VERSION = "dev";
 const CACHE = "cantierino@" + VERSION; // «@» non può stare in un id: le app sullo stesso dominio non si cancellano le cache
-const CORE = ["./", "index.html", "manifest.webmanifest", "css/style.css", "css/icons.css", "fonts/app-icons.woff2",
-  "js/app.js", "js/config.js", "js/i18n.js", "js/theme.js", "js/ui.js", "js/share.js", "js/install.js", "js/update.js",
-  "js/mascot.js", "js/mascot-live.js", "js/tour.js", "js/legal.js", "js/usage.js", "js/music.js", "js/work.js",
-  "js/store.js", "js/version.js", "js/logic/items.js", "js/logic/backup.js",
-  "locales/it.json", "locales/en.json", "locales/legal/it.json", "locales/legal/en.json", "icons/icon.svg", "icons/icon-192.png"];
+// Tutti i file di js/ (controllato da tests/sw.test.mjs).
+const CORE = [
+  "./", "index.html", "manifest.webmanifest", "css/style.css", "css/icons.css", "fonts/app-icons.woff2",
+  "js/app.js", "js/config.js", "js/i18n.js", "js/install.js", "js/legal.js", "js/mascot-live.js", "js/music.js",
+  "js/share.js", "js/theme.js", "js/tour.js", "js/ui.js", "js/update.js", "js/usage.js", "js/version.js",
+  "js/work.js", "js/tabs.js", "js/passkey.js", "js/data.js", "js/github.js", "js/views.js", "js/decide.js",
+  "js/connect.js", "js/unlock.js", "js/ghpage.js", "js/mascot.js", "js/logic/backup.js", "js/logic/vault.js",
+  "js/logic/hub.js", "js/logic/gh.js", "locales/it.json", "locales/en.json", "locales/legal/it.json",
+  "locales/legal/en.json", "icons/icon.svg", "icons/icon-192.png"];
 // Se un file manca l'installazione fallisce e il browser riprova: meglio che un'app «offline» senza cache.
 self.addEventListener("install", e => e.waitUntil(caches.open(CACHE).then(c => c.addAll(CORE))));
 self.addEventListener("message", e => { if (e.data === "skipWaiting") self.skipWaiting(); });
