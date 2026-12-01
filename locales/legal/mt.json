@@ -1,0 +1,40 @@
+{
+  "title": "Avviż dwar il-privatezza u termini ta' użu ta' Cantierino",
+  "updated": "Verżjoni {v}",
+  "summary": [
+    "Cantierino jaqra r-repositories tiegħek ta' GitHub bit-token li tidħol. L-iżviluppatur qatt ma jirċievi jew jara t-token jew id-data tiegħek.",
+    "It-tokens u d-data jibqgħu biss fuq dan l-apparat, encrypted bil-PIN tiegħek (jew b'passkey, jekk tixgħelha).",
+    "L-app titkellem biss ma' GitHub. Meta tibgħat deċiżjoni jew tibdel prijorità, toħloq issue fir-repository tiegħek f'ismek.",
+    "M'hemm bżonn ta' ebda kont tal-app, u m'hemm ebda reklami, analytics jew cookies.",
+    "Tuża l-app fuq responsabbiltà tiegħek: aqra d-dikjarazzjoni ta' esklużjoni t'hawn taħt."
+  ],
+  "disclaimerTitle": "Dikjarazzjoni ta' esklużjoni",
+  "disclaimer": "L-app hija pprovduta b'xejn \"kif inhi\", mingħajr garanziji ta' xi tip. Billi tinstallaha u tużaha fuq l-apparat tiegħek taqbel li l-iżviluppatur mhuwiex responsabbli għal danni diretti jew indiretti, telf ta' data, ħsarat fl-apparat, azzjonijiet li saru fuq il-kont tiegħek ta' GitHub bit-token li dħalt (inklużi l-issues maħluqa meta tibgħat deċiżjonijiet) jew deċiżjonijiet li ttieħdu abbażi ta' dak li turi l-app. Inti tagħżel il-permessi u l-iskadenza tat-token u żżomm il-PIN tiegħek sigur: jekk tinsih, id-data ssejvjata ma tistax tiġi rkuprata u se jkollok terġa' tgħaqqad GitHub.",
+  "approve": "Naċċetta espressament id-dikjarazzjoni ta' esklużjoni.",
+  "privacy": [
+    ["h", "1. Min huwa responsabbli"],
+    ["p", "Cantierino hija app b'xejn u open source żviluppata minn Marketto fuq bażi mhux professjonali. L-iżviluppatur m'għandux servers u ma jirċievix u ma jaħżinx id-data li tuża: l-ipproċessar isir fuq l-apparat tiegħek għal skopijiet purament personali jew domestiċi (l-Artikolu 2(2)(c) tar-Regolament tal-UE 2016/679). Mistoqsijiet: github.com/Marketto/cantierino/issues."],
+    ["h", "2. Liema data u fejn"],
+    ["p", "Fuq l-apparat, fl-ħażna tal-browser, l-app issejvja: it-tokens ta' GitHub li tidħol (wieħed għal kull sid ta' repositories) bl-iskadenza tagħhom, ir-repository tad-data u l-fajl li tagħżel, il-lista ta' repositories li għandhom jiġu segwiti u kopja tal-aħħar data niżżlet. Dan kollu huwa encrypted (AES-GCM) b'ċavetta protetta mill-PIN tiegħek u, jekk tixgħelha, minn passkey. Il-lingwa, it-tema u l-kunsensi jinħażnu mingħajr encryption. Tħassar kollox b'“Insa kollox” fil-paġna ta' GitHub fis-Settings, jew billi tnaddaf id-data tas-sit fil-browser."],
+    ["h", "3. GitHub"],
+    ["p", "L-app titkellem direttament mill-browser tiegħek ma' api.github.com bl-użu tat-token tiegħek, mingħajr servers bejniethom. Taqra l-lista ta' repositories li t-token jista' jaċċessa, il-fajl tad-data, commits, pull requests u issues miftuħin. Tikteb biss meta titlobha: toħloq issue fir-repository tad-data meta tibgħat deċiżjoni jew talba għal bidla fil-prijorità. GitHub Inc. jipproċessa din id-data skont l-avviż tiegħu stess (GitHub General Privacy Statement)."],
+    ["h", "4. Passkey"],
+    ["p", "Jekk tixgħel il-ftuħ bil-passkey, iċ-ċavetta tinħoloq u tinżamm mill-apparat tiegħek jew mill-password manager li tuża (pereżempju dak ta' Google, Apple jew Microsoft), skont ir-regoli tagħhom. L-app tirċievi biss valur sigriet użat biex jinfetħu d-data encrypted: qatt ma tirċievi s-swaba' tiegħek, wiċċek jew il-kodiċi tal-apparat."],
+    ["h", "5. Hosting"],
+    ["p", "L-app hija ppubblikata fuq GitHub Pages (GitHub Inc.), li, bħal kull sit web, jirċievi d-data teknika ta' kull talba (indirizz IP, browser, data u ħin). M'hemm ebda analytics tal-użu, reklami jew cookies."],
+    ["h", "6. Id-drittijiet tiegħek"],
+    ["p", "Int tikkontrolla d-data kollha: thassarha mill-apparat kif deskritt fit-taqsima 2. Tista' tirrevoka token fi kwalunkwe ħin mis-settings tal-kont tiegħek ta' GitHub. L-issues maħluqin mill-app jibqgħu fir-repository tiegħek sakemm tagħlaqhom jew thassarhom fuq GitHub. Għad-data pproċessata minn GitHub, japplikaw l-avviż tiegħu stess u d-drittijiet li jagħtik."]
+  ],
+  "terms": [
+    ["h", "1. L-użu tal-app"],
+    ["p", "Tista' tuża Cantierino liberament għal skopijiet personali. Il-kodiċi huwa disponibbli taħt il-liċenzja MIT."],
+    ["h", "2. Il-kont tiegħek ta' GitHub"],
+    ["p", "Int responsabbli għat-tokens li tidħol u għal dak li jippermettu. Nirrakkomandaw tokens fine-grained, limitati għar-repositories li għandek bżonn, bi aċċess ta' kitba għall-issues biss u b'data ta' skadenza. L-użu ta' GitHub permezz tal-app jibqa' suġġett għat-Termini tas-Servizz ta' GitHub. L-app toħloq issues biss wara li tikkonferma."],
+    ["h", "3. Mingħajr garanzija"],
+    ["p", "L-app hija pprovduta \"kif inhi\". L-iżviluppatur ma jiggarantixxix li hija ħielsa mill-iżbalji, dejjem disponibbli, kompatibbli ma' bidliet futuri ta' GitHub jew xierqa għal skop partikolari. Id-data murija tista' tkun mhux kompluta jew skaduta."],
+    ["h", "4. Limitazzjoni tar-responsabbiltà"],
+    ["p", "Safejn il-liġi tippermetti, l-iżviluppatur mhuwiex responsabbli għal danni li jirriżultaw mill-użu jew mill-impossibbiltà li tuża l-app fuq l-apparat tiegħek, inkluż telf ta' data, użu ħażin ta' token u azzjonijiet li saru fuq il-kont tiegħek ta' GitHub."],
+    ["h", "5. Bidliet"],
+    ["p", "Dawn it-termini jistgħu jinbidlu b'verżjonijiet ġodda tal-app: jekk jiġri hekk, nitolbuk terġa' taċċettahom."]
+  ]
+}

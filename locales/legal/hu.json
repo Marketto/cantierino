@@ -1,0 +1,40 @@
+{
+  "title": "A Cantierino adatvédelmi tájékoztatója és felhasználási feltételei",
+  "updated": "{v} verzió",
+  "summary": [
+    "A Cantierino az általad megadott tokennel olvassa a GitHub-repóidat. A fejlesztő soha nem kapja meg és nem látja a tokenedet vagy az adataidat.",
+    "A tokenek és az adatok kizárólag ezen az eszközön maradnak, a PIN-kódoddal (vagy passkey-jel, ha bekapcsolod) titkosítva.",
+    "Az alkalmazás csak a GitHubbal kommunikál. Amikor döntést küldesz vagy prioritást módosítasz, a nevedben issue-t hoz létre a repódban.",
+    "Nincs szükség alkalmazásfiókra, és nincsenek hirdetések, analitika vagy sütik.",
+    "Az alkalmazást saját felelősségedre használod: olvasd el az alábbi felelősségkizárást."
+  ],
+  "disclaimerTitle": "Felelősségkizárás",
+  "disclaimer": "Az alkalmazást ingyenesen, „adott állapotában” nyújtjuk, bárminemű garancia nélkül. Az alkalmazás telepítésével és az eszközödön való használatával elfogadod, hogy a fejlesztő nem felel a közvetlen vagy közvetett károkért, adatvesztésért, az eszköz meghibásodásáért, a megadott tokennel a GitHub-fiókodon végrehajtott műveletekért (beleértve a döntések küldésekor létrehozott issue-kat), sem az alkalmazás által mutatottak alapján hozott döntésekért. A token jogosultságait és lejáratát te választod meg, és te őrzöd a PIN-kódodat: ha elfelejted, a mentett adatok nem állíthatók helyre, és újra csatlakoztatnod kell a GitHubot.",
+  "approve": "Kifejezetten elfogadom a felelősségkizárást.",
+  "privacy": [
+    ["h", "1. Ki a felelős"],
+    ["p", "A Cantierino ingyenes, nyílt forráskódú alkalmazás, amelyet a Marketto nem szakmai alapon fejleszt. A fejlesztőnek nincsenek szerverei, és nem kapja meg, illetve nem tárolja az általad használt adatokat: a feldolgozás az eszközödön történik, kizárólag személyes vagy háztartási célra (az (EU) 2016/679 rendelet 2. cikk (2) bekezdés c) pontja). Kérdések: github.com/Marketto/cantierino/issues."],
+    ["h", "2. Milyen adatok és hol"],
+    ["p", "Az eszközön, a böngésző tárhelyén az alkalmazás a következőket menti: az általad megadott GitHub-tokeneket (repótulajdonosonként egyet) a lejáratukkal, a kiválasztott adatrepót és fájlt, a követendő repók listáját és az utoljára letöltött adatok másolatát. Mindez titkosítva van (AES-GCM) egy kulccsal, amelyet a PIN-ed és – ha bekapcsolod – egy passkey véd. A nyelv, a téma és a hozzájárulások titkosítatlanul tárolódnak. Mindent törölhetsz a Beállítások GitHub oldalán a „Felejts el mindent” gombbal, vagy a webhely adatainak törlésével a böngészőben."],
+    ["h", "3. GitHub"],
+    ["p", "Az alkalmazás közvetlenül a böngésződből kommunikál az api.github.com szolgáltatással a tokenedet használva, közbenső szerverek nélkül. Olvassa a tokennel elérhető repók listáját, az adatfájlt, a commitokat, a pull requesteket és a nyitott issue-kat. Csak a kérésedre ír: issue-t hoz létre az adatrepóban, amikor döntést vagy prioritásmódosítási kérést küldesz. A GitHub Inc. ezeket az adatokat a saját tájékoztatója szerint kezeli (GitHub General Privacy Statement)."],
+    ["h", "4. Passkey"],
+    ["p", "Ha bekapcsolod a passkey-es feloldást, a kulcsot az eszközöd vagy az általad használt jelszókezelő (például a Google, az Apple vagy a Microsoft) hozza létre és őrzi, az ő szabályaik szerint. Az alkalmazás csak egy titkos értéket kap, amely a titkosított adatok megnyitására szolgál: soha nem kapja meg az ujjlenyomatodat, az arcodat vagy az eszköz kódját."],
+    ["h", "5. Tárhely"],
+    ["p", "Az alkalmazás a GitHub Pagesen (GitHub Inc.) van közzétéve, amely – mint minden weboldal – megkapja az egyes kérések technikai adatait (IP-cím, böngésző, dátum és idő). Nincs használati analitika, hirdetés vagy süti."],
+    ["h", "6. A jogaid"],
+    ["p", "Minden adat felett te rendelkezel: a 2. pontban leírtak szerint törölheted őket az eszközről. A tokent bármikor visszavonhatod a GitHub-fiókod beállításaiban. Az alkalmazás által létrehozott issue-k a repódban maradnak, amíg le nem zárod vagy nem törlöd őket a GitHubon. A GitHub által kezelt adatokra a GitHub saját tájékoztatója és az általa biztosított jogok vonatkoznak."]
+  ],
+  "terms": [
+    ["h", "1. Az alkalmazás használata"],
+    ["p", "A Cantierinót szabadon használhatod személyes célokra. A kód az MIT licenc alatt érhető el."],
+    ["h", "2. A GitHub-fiókod"],
+    ["p", "Te felelsz az általad megadott tokenekért és azért, amit lehetővé tesznek. Fine-grained tokeneket javasolunk, a szükséges repókra korlátozva, kizárólag az issue-kra vonatkozó írási joggal és lejárati dátummal. A GitHub alkalmazáson keresztüli használatára továbbra is a GitHub Szolgáltatási feltételei vonatkoznak. Az alkalmazás csak a megerősítésed után hoz létre issue-kat."],
+    ["h", "3. Garancia kizárása"],
+    ["p", "Az alkalmazást „adott állapotában” nyújtjuk. A fejlesztő nem garantálja, hogy hibamentes, mindig elérhető, kompatibilis a GitHub jövőbeli változásaival vagy alkalmas egy adott célra. A megjelenített adatok hiányosak vagy elavultak lehetnek."],
+    ["h", "4. A felelősség korlátozása"],
+    ["p", "A jogszabály által megengedett mértékben a fejlesztő nem felel az alkalmazás eszközödön való használatából vagy használhatatlanságából eredő károkért, ideértve az adatvesztést, a token helytelen használatát és a GitHub-fiókodon végrehajtott műveleteket."],
+    ["h", "5. Módosítások"],
+    ["p", "Ezek a feltételek az alkalmazás új verzióival változhatnak: ilyen esetben kérni fogjuk, hogy fogadd el őket újra."]
+  ]
+}

@@ -1,0 +1,40 @@
+{
+  "title": "Politica de confidențialitate și termenii de utilizare Cantierino",
+  "updated": "Versiunea {v}",
+  "summary": [
+    "Cantierino citește depozitele tale GitHub cu token-ul pe care îl introduci. Dezvoltatorul nu primește și nu vede niciodată token-ul sau datele tale.",
+    "Token-urile și datele rămân doar pe acest dispozitiv, criptate cu PIN-ul tău (sau cu un passkey, dacă îl activezi).",
+    "Aplicația comunică doar cu GitHub. Când trimiți o decizie sau schimbi o prioritate, creează în numele tău un issue în depozitul tău.",
+    "Nu este nevoie de un cont în aplicație și nu există reclame, analiză sau cookie-uri.",
+    "Folosești aplicația pe propriul risc: citește declinarea răspunderii de mai jos."
+  ],
+  "disclaimerTitle": "Declinarea răspunderii",
+  "disclaimer": "Aplicația este oferită gratuit „ca atare”, fără garanții de niciun fel. Prin instalarea și utilizarea ei pe dispozitivul tău ești de acord că dezvoltatorul nu este răspunzător pentru daune directe sau indirecte, pierderi de date, defecțiuni ale dispozitivului, acțiuni efectuate în contul tău GitHub cu token-ul introdus (inclusiv issue-urile create la trimiterea deciziilor) sau decizii luate pe baza celor afișate de aplicație. Tu alegi permisiunile și expirarea token-ului și îți păstrezi PIN-ul în siguranță: dacă îl uiți, datele salvate nu pot fi recuperate și va trebui să conectezi din nou GitHub.",
+  "approve": "Accept în mod expres declinarea răspunderii.",
+  "privacy": [
+    ["h", "1. Cine este responsabil"],
+    ["p", "Cantierino este o aplicație gratuită, open source, dezvoltată de Marketto în regim neprofesionist. Dezvoltatorul nu are servere și nu primește și nu stochează datele pe care le folosești: prelucrarea are loc pe dispozitivul tău, exclusiv în scopuri personale sau domestice (art. 2 alin. (2) lit. (c) din Regulamentul (UE) 2016/679). Întrebări: github.com/Marketto/cantierino/issues."],
+    ["h", "2. Ce date și unde"],
+    ["p", "Pe dispozitiv, în spațiul de stocare al browserului, aplicația salvează: token-urile GitHub introduse de tine (câte unul pentru fiecare proprietar de depozite) cu data expirării, depozitul de date și fișierul alese, lista depozitelor urmărite și o copie a ultimelor date descărcate. Toate acestea sunt criptate (AES-GCM) cu o cheie protejată de PIN-ul tău și, dacă îl activezi, de un passkey. Limba, tema și consimțămintele sunt stocate necriptat. Ștergi totul cu „Uită tot” de pe pagina GitHub din Setări sau golind datele site-ului în browser."],
+    ["h", "3. GitHub"],
+    ["p", "Aplicația comunică direct din browserul tău cu api.github.com folosind token-ul tău, fără servere intermediare. Citește lista depozitelor la care token-ul are acces, fișierul de date, commit-urile, pull request-urile și issue-urile deschise. Scrie doar când ceri tu: creează un issue în depozitul de date când trimiți o decizie sau o cerere de schimbare a priorității. GitHub Inc. prelucrează aceste date conform propriei politici (GitHub General Privacy Statement)."],
+    ["h", "4. Passkey"],
+    ["p", "Dacă activezi deblocarea cu passkey, cheia este creată și păstrată de dispozitivul tău sau de managerul de parole pe care îl folosești (de exemplu cel de la Google, Apple sau Microsoft), conform regulilor lor. Aplicația primește doar o valoare secretă folosită pentru a deschide datele criptate: nu primește niciodată amprenta, fața sau codul dispozitivului tău."],
+    ["h", "5. Găzduire"],
+    ["p", "Aplicația este publicată pe GitHub Pages (GitHub Inc.), care, ca orice site web, primește datele tehnice ale fiecărei cereri (adresa IP, browserul, data și ora). Nu există analiză de utilizare, reclame sau cookie-uri."],
+    ["h", "6. Drepturile tale"],
+    ["p", "Controlezi toate datele: le ștergi de pe dispozitiv așa cum este descris la secțiunea 2. Poți revoca un token oricând din setările contului tău GitHub. Issue-urile create de aplicație rămân în depozitul tău până le închizi sau le ștergi pe GitHub. Pentru datele prelucrate de GitHub se aplică propria politică și drepturile pe care ți le acordă."]
+  ],
+  "terms": [
+    ["h", "1. Utilizarea aplicației"],
+    ["p", "Poți folosi Cantierino liber în scopuri personale. Codul este disponibil sub licența MIT."],
+    ["h", "2. Contul tău GitHub"],
+    ["p", "Ești responsabil pentru token-urile pe care le introduci și pentru ceea ce permit ele. Recomandăm token-uri fine-grained, limitate la depozitele de care ai nevoie, cu acces de scriere doar la issue-uri și cu dată de expirare. Utilizarea GitHub prin aplicație rămâne supusă Termenilor de utilizare GitHub. Aplicația creează issue-uri doar după ce confirmi."],
+    ["h", "3. Fără garanție"],
+    ["p", "Aplicația este oferită „ca atare”. Dezvoltatorul nu garantează că este lipsită de erori, mereu disponibilă, compatibilă cu modificările viitoare ale GitHub sau potrivită pentru un anumit scop. Datele afișate pot fi incomplete sau depășite."],
+    ["h", "4. Limitarea răspunderii"],
+    ["p", "În măsura permisă de lege, dezvoltatorul nu răspunde pentru daunele rezultate din utilizarea sau imposibilitatea utilizării aplicației pe dispozitivul tău, inclusiv pierderea datelor, utilizarea abuzivă a unui token și acțiunile efectuate în contul tău GitHub."],
+    ["h", "5. Modificări"],
+    ["p", "Acești termeni se pot modifica odată cu versiunile noi ale aplicației: în acest caz, îți vom cere să îi accepți din nou."]
+  ]
+}

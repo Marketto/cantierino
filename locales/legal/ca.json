@@ -1,0 +1,40 @@
+{
+  "title": "Avís de privacitat i condicions d'ús de Cantierino",
+  "updated": "Versió {v}",
+  "summary": [
+    "Cantierino llegeix els teus repositoris de GitHub amb el token que introdueixes. El desenvolupador mai no rep ni veu el teu token ni les teves dades.",
+    "Els tokens i les dades es queden només en aquest dispositiu, xifrats amb el teu PIN (o amb una passkey, si l'actives).",
+    "L'aplicació només parla amb GitHub. Quan envies una decisió o canvies una prioritat, crea una issue al teu repositori en nom teu.",
+    "No cal cap compte per a l'aplicació, i no hi ha publicitat, analítiques ni galetes.",
+    "Fas servir l'aplicació sota la teva responsabilitat: llegeix l'exempció de responsabilitat que hi ha a continuació."
+  ],
+  "disclaimerTitle": "Exempció de responsabilitat",
+  "disclaimer": "L'aplicació s'ofereix de manera gratuïta «tal com és», sense garanties de cap mena. En instal·lar-la i fer-la servir al teu dispositiu acceptes que el desenvolupador no és responsable de danys directes ni indirectes, pèrdua de dades, mal funcionament del dispositiu, accions fetes al teu compte de GitHub amb el token que has introduït (incloses les issues creades en enviar decisions) ni decisions preses a partir del que mostra l'aplicació. Tu tries els permisos i la caducitat del token i guardes el PIN amb seguretat: si l'oblides, les dades desades no es poden recuperar i hauràs de tornar a connectar GitHub.",
+  "approve": "Accepto expressament l'exempció de responsabilitat.",
+  "privacy": [
+    ["h", "1. Qui n'és el responsable"],
+    ["p", "Cantierino és una aplicació gratuïta i de codi obert desenvolupada per Marketto de manera no professional. El desenvolupador no té servidors i no rep ni conserva les dades que fas servir: el tractament es fa al teu dispositiu amb finalitats purament personals o domèstiques (art. 2.2.c del Reglament UE 2016/679). Consultes: github.com/Marketto/cantierino/issues."],
+    ["h", "2. Quines dades i on"],
+    ["p", "Al dispositiu, a l'emmagatzematge del navegador, l'aplicació desa: els tokens de GitHub que introdueixes (un per propietari de repositoris) amb la seva caducitat, el repositori i el fitxer de dades que tries, la llista de repositoris que cal seguir i una còpia de les últimes dades baixades. Tot això es xifra (AES-GCM) amb una clau protegida pel teu PIN i, si l'actives, per una passkey. L'idioma, el tema i els consentiments es desen sense xifrar. Ho elimines tot amb «Oblida-ho tot» a la pàgina de GitHub de la Configuració, o esborrant les dades del lloc al navegador."],
+    ["h", "3. GitHub"],
+    ["p", "L'aplicació parla directament des del teu navegador amb api.github.com fent servir el teu token, sense cap servidor pel mig. Llegeix la llista de repositoris als quals el token pot accedir, el fitxer de dades, els commits, les pull requests i les issues obertes. Només escriu quan li ho demanes: crea una issue al repositori de dades quan envies una decisió o una sol·licitud de canvi de prioritat. GitHub Inc. tracta aquestes dades segons el seu propi avís (GitHub General Privacy Statement)."],
+    ["h", "4. Passkey"],
+    ["p", "Si actives el desbloqueig amb passkey, la clau és creada i conservada pel teu dispositiu o pel gestor de contrasenyes que facis servir (per exemple el de Google, Apple o Microsoft), segons les seves normes. L'aplicació només rep un valor secret que serveix per obrir les dades xifrades: mai no rep la teva empremta, la teva cara ni el codi del dispositiu."],
+    ["h", "5. Allotjament"],
+    ["p", "L'aplicació es publica a GitHub Pages (GitHub Inc.), que, com qualsevol lloc web, rep les dades tècniques de cada petició (adreça IP, navegador, data i hora). No hi ha analítiques d'ús, publicitat ni galetes."],
+    ["h", "6. Els teus drets"],
+    ["p", "Controles totes les dades: les elimines del dispositiu tal com es descriu a l'apartat 2. Pots revocar un token en qualsevol moment des de la configuració del teu compte de GitHub. Les issues creades per l'aplicació es queden al teu repositori fins que les tanquis o les eliminis a GitHub. Per a les dades tractades per GitHub, s'apliquen el seu propi avís i els drets que et concedeix."]
+  ],
+  "terms": [
+    ["h", "1. Ús de l'aplicació"],
+    ["p", "Pots fer servir Cantierino lliurement amb finalitats personals. El codi està disponible sota la llicència MIT."],
+    ["h", "2. El teu compte de GitHub"],
+    ["p", "Ets responsable dels tokens que introdueixes i del que permeten. Recomanem tokens fine-grained, limitats als repositoris que necessites, amb accés d'escriptura només a les issues i amb data de caducitat. L'ús de GitHub a través de l'aplicació continua subjecte als Termes del servei de GitHub. L'aplicació només crea issues després que les confirmis."],
+    ["h", "3. Sense garantia"],
+    ["p", "L'aplicació s'ofereix «tal com és». El desenvolupador no garanteix que estigui lliure d'errors, que sempre estigui disponible, que sigui compatible amb futurs canvis de GitHub ni que serveixi per a una finalitat concreta. Les dades mostrades poden ser incompletes o desactualitzades."],
+    ["h", "4. Limitació de responsabilitat"],
+    ["p", "En la mesura que ho permeti la llei, el desenvolupador no és responsable dels danys derivats d'usar o de no poder usar l'aplicació al teu dispositiu, incloent-hi la pèrdua de dades, l'ús indegut d'un token i les accions fetes al teu compte de GitHub."],
+    ["h", "5. Canvis"],
+    ["p", "Aquestes condicions poden canviar amb noves versions de l'aplicació: si és així, et demanarem que les tornis a acceptar."]
+  ]
+}

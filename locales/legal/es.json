@@ -1,0 +1,40 @@
+{
+  "title": "Aviso de privacidad y condiciones de uso de Cantierino",
+  "updated": "Versión {v}",
+  "summary": [
+    "Cantierino lee tus repositorios de GitHub con el token que introduces. El desarrollador nunca recibe ni ve tu token ni tus datos.",
+    "Los tokens y los datos se quedan solo en este dispositivo, cifrados con tu PIN (o con una passkey, si la activas).",
+    "La app solo habla con GitHub. Cuando envías una decisión o cambias una prioridad, crea una issue en tu repositorio en tu nombre.",
+    "No hace falta cuenta en la app, y no hay publicidad, analítica ni cookies.",
+    "Usas la app bajo tu propia responsabilidad: lee la exención de responsabilidad que sigue."
+  ],
+  "disclaimerTitle": "Exención de responsabilidad",
+  "disclaimer": "La app se ofrece de forma gratuita «tal cual», sin garantías de ningún tipo. Al instalarla y usarla en tu dispositivo aceptas que el desarrollador no es responsable de daños directos o indirectos, pérdida de datos, fallos del dispositivo, acciones realizadas en tu cuenta de GitHub con el token que has introducido (incluidas las issues creadas al enviar decisiones) ni de decisiones tomadas a partir de lo que muestra la app. Tú eliges los permisos y la caducidad del token y mantienes a salvo tu PIN: si lo olvidas, los datos guardados no se pueden recuperar y tendrás que conectar GitHub de nuevo.",
+  "approve": "Acepto expresamente la exención de responsabilidad.",
+  "privacy": [
+    ["h", "1. Quién es el responsable"],
+    ["p", "Cantierino es una app gratuita y de código abierto desarrollada por Marketto de forma no profesional. El desarrollador no tiene servidores y no recibe ni almacena los datos que usas: el tratamiento se realiza en tu dispositivo con fines exclusivamente personales o domésticos (art. 2, apartado 2, letra c, del Reglamento (UE) 2016/679). Consultas: github.com/Marketto/cantierino/issues."],
+    ["h", "2. Qué datos y dónde"],
+    ["p", "En el dispositivo, en el almacenamiento del navegador, la app guarda: los tokens de GitHub que introduces (uno por propietario de repositorios) con su caducidad, el repositorio de datos y el archivo que eliges, la lista de repositorios que seguir y una copia de los últimos datos descargados. Todo esto está cifrado (AES-GCM) con una clave protegida por tu PIN y, si la activas, por una passkey. El idioma, el tema y los consentimientos se guardan sin cifrar. Lo borras todo con «Olvidar todo» en la página de GitHub de los Ajustes, o eliminando los datos del sitio en el navegador."],
+    ["h", "3. GitHub"],
+    ["p", "La app habla directamente desde tu navegador con api.github.com usando tu token, sin servidores intermedios. Lee la lista de repositorios a los que el token puede acceder, el archivo de datos, los commits, las pull requests y las issues abiertas. Solo escribe cuando se lo pides: crea una issue en el repositorio de datos cuando envías una decisión o una solicitud de cambio de prioridad. GitHub Inc. trata estos datos conforme a su propio aviso (GitHub General Privacy Statement)."],
+    ["h", "4. Passkey"],
+    ["p", "Si activas el desbloqueo con passkey, la clave la crea y la conserva tu dispositivo o el gestor de contraseñas que uses (por ejemplo el de Google, Apple o Microsoft), según sus normas. La app solo recibe un valor secreto que sirve para abrir los datos cifrados: nunca recibe tu huella, tu cara ni el código de tu dispositivo."],
+    ["h", "5. Alojamiento"],
+    ["p", "La app se publica en GitHub Pages (GitHub Inc.) que, como cualquier sitio web, recibe los datos técnicos de cada petición (dirección IP, navegador, fecha y hora). No hay analítica de uso, publicidad ni cookies."],
+    ["h", "6. Tus derechos"],
+    ["p", "Tú controlas todos los datos: los borras del dispositivo como se describe en la sección 2. Puedes revocar un token en cualquier momento desde los ajustes de tu cuenta de GitHub. Las issues creadas por la app permanecen en tu repositorio hasta que las cierres o las elimines en GitHub. Para los datos tratados por GitHub se aplican su propio aviso y los derechos que te reconoce."]
+  ],
+  "terms": [
+    ["h", "1. Uso de la app"],
+    ["p", "Puedes usar Cantierino libremente para fines personales. El código está disponible bajo la licencia MIT."],
+    ["h", "2. Tu cuenta de GitHub"],
+    ["p", "Eres responsable de los tokens que introduces y de lo que permiten. Recomendamos tokens fine-grained, limitados a los repositorios que necesitas, con acceso de escritura solo a issues y con fecha de caducidad. El uso de GitHub a través de la app sigue sujeto a los Términos de Servicio de GitHub. La app solo crea issues después de que lo confirmes."],
+    ["h", "3. Sin garantía"],
+    ["p", "La app se ofrece «tal cual». El desarrollador no garantiza que esté libre de errores, que esté siempre disponible, que sea compatible con futuros cambios de GitHub ni que sea adecuada para un fin determinado. Los datos mostrados pueden estar incompletos o desactualizados."],
+    ["h", "4. Limitación de responsabilidad"],
+    ["p", "En la medida permitida por la ley, el desarrollador no es responsable de los daños derivados de usar o de no poder usar la app en tu dispositivo, incluidos la pérdida de datos, el uso indebido de un token y las acciones realizadas en tu cuenta de GitHub."],
+    ["h", "5. Cambios"],
+    ["p", "Estas condiciones pueden cambiar con nuevas versiones de la app: en ese caso, te pediremos que las aceptes de nuevo."]
+  ]
+}

@@ -1,0 +1,40 @@
+{
+  "title": "Cantierinon tietosuojaseloste ja käyttöehdot",
+  "updated": "Versio {v}",
+  "summary": [
+    "Cantierino lukee GitHub-repositorysi antamallasi tokenilla. Kehittäjä ei koskaan vastaanota tai näe tokeniasi tai tietojasi.",
+    "Tokenit ja tiedot ovat vain tällä laitteella, salattuina PIN-koodillasi (tai passkeyllä, jos otat sen käyttöön).",
+    "Sovellus puhuu vain GitHubin kanssa. Kun lähetät päätöksen tai muutat tärkeyttä, se luo issuen repositoryysi puolestasi.",
+    "Sovelluksen tiliä ei tarvita, eikä siinä ole mainoksia, analytiikkaa tai evästeitä.",
+    "Käytät sovellusta omalla vastuullasi: lue alla oleva vastuuvapauslauseke."
+  ],
+  "disclaimerTitle": "Vastuuvapauslauseke",
+  "disclaimer": "Sovellus tarjotaan maksutta sellaisenaan, ilman minkäänlaisia takuita. Asentamalla ja käyttämällä sitä laitteellasi hyväksyt, ettei kehittäjä vastaa välittömistä tai välillisistä vahingoista, tietojen menetyksestä, laitteen toimintahäiriöistä, GitHub-tililläsi antamallasi tokenilla tehdyistä toimista (mukaan lukien päätöksiä lähettäessäsi luodut issuet) tai sovelluksen näyttämien tietojen perusteella tehdyistä päätöksistä. Valitset tokenin oikeudet ja voimassaoloajan ja säilytät PIN-koodisi turvassa: jos unohdat sen, tallennettuja tietoja ei voi palauttaa ja sinun on yhdistettävä GitHub uudelleen.",
+  "approve": "Hyväksyn vastuuvapauslausekkeen nimenomaisesti.",
+  "privacy": [
+    ["h", "1. Vastuullinen taho"],
+    ["p", "Cantierino on ilmainen avoimen lähdekoodin sovellus, jota Marketto kehittää ei-ammattimaisesti. Kehittäjällä ei ole palvelimia, eikä hän vastaanota tai tallenna käyttämiäsi tietoja: käsittely tapahtuu laitteellasi puhtaasti henkilökohtaisiin tai kotitaloudellisiin tarkoituksiin (EU-asetuksen 2016/679 2 artiklan 2 kohdan c alakohta). Kysymykset: github.com/Marketto/cantierino/issues."],
+    ["h", "2. Mitä tietoja ja missä"],
+    ["p", "Laitteella, selaimen tallennustilassa, sovellus tallentaa: antamasi GitHub-tokenit (yksi kutakin repositoryjen omistajaa kohden) vanhenemisaikoineen, valitsemasi data-repositoryn ja tiedoston, seurattavien repositoryjen luettelon sekä kopion viimeksi ladatuista tiedoista. Kaikki tämä on salattu (AES-GCM) avaimella, jota suojaavat PIN-koodisi ja, jos otat sen käyttöön, passkey. Kieli, teema ja suostumukset tallennetaan salaamattomina. Poistat kaiken Asetusten GitHub-sivun kohdalla “Unohda kaikki” tai tyhjentämällä sivuston tiedot selaimessa."],
+    ["h", "3. GitHub"],
+    ["p", "Sovellus puhuu suoraan selaimestasi osoitteeseen api.github.com tokenillasi ilman välipalvelimia. Se lukee luettelon repositoryistä, joihin token pääsee käsiksi, datatiedoston, commitit, pull requestit ja avoimet issuet. Se kirjoittaa vain pyynnöstäsi: se luo issuen data-repositoryyn, kun lähetät päätöksen tai pyynnön tärkeyden muuttamisesta. GitHub Inc. käsittelee näitä tietoja oman selosteensa mukaisesti (GitHub General Privacy Statement)."],
+    ["h", "4. Passkey"],
+    ["p", "Jos otat passkey-avaamisen käyttöön, avaimen luo ja säilyttää laitteesi tai käyttämäsi salasanojen hallinta (esimerkiksi Googlen, Applen tai Microsoftin) niiden sääntöjen mukaisesti. Sovellus saa vain salaisen arvon, jolla salatut tiedot avataan: se ei koskaan saa sormenjälkeäsi, kasvojasi tai laitteen koodia."],
+    ["h", "5. Isännöinti"],
+    ["p", "Sovellus on julkaistu GitHub Pagesissa (GitHub Inc.), joka kuten mikä tahansa verkkosivusto vastaanottaa jokaisen pyynnön tekniset tiedot (IP-osoite, selain, päivämäärä ja kellonaika). Käyttöanalytiikkaa, mainoksia tai evästeitä ei ole."],
+    ["h", "6. Oikeutesi"],
+    ["p", "Hallitset kaikkia tietoja: poistat ne laitteelta kohdassa 2 kuvatulla tavalla. Voit milloin tahansa mitätöidä tokenin GitHub-tilisi asetuksissa. Sovelluksen luomat issuet pysyvät repositoryssäsi, kunnes suljet tai poistat ne GitHubissa. GitHubin käsittelemiin tietoihin sovelletaan sen omaa selostetta ja sen sinulle antamia oikeuksia."]
+  ],
+  "terms": [
+    ["h", "1. Sovelluksen käyttö"],
+    ["p", "Voit käyttää Cantierinoa vapaasti henkilökohtaisiin tarkoituksiin. Koodi on saatavilla MIT-lisenssillä."],
+    ["h", "2. GitHub-tilisi"],
+    ["p", "Vastaat antamistasi tokeneista ja siitä, mitä ne sallivat. Suosittelemme fine-grained-tokeneita, jotka on rajattu tarvitsemiisi repositoryihin, joissa on kirjoitusoikeus vain issueihin ja vanhenemispäivä. GitHubin käyttöön sovelluksen kautta sovelletaan edelleen GitHubin käyttöehtoja. Sovellus luo issuet vasta vahvistuksesi jälkeen."],
+    ["h", "3. Ei takuuta"],
+    ["p", "Sovellus tarjotaan sellaisenaan. Kehittäjä ei takaa, että se on virheetön, aina saatavilla, yhteensopiva GitHubin tulevien muutosten kanssa tai sopiva tiettyyn tarkoitukseen. Näytetyt tiedot voivat olla puutteellisia tai vanhentuneita."],
+    ["h", "4. Vastuun rajoitus"],
+    ["p", "Lain sallimissa rajoissa kehittäjä ei vastaa vahingoista, jotka aiheutuvat sovelluksen käytöstä tai käyttämättömyydestä laitteellasi, mukaan lukien tietojen menetys, tokenin väärinkäyttö ja GitHub-tililläsi tehdyt toimet."],
+    ["h", "5. Muutokset"],
+    ["p", "Näitä ehtoja voidaan muuttaa sovelluksen uusilla versioilla: siinä tapauksessa pyydämme sinua hyväksymään ne uudelleen."]
+  ]
+}

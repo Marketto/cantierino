@@ -1,0 +1,40 @@
+{
+  "title": "Obvestilo o zasebnosti in pogoji uporabe aplikacije Cantierino",
+  "updated": "Različica {v}",
+  "summary": [
+    "Cantierino bere tvoje repozitorije GitHub z žetonom, ki ga vneseš. Razvijalec tvojega žetona ali podatkov nikoli ne prejme in jih ne vidi.",
+    "Žetoni in podatki ostanejo samo v tej napravi, šifrirani s tvojim PIN-om (ali s ključem passkey, če ga vklopiš).",
+    "Aplikacija komunicira samo z GitHubom. Ko pošlješ odločitev ali spremeniš prednost, v tvojem repozitoriju v tvojem imenu ustvari issue.",
+    "Račun v aplikaciji ni potreben, ni pa tudi oglasov, analitike ali piškotkov.",
+    "Aplikacijo uporabljaš na lastno odgovornost: preberi spodnjo izjavo o omejitvi odgovornosti."
+  ],
+  "disclaimerTitle": "Omejitev odgovornosti",
+  "disclaimer": "Aplikacija je na voljo brezplačno »takšna, kot je«, brez kakršnih koli jamstev. Z namestitvijo in uporabo v svoji napravi se strinjaš, da razvijalec ne odgovarja za neposredno ali posredno škodo, izgubo podatkov, okvare naprave, dejanja, izvedena na tvojem računu GitHub z vnesenim žetonom (vključno z issues, ustvarjenimi ob pošiljanju odločitev), niti za odločitve, sprejete na podlagi tega, kar aplikacija prikazuje. Dovoljenja in veljavnost žetona izbereš ti in ti skrbiš za svoj PIN: če ga pozabiš, shranjenih podatkov ni mogoče obnoviti in boš moral(-a) GitHub ponovno povezati.",
+  "approve": "Izrecno sprejemam omejitev odgovornosti.",
+  "privacy": [
+    ["h", "1. Kdo je odgovoren"],
+    ["p", "Cantierino je brezplačna odprtokodna aplikacija, ki jo Marketto razvija neprofesionalno. Razvijalec nima strežnikov in podatkov, ki jih uporabljaš, ne prejema ali shranjuje: obdelava poteka v tvoji napravi za izključno osebne ali domače namene (člen 2(2)(c) Uredbe EU 2016/679). Vprašanja: github.com/Marketto/cantierino/issues."],
+    ["h", "2. Kateri podatki in kje"],
+    ["p", "V napravi, v shrambi brskalnika, aplikacija shrani: vnesene žetone GitHub (po enega za vsakega lastnika repozitorijev) z njihovo veljavnostjo, izbrani podatkovni repozitorij in datoteko, seznam repozitorijev za spremljanje ter kopijo nazadnje prenesenih podatkov. Vse je šifrirano (AES-GCM) s ključem, zaščitenim s tvojim PIN-om in, če ga vklopiš, s ključem passkey. Jezik, tema in privolitve so shranjeni nešifrirano. Vse izbrišeš z gumbom »Pozabi vse« na strani GitHub v Nastavitvah ali z brisanjem podatkov spletnega mesta v brskalniku."],
+    ["h", "3. GitHub"],
+    ["p", "Aplikacija komunicira neposredno iz tvojega brskalnika z api.github.com z uporabo tvojega žetona, brez vmesnih strežnikov. Bere seznam repozitorijev, do katerih ima žeton dostop, podatkovno datoteko, commite, pull requests in odprte issues. Piše samo na tvojo zahtevo: ustvari issue v podatkovnem repozitoriju, ko pošlješ odločitev ali zahtevo za spremembo prednosti. GitHub Inc. te podatke obdeluje v skladu z lastnim obvestilom (GitHub General Privacy Statement)."],
+    ["h", "4. Passkey"],
+    ["p", "Če vklopiš odklepanje s passkey, ključ ustvari in hrani tvoja naprava ali upravljalnik gesel, ki ga uporabljaš (na primer Google, Apple ali Microsoft), po njihovih pravilih. Aplikacija prejme samo skrivno vrednost, ki služi odpiranju šifriranih podatkov: nikoli ne prejme tvojega prstnega odtisa, obraza ali kode naprave."],
+    ["h", "5. Gostovanje"],
+    ["p", "Aplikacija je objavljena na GitHub Pages (GitHub Inc.), ki tako kot vsako spletno mesto prejme tehnične podatke vsake zahteve (naslov IP, brskalnik, datum in uro). Analitike uporabe, oglasov ali piškotkov ni."],
+    ["h", "6. Tvoje pravice"],
+    ["p", "Vse podatke nadzoruješ ti: iz naprave jih izbrišeš, kot je opisano v 2. razdelku. Žeton lahko kadar koli prekličeš v nastavitvah svojega računa GitHub. Issues, ki jih ustvari aplikacija, ostanejo v tvojem repozitoriju, dokler jih na GitHubu ne zapreš ali izbrišeš. Za podatke, ki jih obdeluje GitHub, veljata njegovo lastno obvestilo in pravice, ki ti jih daje."]
+  ],
+  "terms": [
+    ["h", "1. Uporaba aplikacije"],
+    ["p", "Cantierino lahko prosto uporabljaš v osebne namene. Koda je na voljo pod licenco MIT."],
+    ["h", "2. Tvoj račun GitHub"],
+    ["p", "Odgovarjaš za žetone, ki jih vneseš, in za to, kar omogočajo. Priporočamo žetone fine-grained, omejene na potrebne repozitorije, z dovoljenjem za pisanje samo v issues in z datumom poteka. Za uporabo GitHuba prek aplikacije še naprej veljajo Pogoji storitve GitHub. Aplikacija ustvari issues šele po tvoji potrditvi."],
+    ["h", "3. Brez jamstva"],
+    ["p", "Aplikacija je na voljo »takšna, kot je«. Razvijalec ne jamči, da je brez napak, vedno dostopna, združljiva s prihodnjimi spremembami GitHuba ali primerna za določen namen. Prikazani podatki so lahko nepopolni ali zastareli."],
+    ["h", "4. Omejitev odgovornosti"],
+    ["p", "V obsegu, ki ga dovoljuje zakon, razvijalec ne odgovarja za škodo, ki izhaja iz uporabe aplikacije v tvoji napravi ali nezmožnosti njene uporabe, vključno z izgubo podatkov, zlorabo žetona in dejanji, izvedenimi na tvojem računu GitHub."],
+    ["h", "5. Spremembe"],
+    ["p", "Ti pogoji se lahko spreminjajo z novimi različicami aplikacije: v tem primeru te bomo prosili, da jih ponovno sprejmeš."]
+  ]
+}

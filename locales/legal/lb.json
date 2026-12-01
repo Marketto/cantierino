@@ -1,0 +1,40 @@
+{
+  "title": "Cantierino Dateschutzerklärung an Notzungsbedingungen",
+  "updated": "Versioun {v}",
+  "summary": [
+    "Cantierino liest deng GitHub-Repositorien mat dem Token, deen s du aginns. Den Entwéckler kritt a gesäit ni däin Token oder deng Daten.",
+    "Token an Daten bleiwen nëmmen op dësem Apparat, verschlësselt mat dengem PIN (oder mat engem Passkey, wann s du en aschalts).",
+    "D'App schwätzt nëmmen mat GitHub. Wann s du eng Decisioun schécks oder eng Prioritéit änners, erstellt si a dengem Numm en Issue an dengem Repository.",
+    "Et brauch kee Kont fir d'App, an et gëtt keng Reklamm, keng Analytik a keng Cookien.",
+    "Du benotz d'App op eegene Risiko: liest d'Haftungsausschloss hei drënner."
+  ],
+  "disclaimerTitle": "Haftungsausschloss",
+  "disclaimer": "D'App gëtt gratis „wéi se ass“ zur Verfügung gestallt, ouni Garantie vun iergendenger Aart. Andeems s du se op dengem Apparat installéiers an notz, stëmms du zou, datt den Entwéckler net haftet fir direkten oder indirekte Schued, Dateverloscht, Funktiounsstéierunge vum Apparat, Aktiounen um GitHub-Kont mam Token, deen s du aginn hues (dorënner Issues, déi beim Schécke vun Decisiounen erstallt ginn), oder Decisiounen, déi op Basis vun deem getraff ginn, wat d'App weist. Du wiels d'Rechter an d'Oflafdatum vum Token a verwahrs däi PIN sécher: wann s du en vergiess, kënnen déi gespäichert Daten net erëmhiergestallt ginn an du muss GitHub nei verbannen.",
+  "approve": "Ech stëmme dem Haftungsausschloss ausdrécklech zou.",
+  "privacy": [
+    ["h", "1. Wien ass verantwortlech"],
+    ["p", "Cantierino ass eng gratis Open-Source-App, déi vum Marketto net beruflech entwéckelt gëtt. Den Entwéckler huet keng Serveren a kritt oder späichert d'Daten net, déi s du benotz: d'Veraarbechtung geschitt op dengem Apparat ausschliesslech fir perséinlech oder Haushaltszwecker (Art. 2 Abs. 2 Buschtaf c vun der Verordnung (EU) 2016/679). Froen: github.com/Marketto/cantierino/issues."],
+    ["h", "2. Wéi eng Daten a wou"],
+    ["p", "Um Apparat, am Späicher vum Browser, späichert d'App: d'GitHub-Token, déi s du aginns (een pro Besëtzer vu Repositorien) mat hirem Oflafdatum, de Datenrepository an d'Datei, déi s du wiels, d'Lëscht vun de Repositorien, déi s du verfolgs, an eng Kopie vun de leschten erofgeluedenen Daten. Dat alles ass verschlësselt (AES-GCM) mat engem Schlëssel, deen duerch däi PIN an, wann s du en aschalts, duerch e Passkey geschützt ass. Sprooch, Thema an Zoustëmmunge ginn onverschlësselt gespäichert. Du läschs alles mat „Alles vergiessen“ op der GitHub-Säit an den Astellungen oder duerch d'Läsche vun de Siitendaten am Browser."],
+    ["h", "3. GitHub"],
+    ["p", "D'App schwätzt direkt vun dengem Browser mat api.github.com mat dengem Token, ouni Serveren dozwëschen. Si liest d'Lëscht vun de Repositorien, op déi den Token Zougrëff huet, d'Datendatei, Commits, Pull requests an oppen Issues. Si schreift nëmmen, wann s du et wëlls: si erstellt en Issue am Datenrepository, wann s du eng Decisioun oder eng Ufro fir d'Ännerung vun der Prioritéit schécks. GitHub Inc. veraarbecht dës Daten no senger eegener Erklärung (GitHub General Privacy Statement)."],
+    ["h", "4. Passkey"],
+    ["p", "Wann s du d'Entspären mam Passkey aschalts, gëtt de Schlëssel vun dengem Apparat oder vum Passwuertmanager, deen s du benotz (zum Beispill dee vu Google, Apple oder Microsoft), no hire Reegele erstallt a gehalen. D'App kritt nëmmen e geheime Wäert, deen d'verschlësselt Daten opmaacht: si kritt ni däi Fangerofdrock, däi Gesiicht oder däi Apparatcode."],
+    ["h", "5. Hosting"],
+    ["p", "D'App ass op GitHub Pages (GitHub Inc.) publizéiert, dat wéi all Websäit déi technesch Daten vun all Ufro kritt (IP-Adress, Browser, Datum an Auerzäit). Et gëtt keng Notzungsanalytik, keng Reklamm a keng Cookien."],
+    ["h", "6. Deng Rechter"],
+    ["p", "Du kontrolléiers all Daten: du läschs se vum Apparat, wéi am Punkt 2 beschriwwen. Du kanns en Token jidderzäit an de Astellunge vun dengem GitHub-Kont widderrufen. Issues, déi d'App erstallt huet, bleiwen an dengem Repository, bis s du se op GitHub zoumaachs oder läschs. Fir Daten, déi GitHub veraarbecht, gëlle seng eegen Erklärung an d'Rechter, déi si dir gëtt."]
+  ],
+  "terms": [
+    ["h", "1. D'App benotzen"],
+    ["p", "Du kanns Cantierino fräi fir perséinlech Zwecker benotzen. De Code ass ënner der MIT-Lizenz verfügbar."],
+    ["h", "2. Däi GitHub-Kont"],
+    ["p", "Du bass verantwortlech fir d'Token, déi s du aginns, an dat, wat si erlaben. Mir empfehlen fine-grained Token, limitéiert op d'Repositorien, déi s du brauchs, mat Schreifzougrëff nëmmen op Issues an engem Oflafdatum. D'Notze vu GitHub iwwer d'App ënnerläit weiderhin de GitHub-Notzungsbedingungen. D'App erstellt Issues nëmmen nodeems s du bestätegt hues."],
+    ["h", "3. Keng Garantie"],
+    ["p", "D'App gëtt „wéi se ass“ zur Verfügung gestallt. Den Entwéckler garantéiert net, datt si fehlerfräi ass, ëmmer verfügbar ass, mat zukünftegen Ännerunge vu GitHub kompatibel ass oder fir e bestëmmten Zweck gëeegent ass. D'Daten, déi ugewise ginn, kënne onvollstänneg oder iwwerholl sinn."],
+    ["h", "4. Haftungsbeschränkung"],
+    ["p", "Am Ëmfang, deen d'Gesetz erlaabt, haftet den Entwéckler net fir Schued, deen doduerch entsteet, datt d'App op dengem Apparat benotzt gëtt oder net benotzt ka ginn, dorënner Dateverloscht, Mëssbrauch vun engem Token an Aktiounen um GitHub-Kont."],
+    ["h", "5. Ännerungen"],
+    ["p", "Dës Bedingunge kënnen sech mat neie Versioune vun der App änneren: an deem Fall froe mir dech, nei zouzestëmmen."]
+  ]
+}

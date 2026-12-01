@@ -1,0 +1,40 @@
+{
+  "title": "Persónuverndartilkynning og notkunarskilmálar Cantierino",
+  "updated": "Útgáfa {v}",
+  "summary": [
+    "Cantierino les GitHub-gagnageymslurnar þínar með tókanum sem þú slærð inn. Þróunaraðilinn fær aldrei né sér tókann þinn eða gögnin þín.",
+    "Tókar og gögn eru aðeins í þessu tæki, dulkóðuð með PIN-númerinu þínu (eða með passkey, ef þú kveikir á því).",
+    "Appið talar aðeins við GitHub. Þegar þú sendir ákvörðun eða breytir forgangi býr það til issue í gagnageymslunni þinni fyrir þína hönd.",
+    "Enginn aðgangur að appinu er nauðsynlegur og engar auglýsingar, greiningartól eða vefkökur eru notaðar.",
+    "Þú notar appið á eigin ábyrgð: lestu fyrirvarann hér að neðan."
+  ],
+  "disclaimerTitle": "Fyrirvari",
+  "disclaimer": "Appið er veitt endurgjaldslaust „eins og það er“, án nokkurrar ábyrgðar. Með því að setja það upp og nota í tækinu þínu samþykkir þú að þróunaraðilinn beri ekki ábyrgð á beinu eða óbeinu tjóni, gagnatapi, bilunum í tæki, aðgerðum sem gerðar eru á GitHub-aðgangi þínum með tókanum sem þú slóst inn (þar á meðal issues sem búin eru til þegar þú sendir ákvarðanir) eða ákvörðunum sem teknar eru á grundvelli þess sem appið sýnir. Þú velur heimildir og gildistíma tókans og geymir PIN-númerið þitt á öruggum stað: ef þú gleymir því er ekki hægt að endurheimta vistuð gögn og þú þarft að tengja GitHub aftur.",
+  "approve": "Ég samþykki fyrirvarann sérstaklega.",
+  "privacy": [
+    ["h", "1. Hver ber ábyrgð"],
+    ["p", "Cantierino er ókeypis opið forrit sem Marketto þróar í frístundum, ekki sem atvinnustarfsemi. Þróunaraðilinn rekur enga netþjóna og tekur hvorki við né geymir gögnin sem þú notar: vinnslan fer fram í tækinu þínu í eingöngu persónulegum tilgangi eða á heimilinu (2. mgr. 2. gr. c-liður reglugerðar ESB 2016/679). Spurningar: github.com/Marketto/cantierino/issues."],
+    ["h", "2. Hvaða gögn og hvar"],
+    ["p", "Í tækinu, í geymslu vafrans, vistar appið: GitHub-tókana sem þú slærð inn (einn fyrir hvern eiganda gagnageymslna) ásamt gildistíma þeirra, gagnageymsluna og skrána sem þú velur, listann yfir gagnageymslur sem fylgst er með og afrit af síðustu sóttu gögnum. Allt þetta er dulkóðað (AES-GCM) með lykli sem er varinn með PIN-númerinu þínu og, ef þú kveikir á því, með passkey. Tungumál, þema og samþykki eru vistuð ódulkóðuð. Þú eyðir öllu með „Gleyma öllu“ á GitHub-síðunni í Stillingum, eða með því að hreinsa gögn vefsvæðisins í vafranum."],
+    ["h", "3. GitHub"],
+    ["p", "Appið talar beint úr vafranum þínum við api.github.com með tókanum þínum, án milliliða netþjóna. Það les listann yfir gagnageymslur sem tókinn hefur aðgang að, gagnaskrána, commits, pull requests og opin issues. Það skrifar aðeins þegar þú biður um það: það býr til issue í gagnageymslunni þegar þú sendir ákvörðun eða beiðni um breytingu á forgangi. GitHub Inc. vinnur þessi gögn samkvæmt eigin tilkynningu (GitHub General Privacy Statement)."],
+    ["h", "4. Passkey"],
+    ["p", "Ef þú kveikir á aflæsingu með passkey er lykillinn búinn til og varðveittur af tækinu þínu eða lykilorðastjóranum sem þú notar (til dæmis frá Google, Apple eða Microsoft), samkvæmt þeirra reglum. Appið fær aðeins leynilegt gildi sem notað er til að opna dulkóðuðu gögnin: það fær aldrei fingrafar þitt, andlit eða tækiskóða."],
+    ["h", "5. Hýsing"],
+    ["p", "Appið er birt á GitHub Pages (GitHub Inc.), sem eins og öll vefsvæði fær tæknilegar upplýsingar um hverja beiðni (IP-tölu, vafra, dagsetningu og tíma). Engin notkunargreining, auglýsingar eða vefkökur eru notaðar."],
+    ["h", "6. Réttindi þín"],
+    ["p", "Þú hefur stjórn á öllum gögnunum: þú eyðir þeim úr tækinu eins og lýst er í 2. kafla. Þú getur afturkallað tóka hvenær sem er í stillingum GitHub-aðgangsins þíns. Issues sem appið býr til haldast í gagnageymslunni þinni þar til þú lokar þeim eða eyðir á GitHub. Um gögn sem GitHub vinnur gilda eigin tilkynning þess og réttindin sem hún veitir þér."]
+  ],
+  "terms": [
+    ["h", "1. Notkun appsins"],
+    ["p", "Þér er frjálst að nota Cantierino í persónulegum tilgangi. Kóðinn er aðgengilegur með MIT-leyfi."],
+    ["h", "2. GitHub-aðgangurinn þinn"],
+    ["p", "Þú berð ábyrgð á tókunum sem þú slærð inn og því sem þeir leyfa. Við mælum með fine-grained tókum, takmörkuðum við gagnageymslurnar sem þú þarft, með skrifheimild aðeins fyrir issues og með gildistíma. Notkun GitHub í gegnum appið lýtur áfram þjónustuskilmálum GitHub. Appið býr aðeins til issues eftir að þú hefur staðfest."],
+    ["h", "3. Engin ábyrgð"],
+    ["p", "Appið er veitt „eins og það er“. Þróunaraðilinn ábyrgist ekki að það sé villulaust, alltaf aðgengilegt, samhæft framtíðarbreytingum hjá GitHub eða hæft til tiltekinna nota. Gögnin sem birtast geta verið ófullkomin eða úrelt."],
+    ["h", "4. Takmörkun ábyrgðar"],
+    ["p", "Að því marki sem lög leyfa ber þróunaraðilinn ekki ábyrgð á tjóni sem hlýst af notkun appsins í tækinu þínu eða því að geta ekki notað það, þar með talið gagnatapi, misnotkun tóka og aðgerðum sem gerðar eru á GitHub-aðgangi þínum."],
+    ["h", "5. Breytingar"],
+    ["p", "Þessum skilmálum getur verið breytt með nýjum útgáfum appsins: í því tilviki biðjum við þig um að samþykkja þá aftur."]
+  ]
+}

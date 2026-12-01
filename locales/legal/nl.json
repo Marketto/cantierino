@@ -1,0 +1,40 @@
+{
+  "title": "Privacyverklaring en gebruiksvoorwaarden van Cantierino",
+  "updated": "Versie {v}",
+  "summary": [
+    "Cantierino leest je GitHub-repositories met het token dat je invoert. De ontwikkelaar ontvangt of ziet je token of gegevens nooit.",
+    "Tokens en gegevens blijven alleen op dit apparaat, versleuteld met je PIN (of met een passkey, als je die inschakelt).",
+    "De app praat alleen met GitHub. Als je een beslissing verstuurt of een prioriteit wijzigt, maakt ze namens jou een issue aan in je repository.",
+    "Er is geen app-account nodig, en er is geen reclame, analyse of cookies.",
+    "Je gebruikt de app op eigen risico: lees de disclaimer hieronder."
+  ],
+  "disclaimerTitle": "Disclaimer",
+  "disclaimer": "De app wordt gratis en “in de huidige staat” aangeboden, zonder enige vorm van garantie. Door de app op je apparaat te installeren en te gebruiken ga je ermee akkoord dat de ontwikkelaar niet aansprakelijk is voor directe of indirecte schade, gegevensverlies, storingen van het apparaat, handelingen op je GitHub-account met het token dat je hebt ingevoerd (inclusief issues die worden aangemaakt wanneer je beslissingen verstuurt) of beslissingen die zijn genomen op basis van wat de app toont. Jij kiest de rechten en de vervaldatum van het token en bewaart je PIN veilig: als je hem vergeet, kunnen de opgeslagen gegevens niet worden hersteld en moet je GitHub opnieuw koppelen.",
+  "approve": "Ik aanvaard de disclaimer uitdrukkelijk.",
+  "privacy": [
+    ["h", "1. Wie verantwoordelijk is"],
+    ["p", "Cantierino is een gratis open-sourceapp, door Marketto niet-professioneel ontwikkeld. De ontwikkelaar heeft geen servers en ontvangt of bewaart de gegevens die je gebruikt niet: de verwerking vindt plaats op je apparaat voor uitsluitend persoonlijke of huishoudelijke doeleinden (art. 2, lid 2, onder c, van Verordening (EU) 2016/679). Vragen: github.com/Marketto/cantierino/issues."],
+    ["h", "2. Welke gegevens en waar"],
+    ["p", "Op het apparaat, in de opslag van de browser, bewaart de app: de GitHub-tokens die je invoert (één per eigenaar van repositories) met hun vervaldatum, de gegevensrepository en het bestand dat je kiest, de lijst van te volgen repositories en een kopie van de laatst gedownloade gegevens. Dit alles is versleuteld (AES-GCM) met een sleutel die wordt beschermd door je PIN en, als je die inschakelt, door een passkey. Taal, thema en toestemmingen worden onversleuteld opgeslagen. Je verwijdert alles met “Alles vergeten” op de GitHub-pagina in de Instellingen, of door de sitegegevens in de browser te wissen."],
+    ["h", "3. GitHub"],
+    ["p", "De app praat rechtstreeks vanuit je browser met api.github.com met behulp van je token, zonder tussenliggende servers. Ze leest de lijst van repositories waartoe het token toegang heeft, het gegevensbestand, commits, pull requests en open issues. Ze schrijft alleen wanneer jij dat vraagt: ze maakt een issue aan in de gegevensrepository wanneer je een beslissing of een verzoek tot prioriteitswijziging verstuurt. GitHub Inc. verwerkt deze gegevens volgens zijn eigen verklaring (GitHub General Privacy Statement)."],
+    ["h", "4. Passkey"],
+    ["p", "Als je ontgrendelen met passkey inschakelt, wordt de sleutel aangemaakt en bewaard door je apparaat of door de wachtwoordmanager die je gebruikt (bijvoorbeeld die van Google, Apple of Microsoft), volgens hun regels. De app ontvangt alleen een geheime waarde waarmee de versleutelde gegevens worden geopend: ze ontvangt nooit je vingerafdruk, gezicht of apparaatcode."],
+    ["h", "5. Hosting"],
+    ["p", "De app wordt gepubliceerd op GitHub Pages (GitHub Inc.), dat net als elke website de technische gegevens van elk verzoek ontvangt (IP-adres, browser, datum en tijd). Er is geen gebruiksanalyse, reclame of cookies."],
+    ["h", "6. Je rechten"],
+    ["p", "Jij hebt de controle over alle gegevens: je verwijdert ze van het apparaat zoals beschreven in sectie 2. Je kunt een token op elk moment intrekken in de instellingen van je GitHub-account. Door de app aangemaakte issues blijven in je repository staan tot je ze op GitHub sluit of verwijdert. Voor gegevens die door GitHub worden verwerkt gelden de eigen verklaring van GitHub en de rechten die deze je geeft."]
+  ],
+  "terms": [
+    ["h", "1. Gebruik van de app"],
+    ["p", "Je mag Cantierino vrij gebruiken voor persoonlijke doeleinden. De code is beschikbaar onder de MIT-licentie."],
+    ["h", "2. Je GitHub-account"],
+    ["p", "Je bent verantwoordelijk voor de tokens die je invoert en voor wat ze toestaan. We raden fine-grained tokens aan, beperkt tot de repositories die je nodig hebt, met alleen schrijftoegang tot issues en met een vervaldatum. Het gebruik van GitHub via de app blijft onderworpen aan de Servicevoorwaarden van GitHub. De app maakt pas issues aan nadat je dat hebt bevestigd."],
+    ["h", "3. Geen garantie"],
+    ["p", "De app wordt aangeboden “in de huidige staat”. De ontwikkelaar garandeert niet dat ze foutloos is, altijd beschikbaar is, compatibel is met toekomstige wijzigingen van GitHub of geschikt is voor een bepaald doel. De getoonde gegevens kunnen onvolledig of verouderd zijn."],
+    ["h", "4. Beperking van aansprakelijkheid"],
+    ["p", "Voor zover wettelijk toegestaan is de ontwikkelaar niet aansprakelijk voor schade die voortvloeit uit het gebruiken of niet kunnen gebruiken van de app op je apparaat, waaronder gegevensverlies, misbruik van een token en handelingen op je GitHub-account."],
+    ["h", "5. Wijzigingen"],
+    ["p", "Deze voorwaarden kunnen veranderen met nieuwe versies van de app: in dat geval vragen we je ze opnieuw te accepteren."]
+  ]
+}

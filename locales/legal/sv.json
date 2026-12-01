@@ -1,0 +1,40 @@
+{
+  "title": "Integritetspolicy och användarvillkor för Cantierino",
+  "updated": "Version {v}",
+  "summary": [
+    "Cantierino läser dina GitHub-repon med det token du anger. Utvecklaren tar aldrig emot eller ser ditt token eller dina data.",
+    "Tokens och data finns bara på den här enheten, krypterade med din PIN-kod (eller med en passkey, om du aktiverar den).",
+    "Appen pratar bara med GitHub. När du skickar ett beslut eller ändrar en prioritet skapar den ett issue i ditt repo å dina vägnar.",
+    "Inget appkonto behövs, och det finns inga annonser, ingen analys och inga cookies.",
+    "Du använder appen på egen risk: läs ansvarsfriskrivningen nedan."
+  ],
+  "disclaimerTitle": "Ansvarsfriskrivning",
+  "disclaimer": "Appen tillhandahålls kostnadsfritt ”i befintligt skick”, utan garantier av något slag. Genom att installera och använda den på din enhet godkänner du att utvecklaren inte ansvarar för direkta eller indirekta skador, dataförlust, fel på enheten, åtgärder som vidtas på ditt GitHub-konto med det token du angett (inklusive issues som skapas när du skickar beslut) eller beslut som fattas utifrån det appen visar. Du väljer tokenets behörigheter och giltighetstid och du håller din PIN-kod säker: om du glömmer den kan sparade data inte återskapas och du måste ansluta GitHub igen.",
+  "approve": "Jag godkänner uttryckligen ansvarsfriskrivningen.",
+  "privacy": [
+    ["h", "1. Vem som är ansvarig"],
+    ["p", "Cantierino är en gratis app med öppen källkod som utvecklas av Marketto på icke-professionell basis. Utvecklaren har inga servrar och tar inte emot eller lagrar de data du använder: behandlingen sker på din enhet för rent personligt eller hushållsrelaterat ändamål (artikel 2.2 c i EU-förordning 2016/679). Frågor: github.com/Marketto/cantierino/issues."],
+    ["h", "2. Vilka data och var"],
+    ["p", "På enheten, i webbläsarens lagring, sparar appen: de GitHub-tokens du anger (ett per repoägare) med deras giltighetstid, det datarepo och den fil du väljer, listan över repon som ska följas och en kopia av de senast hämtade data. Allt detta krypteras (AES-GCM) med en nyckel som skyddas av din PIN-kod och, om du aktiverar den, av en passkey. Språk, tema och samtycken lagras okrypterade. Du raderar allt med ”Glöm allt” på GitHub-sidan i Inställningar, eller genom att rensa webbplatsens data i webbläsaren."],
+    ["h", "3. GitHub"],
+    ["p", "Appen pratar direkt från din webbläsare med api.github.com med ditt token, utan mellanliggande servrar. Den läser listan över repon som tokenet kommer åt, datafilen, commits, pull requests och öppna issues. Den skriver bara när du ber om det: den skapar ett issue i datarepot när du skickar ett beslut eller en begäran om prioritetsändring. GitHub Inc. behandlar dessa data enligt sin egen policy (GitHub General Privacy Statement)."],
+    ["h", "4. Passkey"],
+    ["p", "Om du aktiverar upplåsning med passkey skapas och förvaras nyckeln av din enhet eller av den lösenordshanterare du använder (till exempel Googles, Apples eller Microsofts), enligt deras regler. Appen tar bara emot ett hemligt värde som används för att öppna de krypterade data: den tar aldrig emot ditt fingeravtryck, ditt ansikte eller din enhetskod."],
+    ["h", "5. Hosting"],
+    ["p", "Appen publiceras på GitHub Pages (GitHub Inc.), som liksom alla webbplatser tar emot tekniska uppgifter om varje begäran (IP-adress, webbläsare, datum och tid). Det finns ingen användningsanalys, inga annonser och inga cookies."],
+    ["h", "6. Dina rättigheter"],
+    ["p", "Du kontrollerar alla data: du raderar dem från enheten enligt beskrivningen i avsnitt 2. Du kan när som helst återkalla ett token i inställningarna för ditt GitHub-konto. Issues som skapats av appen finns kvar i ditt repo tills du stänger eller raderar dem på GitHub. För data som behandlas av GitHub gäller dess egen policy och de rättigheter den ger dig."]
+  ],
+  "terms": [
+    ["h", "1. Använda appen"],
+    ["p", "Du får använda Cantierino fritt för personliga ändamål. Koden är tillgänglig under MIT-licensen."],
+    ["h", "2. Ditt GitHub-konto"],
+    ["p", "Du ansvarar för de tokens du anger och vad de tillåter. Vi rekommenderar fine-grained tokens, begränsade till de repon du behöver, med skrivbehörighet endast för issues och ett utgångsdatum. Användning av GitHub via appen omfattas fortfarande av GitHubs användarvillkor. Appen skapar issues först efter att du bekräftat."],
+    ["h", "3. Ingen garanti"],
+    ["p", "Appen tillhandahålls ”i befintligt skick”. Utvecklaren garanterar inte att den är felfri, alltid tillgänglig, kompatibel med framtida ändringar hos GitHub eller lämplig för ett visst ändamål. De data som visas kan vara ofullständiga eller inaktuella."],
+    ["h", "4. Ansvarsbegränsning"],
+    ["p", "I den utsträckning lagen tillåter ansvarar utvecklaren inte för skador som uppstår av att använda eller inte kunna använda appen på din enhet, inklusive dataförlust, missbruk av ett token och åtgärder som vidtas på ditt GitHub-konto."],
+    ["h", "5. Ändringar"],
+    ["p", "Dessa villkor kan ändras med nya versioner av appen: i så fall ber vi dig godkänna dem igen."]
+  ]
+}

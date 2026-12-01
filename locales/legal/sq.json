@@ -1,0 +1,40 @@
+{
+  "title": "Njoftimi i privatësisë dhe kushtet e përdorimit të Cantierino",
+  "updated": "Versioni {v}",
+  "summary": [
+    "Cantierino i lexon depot e tua në GitHub me tokenin që fut. Zhvilluesi nuk e merr kurrë dhe nuk e sheh tokenin tënd as të dhënat e tua.",
+    "Tokenët dhe të dhënat qëndrojnë vetëm në këtë pajisje, të enkriptuara me PIN-in tënd (ose me një passkey, nëse e aktivizon).",
+    "Aplikacioni komunikon vetëm me GitHub. Kur dërgon një vendim ose ndryshon një përparësi, ai krijon një issue në depon tënde në emrin tënd.",
+    "Nuk nevojitet llogari për aplikacionin dhe nuk ka reklama, analitikë as cookie.",
+    "E përdor aplikacionin me përgjegjësinë tënde: lexo shkarkimin e përgjegjësisë më poshtë."
+  ],
+  "disclaimerTitle": "Shkarkimi i përgjegjësisë",
+  "disclaimer": "Aplikacioni ofrohet falas “siç është”, pa garanci të çfarëdo lloji. Duke e instaluar dhe përdorur në pajisjen tënde pranon që zhvilluesi nuk mban përgjegjësi për dëme të drejtpërdrejta ose të tërthorta, humbje të dhënash, defekte të pajisjes, veprime të kryera në llogarinë tënde GitHub me tokenin që ke futur (përfshirë issue-t e krijuara kur dërgon vendime) ose vendime të marra mbi bazën e asaj që shfaq aplikacioni. Ti zgjedh lejet dhe skadimin e tokenit dhe e mban PIN-in të sigurt: nëse e harron, të dhënat e ruajtura nuk mund të rikuperohen dhe do të duhet ta lidhësh përsëri GitHub.",
+  "approve": "E pranoj shprehimisht shkarkimin e përgjegjësisë.",
+  "privacy": [
+    ["h", "1. Kush është përgjegjës"],
+    ["p", "Cantierino është një aplikacion falas me kod të hapur, i zhvilluar nga Marketto në bazë joprofesionale. Zhvilluesi nuk ka serverë dhe nuk merr as nuk ruan të dhënat që përdor: përpunimi bëhet në pajisjen tënde për qëllime thjesht personale ose shtëpiake (neni 2, paragrafi 2, shkronja (c) i Rregullores (BE) 2016/679). Pyetje: github.com/Marketto/cantierino/issues."],
+    ["h", "2. Çfarë të dhënash dhe ku"],
+    ["p", "Në pajisje, në ruajtjen e shfletuesit, aplikacioni ruan: tokenët GitHub që fut (një për çdo pronar depoje) me skadimin e tyre, depon dhe skedarin e të dhënave që zgjedh, listën e depove që ndjek dhe një kopje të të dhënave të fundit të shkarkuara. E gjithë kjo është e enkriptuar (AES-GCM) me një çelës të mbrojtur nga PIN-i yt dhe, nëse e aktivizon, nga një passkey. Gjuha, tema dhe pëlqimet ruhen të paenkriptuara. Çdo gjë e fshin me “Harro gjithçka” në faqen GitHub te Cilësimet, ose duke pastruar të dhënat e faqes në shfletues."],
+    ["h", "3. GitHub"],
+    ["p", "Aplikacioni komunikon drejtpërdrejt nga shfletuesi yt me api.github.com duke përdorur tokenin tënd, pa serverë ndërmjetës. Lexon listën e depove që tokeni mund t’i hapë, skedarin e të dhënave, commit-et, pull request-et dhe issue-t e hapura. Shkruan vetëm kur e kërkon ti: krijon një issue në depon e të dhënave kur dërgon një vendim ose një kërkesë për ndryshimin e përparësisë. GitHub Inc. i përpunon këto të dhëna sipas njoftimit të vet (GitHub General Privacy Statement)."],
+    ["h", "4. Passkey"],
+    ["p", "Nëse aktivizon zhbllokimin me passkey, çelësi krijohet dhe ruhet nga pajisja jote ose nga menaxheri i fjalëkalimeve që përdor (për shembull ai i Google, Apple ose Microsoft), sipas rregullave të tyre. Aplikacioni merr vetëm një vlerë të fshehtë që hap të dhënat e enkriptuara: nuk merr kurrë gjurmën tënde të gishtit, fytyrën ose kodin e pajisjes."],
+    ["h", "5. Strehimi"],
+    ["p", "Aplikacioni është publikuar në GitHub Pages (GitHub Inc.), i cili, si çdo faqe interneti, merr të dhënat teknike të çdo kërkese (adresa IP, shfletuesi, data dhe ora). Nuk ka analitikë përdorimi, reklama as cookie."],
+    ["h", "6. Të drejtat e tua"],
+    ["p", "Ti i kontrollon të gjitha të dhënat: i fshin nga pajisja siç përshkruhet në seksionin 2. Mund ta revokosh një token në çdo kohë nga cilësimet e llogarisë tënde GitHub. Issue-t e krijuara nga aplikacioni mbeten në depon tënde derisa t’i mbyllësh ose fshish në GitHub. Për të dhënat e përpunuara nga GitHub zbatohen njoftimi i tij dhe të drejtat që të jep."]
+  ],
+  "terms": [
+    ["h", "1. Përdorimi i aplikacionit"],
+    ["p", "Mund ta përdorësh Cantierino lirisht për qëllime personale. Kodi është i disponueshëm nën licencën MIT."],
+    ["h", "2. Llogaria jote GitHub"],
+    ["p", "Je përgjegjës për tokenët që fut dhe për atë që ata lejojnë. Rekomandojmë tokenë fine-grained, të kufizuar në depot që të nevojiten, me të drejtë shkrimi vetëm për issue dhe me datë skadimi. Përdorimi i GitHub përmes aplikacionit mbetet i nënshtruar Kushteve të Shërbimit të GitHub. Aplikacioni krijon issue vetëm pasi ti të konfirmosh."],
+    ["h", "3. Pa garanci"],
+    ["p", "Aplikacioni ofrohet “siç është”. Zhvilluesi nuk garanton që është pa gabime, gjithmonë i disponueshëm, i pajtueshëm me ndryshimet e ardhshme të GitHub ose i përshtatshëm për një qëllim të caktuar. Të dhënat e shfaqura mund të jenë jo të plota ose të vjetruara."],
+    ["h", "4. Kufizimi i përgjegjësisë"],
+    ["p", "Në masën që lejon ligji, zhvilluesi nuk mban përgjegjësi për dëme që rrjedhin nga përdorimi ose pamundësia e përdorimit të aplikacionit në pajisjen tënde, përfshirë humbjen e të dhënave, keqpërdorimin e një tokeni dhe veprimet e kryera në llogarinë tënde GitHub."],
+    ["h", "5. Ndryshime"],
+    ["p", "Këto kushte mund të ndryshojnë me versionet e reja të aplikacionit: në këtë rast do të të kërkojmë t’i pranosh përsëri."]
+  ]
+}

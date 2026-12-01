@@ -1,0 +1,40 @@
+{
+  "title": "Cantierinoren pribatutasun-oharra eta erabilera-baldintzak",
+  "updated": "{v} bertsioa",
+  "summary": [
+    "Cantierinok zure GitHub biltegiak irakurtzen ditu sartzen duzun tokenarekin. Garatzaileak ez du inoiz zure tokenik edo daturik jasotzen edo ikusten.",
+    "Tokenak eta datuak gailu honetan soilik geratzen dira, zure PINarekin enkriptatuta (edo passkey batekin, aktibatzen baduzu).",
+    "Aplikazioak GitHubekin soilik hitz egiten du. Erabaki bat bidaltzean edo lehentasun bat aldatzean, zure biltegian issue bat sortzen du zure izenean.",
+    "Ez da aplikazioko konturik behar, eta ez dago publizitaterik, analitikarik edo cookierik.",
+    "Aplikazioa zure ardurapean erabiltzen duzu: irakurri beheko erantzukizun-salbuespena."
+  ],
+  "disclaimerTitle": "Erantzukizun-salbuespena",
+  "disclaimer": "Aplikazioa doan eskaintzen da «dagoen bezala», inolako bermerik gabe. Zure gailuan instalatu eta erabiltzean, onartzen duzu garatzailea ez dela erantzule kalte zuzen edo zeharkakoengatik, datu-galeragatik, gailuaren funtzionamendu-akatsengatik, sartu duzun tokenarekin zure GitHub kontuan egindako ekintzengatik (erabakiak bidaltzean sortutako issue-ak barne) edo aplikazioak erakusten duenean oinarritutako erabakiengatik. Zuk aukeratzen dituzu tokenaren baimenak eta iraungitze-data, eta zuk gordetzen duzu PINa seguru: ahazten baduzu, gordetako datuak ezin dira berreskuratu eta GitHub berriro konektatu beharko duzu.",
+  "approve": "Erantzukizun-salbuespena berariaz onartzen dut.",
+  "privacy": [
+    ["h", "1. Nor den arduraduna"],
+    ["p", "Cantierino Markettok profesionala ez den moduan garatutako aplikazio doakoa eta kode irekikoa da. Garatzaileak ez du zerbitzaririk eta ez du erabiltzen dituzun datuak jasotzen edo gordetzen: tratamendua zure gailuan egiten da, helburu hutsean pertsonal edo etxekoetarako (2016/679 EB Erregelamenduaren 2.2.c artikulua). Galderak: github.com/Marketto/cantierino/issues."],
+    ["h", "2. Zein datu eta non"],
+    ["p", "Gailuan, nabigatzailearen biltegiratzean, aplikazioak gordetzen ditu: sartzen dituzun GitHub tokenak (biltegi-jabe bakoitzeko bat) iraungitze-datarekin, aukeratzen duzun datuen biltegia eta fitxategia, jarraitu beharreko biltegien zerrenda eta deskargatutako azken datuen kopia bat. Hori guztia enkriptatuta dago (AES-GCM) zure PINak eta, aktibatzen baduzu, passkey batek babestutako giltza batekin. Hizkuntza, gaia eta baimenak enkriptatu gabe gordetzen dira. Dena ezabatzen duzu Ezarpenetako GitHub orrian «Ahaztu dena» erabilita, edo nabigatzailean gunearen datuak garbituta."],
+    ["h", "3. GitHub"],
+    ["p", "Aplikazioak zuzenean hitz egiten du zure nabigatzailetik api.github.com-ekin zure tokena erabiliz, tartean zerbitzaririk gabe. Tokenak atzi ditzakeen biltegien zerrenda, datu-fitxategia, commit-ak, pull request-ak eta issue irekiak irakurtzen ditu. Eskatzen diozunean soilik idazten du: issue bat sortzen du datuen biltegian erabaki bat edo lehentasun-aldaketaren eskaera bat bidaltzen duzunean. GitHub Inc.-ek datu horiek bere oharraren arabera tratatzen ditu (GitHub General Privacy Statement)."],
+    ["h", "4. Passkey"],
+    ["p", "Passkey bidezko desblokeoa aktibatzen baduzu, giltza zure gailuak edo erabiltzen duzun pasahitz-kudeatzaileak (adibidez Google, Apple edo Microsofteko) sortu eta gordetzen du, haien arauen arabera. Aplikazioak datu enkriptatuak irekitzeko balio duen balio sekretu bat soilik jasotzen du: ez du inoiz jasotzen zure hatz-marka, aurpegia edo gailuaren kodea."],
+    ["h", "5. Ostatatzea"],
+    ["p", "Aplikazioa GitHub Pages-en argitaratzen da (GitHub Inc.), eta, edozein webgunek bezala, eskaera bakoitzaren datu teknikoak jasotzen ditu (IP helbidea, nabigatzailea, data eta ordua). Ez dago erabilera-analitikarik, publizitaterik edo cookierik."],
+    ["h", "6. Zure eskubideak"],
+    ["p", "Datu guztiak zuk kontrolatzen dituzu: gailutik ezabatzen dituzu 2. atalean azaldu bezala. Tokena edozein unetan ezeztatu dezakezu zure GitHub kontuaren ezarpenetatik. Aplikazioak sortutako issue-ak zure biltegian geratzen dira GitHuben itxi edo ezabatu arte. GitHubek tratatutako datuei dagokienez, haren oharra eta ematen dizkizun eskubideak aplikatzen dira."]
+  ],
+  "terms": [
+    ["h", "1. Aplikazioaren erabilera"],
+    ["p", "Cantierino libreki erabil dezakezu helburu pertsonaletarako. Kodea MIT lizentziapean dago eskuragarri."],
+    ["h", "2. Zure GitHub kontua"],
+    ["p", "Sartzen dituzun tokenen eta haiek baimentzen dutenaren erantzule zara. Token fine-grained-ak gomendatzen ditugu, behar dituzun biltegietara mugatuak, issue-etan soilik idazteko sarbidearekin eta iraungitze-datarekin. GitHub aplikazioaren bidez erabiltzea GitHubeko Zerbitzu-baldintzen mende dago oraindik ere. Aplikazioak issue-ak berretsi ondoren soilik sortzen ditu."],
+    ["h", "3. Bermerik gabe"],
+    ["p", "Aplikazioa «dagoen bezala» eskaintzen da. Garatzaileak ez du bermatzen akatsik gabekoa denik, beti eskuragarri dagoenik, GitHubeko etorkizuneko aldaketekin bateragarria denik edo helburu jakin baterako egokia denik. Erakusten diren datuak osatu gabeak edo zaharkituak izan daitezke."],
+    ["h", "4. Erantzukizunaren muga"],
+    ["p", "Legeak onartzen duen neurrian, garatzailea ez da erantzule zure gailuan aplikazioa erabiltzeagatik edo erabili ezin izateagatik sortutako kalteengatik, datu-galera, token baten erabilera okerra eta zure GitHub kontuan egindako ekintzak barne."],
+    ["h", "5. Aldaketak"],
+    ["p", "Baldintza hauek alda daitezke aplikazioaren bertsio berriekin: hala bada, berriro onartzeko eskatuko dizugu."]
+  ]
+}

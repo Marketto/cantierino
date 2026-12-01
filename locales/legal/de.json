@@ -1,0 +1,40 @@
+{
+  "title": "Datenschutzerklärung und Nutzungsbedingungen von Cantierino",
+  "updated": "Version {v}",
+  "summary": [
+    "Cantierino liest deine GitHub-Repositories mit dem Token, den du eingibst. Der Entwickler erhält oder sieht deinen Token und deine Daten zu keinem Zeitpunkt.",
+    "Tokens und Daten bleiben ausschließlich auf diesem Gerät, verschlüsselt mit deiner PIN (oder mit einem Passkey, falls du ihn aktivierst).",
+    "Die App spricht nur mit GitHub. Wenn du eine Entscheidung sendest oder eine Priorität änderst, erstellt sie in deinem Auftrag ein Issue in deinem Repository.",
+    "Es ist kein App-Konto nötig, und es gibt keine Werbung, keine Analysen und keine Cookies.",
+    "Du nutzt die App auf eigenes Risiko: Lies den folgenden Haftungsausschluss."
+  ],
+  "disclaimerTitle": "Haftungsausschluss",
+  "disclaimer": "Die App wird unentgeltlich und „wie besehen“ ohne jegliche Gewährleistung bereitgestellt. Mit der Installation und Nutzung auf deinem Gerät erklärst du dich damit einverstanden, dass der Entwickler nicht haftet für unmittelbare oder mittelbare Schäden, Datenverlust, Gerätestörungen, Handlungen auf deinem GitHub-Konto mit dem von dir eingegebenen Token (einschließlich der Issues, die beim Senden von Entscheidungen erstellt werden) oder Entscheidungen, die auf Grundlage der in der App angezeigten Informationen getroffen werden. Du wählst Berechtigungen und Ablauf des Tokens und bewahrst deine PIN sicher auf: Wenn du sie vergisst, können die gespeicherten Daten nicht wiederhergestellt werden, und du musst GitHub erneut verbinden.",
+  "approve": "Ich akzeptiere den Haftungsausschluss ausdrücklich.",
+  "privacy": [
+    ["h", "1. Wer verantwortlich ist"],
+    ["p", "Cantierino ist eine kostenlose Open-Source-App, die von Marketto nicht berufsmäßig entwickelt wird. Der Entwickler betreibt keine Server und erhält oder speichert die von dir genutzten Daten nicht: Die Verarbeitung findet auf deinem Gerät zu rein persönlichen oder familiären Zwecken statt (Art. 2 Abs. 2 Buchst. c der Verordnung (EU) 2016/679). Fragen: github.com/Marketto/cantierino/issues."],
+    ["h", "2. Welche Daten und wo"],
+    ["p", "Auf dem Gerät, im Speicher des Browsers, speichert die App: die GitHub-Tokens, die du eingibst (einen pro Repository-Eigentümer) mit ihrem Ablaufdatum, das Daten-Repository und die Datei, die du wählst, die Liste der zu verfolgenden Repositories und eine Kopie der zuletzt heruntergeladenen Daten. All dies ist verschlüsselt (AES-GCM) mit einem Schlüssel, der durch deine PIN und, falls aktiviert, durch einen Passkey geschützt ist. Sprache, Design und Einwilligungen werden unverschlüsselt gespeichert. Du löschst alles mit „Alles vergessen“ auf der GitHub-Seite in den Einstellungen oder indem du die Daten der Website im Browser löschst."],
+    ["h", "3. GitHub"],
+    ["p", "Die App spricht direkt von deinem Browser aus mit api.github.com und verwendet dabei deinen Token, ohne dazwischenliegende Server. Sie liest die Liste der Repositories, auf die der Token zugreifen kann, die Datendatei, Commits, Pull Requests und offene Issues. Sie schreibt nur, wenn du es verlangst: Sie erstellt ein Issue im Daten-Repository, wenn du eine Entscheidung oder eine Anfrage zur Prioritätsänderung sendest. GitHub Inc. verarbeitet diese Daten nach seiner eigenen Erklärung (GitHub General Privacy Statement)."],
+    ["h", "4. Passkey"],
+    ["p", "Wenn du das Entsperren per Passkey aktivierst, wird der Schlüssel von deinem Gerät oder dem von dir verwendeten Passwortmanager (zum Beispiel von Google, Apple oder Microsoft) nach deren Regeln erstellt und aufbewahrt. Die App erhält nur einen geheimen Wert zum Öffnen der verschlüsselten Daten: Sie erhält nie deinen Fingerabdruck, dein Gesicht oder deinen Gerätecode."],
+    ["h", "5. Hosting"],
+    ["p", "Die App wird auf GitHub Pages (GitHub Inc.) veröffentlicht, das wie jede Website die technischen Daten jeder Anfrage erhält (IP-Adresse, Browser, Datum und Uhrzeit). Es gibt keine Nutzungsanalysen, keine Werbung und keine Cookies."],
+    ["h", "6. Deine Rechte"],
+    ["p", "Du kontrollierst alle Daten: Du löschst sie vom Gerät, wie in Abschnitt 2 beschrieben. Du kannst einen Token jederzeit in den Einstellungen deines GitHub-Kontos widerrufen. Von der App erstellte Issues bleiben in deinem Repository, bis du sie auf GitHub schließt oder löschst. Für von GitHub verarbeitete Daten gelten dessen eigene Erklärung und die dort eingeräumten Rechte."]
+  ],
+  "terms": [
+    ["h", "1. Nutzung der App"],
+    ["p", "Du darfst Cantierino frei für persönliche Zwecke nutzen. Der Code ist unter der MIT-Lizenz verfügbar."],
+    ["h", "2. Dein GitHub-Konto"],
+    ["p", "Du bist verantwortlich für die Tokens, die du eingibst, und für das, was sie erlauben. Wir empfehlen Fine-grained-Tokens, beschränkt auf die benötigten Repositories, mit Schreibzugriff nur auf Issues und mit Ablaufdatum. Die Nutzung von GitHub über die App unterliegt weiterhin den Nutzungsbedingungen von GitHub. Die App erstellt Issues erst nach deiner Bestätigung."],
+    ["h", "3. Keine Gewährleistung"],
+    ["p", "Die App wird „wie besehen“ bereitgestellt. Der Entwickler garantiert nicht, dass sie fehlerfrei, ständig verfügbar, mit künftigen Änderungen von GitHub kompatibel oder für einen bestimmten Zweck geeignet ist. Die angezeigten Daten können unvollständig oder veraltet sein."],
+    ["h", "4. Haftungsbeschränkung"],
+    ["p", "Soweit gesetzlich zulässig, haftet der Entwickler nicht für Schäden, die aus der Nutzung oder der Unmöglichkeit der Nutzung der App auf deinem Gerät entstehen, einschließlich Datenverlust, missbräuchlicher Verwendung eines Tokens und Handlungen auf deinem GitHub-Konto."],
+    ["h", "5. Änderungen"],
+    ["p", "Diese Bedingungen können sich mit neuen Versionen der App ändern: In diesem Fall bitten wir dich, ihnen erneut zuzustimmen."]
+  ]
+}

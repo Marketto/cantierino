@@ -1,0 +1,40 @@
+{
+  "title": "Cantierino privaatsusteave ja kasutustingimused",
+  "updated": "Versioon {v}",
+  "summary": [
+    "Cantierino loeb sinu GitHubi hoidlaid sinu sisestatud tunnusega. Arendaja ei saa ega näe kunagi sinu tunnust ega andmeid.",
+    "Tunnused ja andmed jäävad ainult sellesse seadmesse, krüpteeritult sinu PIN-iga (või passkey'ga, kui selle sisse lülitad).",
+    "Rakendus suhtleb ainult GitHubiga. Kui saadad otsuse või muudad prioriteeti, loob see sinu nimel issue sinu hoidlas.",
+    "Rakenduse kontot pole vaja ning reklaame, analüütikat ega küpsiseid ei ole.",
+    "Kasutad rakendust omal vastutusel: loe allolevat vastutusest loobumist."
+  ],
+  "disclaimerTitle": "Vastutusest loobumine",
+  "disclaimer": "Rakendus antakse tasuta kasutada „sellisena, nagu see on“, mingeid garantiisid andmata. Rakenduse oma seadmesse paigaldamise ja kasutamisega nõustud, et arendaja ei vastuta otsese ega kaudse kahju, andmete kadumise, seadme tõrgete, sinu sisestatud tunnusega sinu GitHubi kontol tehtud toimingute (sealhulgas otsuste saatmisel loodud issue'de) ega rakenduse näidatu põhjal tehtud otsuste eest. Tunnuse õigused ja aegumise valid sina ning hoiad oma PIN-i kindlas kohas: kui selle unustad, ei saa salvestatud andmeid taastada ja pead GitHubi uuesti ühendama.",
+  "approve": "Nõustun eraldi vastutusest loobumisega.",
+  "privacy": [
+    ["h", "1. Kes vastutab"],
+    ["p", "Cantierino on tasuta avatud lähtekoodiga rakendus, mida arendab Marketto mitteprofessionaalsel alusel. Arendajal ei ole servereid ning ta ei saa ega säilita sinu kasutatavaid andmeid: töötlemine toimub sinu seadmes puhtalt isiklikel või majapidamisotstarbel (Määruse (EL) 2016/679 artikli 2 lõike 2 punkt c). Küsimused: github.com/Marketto/cantierino/issues."],
+    ["h", "2. Millised andmed ja kus"],
+    ["p", "Seadmes, brauseri salvestusruumis, salvestab rakendus: sinu sisestatud GitHubi tunnused (üks iga hoidla omaniku kohta) koos nende aegumisega, sinu valitud andmehoidla ja faili, jälgitavate hoidlate loendi ning viimati allalaaditud andmete koopia. Kõik see on krüpteeritud (AES-GCM) võtmega, mida kaitseb sinu PIN ja, kui selle sisse lülitad, passkey. Keel, teema ja nõusolekud salvestatakse krüpteerimata. Kõik kustutad valikuga „Unusta kõik“ Seadete GitHubi lehel või brauseris saidi andmed tühjendades."],
+    ["h", "3. GitHub"],
+    ["p", "Rakendus suhtleb otse sinu brauserist aadressiga api.github.com, kasutades sinu tunnust, ilma vahepealsete serveriteta. See loeb loendit hoidlatest, millele tunnus ligi pääseb, andmefaili, commit'e, pull request'e ja avatud issue'sid. Kirjutab see ainult sinu palvel: loob andmehoidlasse issue, kui saadad otsuse või prioriteedi muutmise taotluse. GitHub Inc. töötleb neid andmeid oma teabe alusel (GitHub General Privacy Statement)."],
+    ["h", "4. Passkey"],
+    ["p", "Kui lülitad sisse avamise passkey'ga, loob ja hoiab võtit sinu seade või sinu kasutatav paroolihaldur (näiteks Google'i, Apple'i või Microsofti oma) nende reeglite järgi. Rakendus saab ainult salajase väärtuse, millega krüpteeritud andmeid avatakse: see ei saa kunagi sinu sõrmejälge, nägu ega seadme koodi."],
+    ["h", "5. Majutus"],
+    ["p", "Rakendus on avaldatud GitHub Pagesis (GitHub Inc.), mis saab nagu iga veebisait iga päringu tehnilised andmed (IP-aadress, brauser, kuupäev ja kellaaeg). Kasutusanalüütikat, reklaame ega küpsiseid ei ole."],
+    ["h", "6. Sinu õigused"],
+    ["p", "Kontrollid kõiki andmeid: kustutad need seadmest nii, nagu punktis 2 kirjeldatud. Tunnuse saad igal ajal tühistada oma GitHubi konto seadetes. Rakenduse loodud issue'd jäävad sinu hoidlasse, kuni need GitHubis sulged või kustutad. GitHubi töötlevate andmete suhtes kehtivad selle enda teave ja õigused, mida see sulle annab."]
+  ],
+  "terms": [
+    ["h", "1. Rakenduse kasutamine"],
+    ["p", "Cantierinot võid vabalt kasutada isiklikel eesmärkidel. Kood on kättesaadav MIT-litsentsi all."],
+    ["h", "2. Sinu GitHubi konto"],
+    ["p", "Vastutad sisestatud tunnuste ja nende lubatu eest. Soovitame fine-grained tunnuseid, mis on piiratud vajalike hoidlatega, kirjutusõigusega ainult issue'dele ja aegumiskuupäevaga. GitHubi kasutamisele rakenduse kaudu kehtivad endiselt GitHubi teenusetingimused. Rakendus loob issue'd alles pärast sinu kinnitust."],
+    ["h", "3. Garantii puudumine"],
+    ["p", "Rakendus antakse „sellisena, nagu see on“. Arendaja ei garanteeri, et see on veatu, alati kättesaadav, ühilduv GitHubi tulevaste muudatustega ega sobiv kindlaks otstarbeks. Näidatud andmed võivad olla puudulikud või aegunud."],
+    ["h", "4. Vastutuse piiramine"],
+    ["p", "Seadusega lubatud ulatuses ei vastuta arendaja kahju eest, mis tuleneb rakenduse kasutamisest või kasutamise võimatusest sinu seadmes, sealhulgas andmete kadumise, tunnuse väärkasutuse ja sinu GitHubi kontol tehtud toimingute eest."],
+    ["h", "5. Muudatused"],
+    ["p", "Neid tingimusi võidakse rakenduse uute versioonidega muuta: sel juhul palume sul nendega uuesti nõustuda."]
+  ]
+}

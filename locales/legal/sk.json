@@ -1,0 +1,40 @@
+{
+  "title": "Zásady ochrany súkromia a podmienky používania Cantierino",
+  "updated": "Verzia {v}",
+  "summary": [
+    "Cantierino číta tvoje repozitáre na GitHube pomocou tokenu, ktorý zadáš. Vývojár tvoj token ani tvoje dáta nikdy nedostane ani nevidí.",
+    "Tokeny a dáta zostávajú iba na tomto zariadení, šifrované tvojím PINom (alebo kľúčom passkey, ak ho zapneš).",
+    "Aplikácia komunikuje iba s GitHubom. Keď odošleš rozhodnutie alebo zmeníš prioritu, vytvorí v tvojom repozitári v tvojom mene issue.",
+    "Nie je potrebný účet v aplikácii a nie sú tu žiadne reklamy, analytika ani cookies.",
+    "Aplikáciu používaš na vlastné riziko: prečítaj si vyhlásenie nižšie."
+  ],
+  "disclaimerTitle": "Vylúčenie zodpovednosti",
+  "disclaimer": "Aplikácia sa poskytuje zadarmo „tak, ako je“, bez akýchkoľvek záruk. Inštaláciou a používaním na svojom zariadení súhlasíš s tým, že vývojár nezodpovedá za priame ani nepriame škody, stratu dát, poruchy zariadenia, úkony vykonané na tvojom účte GitHub pomocou zadaného tokenu (vrátane issues vytvorených pri odosielaní rozhodnutí) ani za rozhodnutia urobené na základe toho, čo aplikácia zobrazuje. Oprávnenia a platnosť tokenu volíš ty a svoj PIN si strážiš sám: ak ho zabudneš, uložené dáta sa nedajú obnoviť a budeš musieť GitHub pripojiť znova.",
+  "approve": "Výslovne prijímam vylúčenie zodpovednosti.",
+  "privacy": [
+    ["h", "1. Kto zodpovedá"],
+    ["p", "Cantierino je bezplatná aplikácia s otvoreným zdrojovým kódom, ktorú vyvíja Marketto na neprofesionálnom základe. Vývojár nemá žiadne servery a dáta, ktoré používaš, neprijíma ani neukladá: spracovanie prebieha na tvojom zariadení na čisto osobné alebo domáce účely (čl. 2 ods. 2 písm. c) nariadenia EÚ 2016/679). Otázky: github.com/Marketto/cantierino/issues."],
+    ["h", "2. Aké dáta a kde"],
+    ["p", "Na zariadení, v úložisku prehliadača, aplikácia ukladá: zadané tokeny GitHubu (jeden pre každého vlastníka repozitárov) s ich platnosťou, zvolený dátový repozitár a súbor, zoznam sledovaných repozitárov a kópiu naposledy stiahnutých dát. Všetko je šifrované (AES-GCM) kľúčom chráneným tvojím PINom a, ak ho zapneš, aj kľúčom passkey. Jazyk, motív a súhlasy sa ukladajú nešifrovane. Všetko zmažeš tlačidlom „Zabudnúť všetko“ na stránke GitHub v Nastaveniach alebo vymazaním dát webu v prehliadači."],
+    ["h", "3. GitHub"],
+    ["p", "Aplikácia komunikuje priamo z tvojho prehliadača s api.github.com pomocou tvojho tokenu, bez sprostredkujúcich serverov. Číta zoznam repozitárov, ku ktorým má token prístup, dátový súbor, commity, pull requests a otvorené issues. Zapisuje iba na tvoju žiadosť: vytvorí issue v dátovom repozitári, keď odošleš rozhodnutie alebo žiadosť o zmenu priority. GitHub Inc. tieto dáta spracúva podľa vlastných zásad (GitHub General Privacy Statement)."],
+    ["h", "4. Passkey"],
+    ["p", "Ak zapneš odomykanie cez passkey, kľúč vytvára a uchováva tvoje zariadenie alebo správca hesiel, ktorý používaš (napríklad Google, Apple alebo Microsoft), podľa ich pravidiel. Aplikácia dostane iba tajnú hodnotu slúžiacu na otvorenie šifrovaných dát: nikdy nedostane tvoj odtlačok prsta, tvár ani kód zariadenia."],
+    ["h", "5. Hosting"],
+    ["p", "Aplikácia je zverejnená na GitHub Pages (GitHub Inc.), ktoré rovnako ako každý web prijíma technické údaje každej požiadavky (IP adresu, prehliadač, dátum a čas). Neexistuje žiadna analytika používania, reklamy ani cookies."],
+    ["h", "6. Tvoje práva"],
+    ["p", "Všetky dáta ovládaš ty: zo zariadenia ich zmažeš spôsobom opísaným v oddiele 2. Token môžeš kedykoľvek zrušiť v nastaveniach svojho účtu GitHub. Issues vytvorené aplikáciou zostávajú vo tvojom repozitári, kým ich na GitHube nezatvoríš alebo nezmažeš. Pre dáta spracúvané GitHubom platia jeho vlastné zásady a práva, ktoré ti priznáva."]
+  ],
+  "terms": [
+    ["h", "1. Používanie aplikácie"],
+    ["p", "Cantierino môžeš voľne používať na osobné účely. Kód je dostupný pod licenciou MIT."],
+    ["h", "2. Tvoj účet GitHub"],
+    ["p", "Zodpovedáš za tokeny, ktoré zadáš, a za to, čo umožňujú. Odporúčame tokeny fine-grained, obmedzené na potrebné repozitáre, s právom zápisu iba do issues a s dátumom vypršania. Používanie GitHubu prostredníctvom aplikácie naďalej podlieha Podmienkam služby GitHubu. Aplikácia vytvára issues až po tvojom potvrdení."],
+    ["h", "3. Bez záruky"],
+    ["p", "Aplikácia sa poskytuje „tak, ako je“. Vývojár nezaručuje, že je bez chýb, vždy dostupná, kompatibilná s budúcimi zmenami GitHubu ani vhodná na určitý účel. Zobrazené dáta môžu byť neúplné alebo zastarané."],
+    ["h", "4. Obmedzenie zodpovednosti"],
+    ["p", "V rozsahu povolenom zákonom vývojár nezodpovedá za škody vzniknuté používaním aplikácie na tvojom zariadení alebo nemožnosťou ju používať, vrátane straty dát, zneužitia tokenu a úkonov vykonaných na tvojom účte GitHub."],
+    ["h", "5. Zmeny"],
+    ["p", "Tieto podmienky sa môžu meniť s novými verziami aplikácie: v takom prípade ťa požiadame o ich opätovné prijatie."]
+  ]
+}

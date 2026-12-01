@@ -1,0 +1,40 @@
+{
+  "title": "Fógra príobháideachta agus coinníollacha úsáide Cantierino",
+  "updated": "Leagan {v}",
+  "summary": [
+    "Léann Cantierino do stórlanna GitHub leis an token a chuireann tú isteach. Ní fhaigheann ná ní fheiceann an forbróir do token ná do shonraí choíche.",
+    "Fanann na tokens agus na sonraí ar an ngléas seo amháin, criptithe le do PIN (nó le passkey, má chuireann tú ar siúl é).",
+    "Ní labhraíonn an aip ach le GitHub. Nuair a sheolann tú cinneadh nó nuair a athraíonn tú tosaíocht, cruthaíonn sí issue i do stórlann thar do cheann.",
+    "Níl cuntas aipe de dhíth, agus níl aon fhógraíocht, anailísíocht ná fianáin ann.",
+    "Úsáideann tú an aip ar do phriacal féin: léigh an séanadh thíos."
+  ],
+  "disclaimerTitle": "Séanadh",
+  "disclaimer": "Soláthraítear an aip saor in aisce “mar atá”, gan barántais de chineál ar bith. Trí í a shuiteáil agus a úsáid ar do ghléas aontaíonn tú nach bhfuil an forbróir faoi dhliteanas as damáiste díreach nó indíreach, caillteanas sonraí, mífheidhmiú gléis, gníomhartha a rinneadh ar do chuntas GitHub leis an token a chuir tú isteach (lena n-áirítear issues a cruthaíodh nuair a sheolann tú cinntí) ná cinntí a rinneadh bunaithe ar an méid a thaispeánann an aip. Roghnaíonn tú ceadanna agus dáta éaga an token agus coinníonn tú do PIN slán: má dhéanann tú dearmad air, ní féidir na sonraí sábháilte a aisghabháil agus beidh ort GitHub a nascadh arís.",
+  "approve": "Glacaim go sainráite leis an séanadh.",
+  "privacy": [
+    ["h", "1. Cé atá freagrach"],
+    ["p", "Is aip shaor in aisce foinse oscailte í Cantierino a d’fhorbair Marketto ar bhonn neamhghairmiúil. Níl aon fhreastalaí ag an bhforbróir agus ní fhaigheann ná ní stórálann sé na sonraí a úsáideann tú: tarlaíonn an phróiseáil ar do ghléas chun críocha pearsanta nó teaghlaigh amháin (Airteagal 2(2)(c) de Rialachán an AE 2016/679). Ceisteanna: github.com/Marketto/cantierino/issues."],
+    ["h", "2. Cad iad na sonraí agus cén áit"],
+    ["p", "Ar an ngléas, i stóras an bhrabhsálaí, sábhálann an aip: na tokens GitHub a chuireann tú isteach (ceann amháin an úinéir stórlainne) lena ndáta éaga, an stórlann sonraí agus an comhad a roghnaíonn tú, liosta na stórlann le leanúint agus cóip de na sonraí is déanaí a íoslódáladh. Tá sé seo ar fad criptithe (AES-GCM) le heochair atá cosanta ag do PIN agus, má chuireann tú ar siúl é, ag passkey. Stóráiltear an teanga, an téama agus na toilithe gan chriptiú. Scriosann tú gach rud le “Déan dearmad ar gach rud” ar leathanach GitHub sna Socruithe, nó trí shonraí an tsuímh a ghlanadh sa bhrabhsálaí."],
+    ["h", "3. GitHub"],
+    ["p", "Labhraíonn an aip go díreach óna bhrabhsálaí le api.github.com ag úsáid do thoken, gan aon fhreastalaithe eatarthu. Léann sí liosta na stórlann a bhfuil rochtain ag an token orthu, an comhad sonraí, commits, pull requests agus issues oscailte. Ní scríobhann sí ach nuair a iarrann tú: cruthaíonn sí issue sa stórlann sonraí nuair a sheolann tú cinneadh nó iarratas ar athrú tosaíochta. Próiseálann GitHub Inc. na sonraí seo faoina fhógra féin (GitHub General Privacy Statement)."],
+    ["h", "4. Passkey"],
+    ["p", "Má chuireann tú díghlasáil passkey ar siúl, cruthaíonn do ghléas nó an bainisteoir pasfhocal a úsáideann tú (mar shampla ceann Google, Apple nó Microsoft) an eochair agus coinníonn sé í, faoina rialacha féin. Ní fhaigheann an aip ach luach rúnda a úsáidtear chun na sonraí criptithe a oscailt: ní fhaigheann sí do mhéarloirg, d’aghaidh ná cód do ghléis choíche."],
+    ["h", "5. Óstáil"],
+    ["p", "Foilsítear an aip ar GitHub Pages (GitHub Inc.), a fhaigheann, cosúil le haon suíomh gréasáin, sonraí teicniúla gach iarratais (seoladh IP, brabhsálaí, dáta agus am). Níl aon anailísíocht úsáide, fógraíocht ná fianáin ann."],
+    ["h", "6. Do chearta"],
+    ["p", "Tá na sonraí ar fad faoi do smacht: scriosann tú ón ngléas iad mar a thuairiscítear in alt 2. Is féidir leat token a chúlghairm am ar bith ó shocruithe do chuntais GitHub. Fanann na issues a chruthaíonn an aip i do stórlann go dtí go ndúnann nó go scriosann tú iad ar GitHub. Maidir le sonraí a phróiseálann GitHub, tá feidhm ag a fhógra féin agus na cearta a thugann sé duit."]
+  ],
+  "terms": [
+    ["h", "1. An aip a úsáid"],
+    ["p", "Is féidir leat Cantierino a úsáid go saor chun críocha pearsanta. Tá an cód ar fáil faoin ceadúnas MIT."],
+    ["h", "2. Do chuntas GitHub"],
+    ["p", "Tá tú freagrach as na tokens a chuireann tú isteach agus as an méid a cheadaíonn siad. Molaimid tokens fine-grained, teoranta do na stórlanna a theastaíonn uait, le rochtain scríofa ar issues amháin agus le dáta éaga. Tá úsáid GitHub tríd an aip fós faoi réir Théarmaí Seirbhíse GitHub. Ní chruthaíonn an aip issues ach tar éis duit deimhniú."],
+    ["h", "3. Gan barántas"],
+    ["p", "Soláthraítear an aip “mar atá”. Ní ráthaíonn an forbróir go bhfuil sí saor ó earráidí, go bhfuil sí ar fáil i gcónaí, go bhfuil sí comhoiriúnach le hathruithe GitHub amach anseo ná go bhfuil sí oiriúnach d’aon chuspóir ar leith. Is féidir go mbeidh na sonraí a thaispeántar neamhiomlán nó as dáta."],
+    ["h", "4. Teorannú dliteanais"],
+    ["p", "A mhéid a cheadaíonn an dlí, níl an forbróir faoi dhliteanas as damáiste a eascraíonn as an aip a úsáid nó as gan a bheith in ann í a úsáid ar do ghléas, lena n-áirítear caillteanas sonraí, mí-úsáid token agus gníomhartha a rinneadh ar do chuntas GitHub."],
+    ["h", "5. Athruithe"],
+    ["p", "D’fhéadfadh na coinníollacha seo athrú le leaganacha nua den aip: más amhlaidh, iarrfaimid ort glacadh leo arís."]
+  ]
+}

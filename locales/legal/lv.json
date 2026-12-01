@@ -1,0 +1,40 @@
+{
+  "title": "Cantierino privātuma paziņojums un lietošanas noteikumi",
+  "updated": "Versija {v}",
+  "summary": [
+    "Cantierino lasa tavus GitHub repozitorijus ar tevis ievadīto tokenu. Izstrādātājs nekad nesaņem un neredz ne tavu tokenu, ne datus.",
+    "Tokeni un dati paliek tikai šajā ierīcē, šifrēti ar tavu PIN (vai ar passkey, ja to ieslēdz).",
+    "Lietotne sazinās tikai ar GitHub. Kad nosūti lēmumu vai maini prioritāti, tā tavā vārdā izveido issue tavā repozitorijā.",
+    "Lietotnes konts nav vajadzīgs, un nav reklāmu, analītikas vai sīkdatņu.",
+    "Lietotni lieto uz savu atbildību: izlasi turpmāk sniegto atrunu."
+  ],
+  "disclaimerTitle": "Atruna",
+  "disclaimer": "Lietotne tiek nodrošināta bez maksas “tāda, kāda tā ir”, bez jebkāda veida garantijām. Instalējot un lietojot to savā ierīcē, tu piekrīti, ka izstrādātājs nenes atbildību par tiešiem vai netiešiem zaudējumiem, datu zudumu, ierīces darbības traucējumiem, darbībām tavā GitHub kontā ar tevis ievadīto tokenu (tostarp issue, kas izveidoti, sūtot lēmumus) vai lēmumiem, kas pieņemti, pamatojoties uz lietotnes rādīto. Tu izvēlies tokena atļaujas un derīguma termiņu un droši glabā savu PIN: ja to aizmirsti, saglabātos datus nevar atgūt un GitHub būs jāsavieno no jauna.",
+  "approve": "Es īpaši piekrītu atrunai.",
+  "privacy": [
+    ["h", "1. Kas ir atbildīgais"],
+    ["p", "Cantierino ir bezmaksas atvērtā koda lietotne, ko neprofesionālā kārtā izstrādā Marketto. Izstrādātājam nav serveru, un viņš nesaņem un neglabā datus, ko tu izmanto: apstrāde notiek tavā ierīcē tikai personiskām vai mājsaimniecības vajadzībām (Regulas (ES) 2016/679 2. panta 2. punkta c) apakšpunkts). Jautājumi: github.com/Marketto/cantierino/issues."],
+    ["h", "2. Kādi dati un kur"],
+    ["p", "Ierīcē, pārlūka krātuvē, lietotne saglabā: tevis ievadītos GitHub tokenus (vienu katram repozitoriju īpašniekam) ar to derīguma termiņu, tevis izvēlēto datu repozitoriju un failu, sekojamo repozitoriju sarakstu un pēdējo lejupielādēto datu kopiju. Viss tas ir šifrēts (AES-GCM) ar atslēgu, ko aizsargā tavs PIN un, ja to ieslēdz, passkey. Valoda, motīvs un piekrišanas tiek glabātas nešifrētas. Visu izdzēs ar “Aizmirst visu” Iestatījumu GitHub lapā vai notīrot vietnes datus pārlūkā."],
+    ["h", "3. GitHub"],
+    ["p", "Lietotne sazinās tieši no tava pārlūka ar api.github.com, izmantojot tavu tokenu, bez starpniekserveriem. Tā nolasa repozitoriju sarakstu, kuriem tokens var piekļūt, datu failu, commit, pull request un atvērtos issue. Tā raksta tikai tad, kad to vēlies: izveido issue datu repozitorijā, kad nosūti lēmumu vai prioritātes maiņas pieprasījumu. GitHub Inc. šos datus apstrādā saskaņā ar savu paziņojumu (GitHub General Privacy Statement)."],
+    ["h", "4. Passkey"],
+    ["p", "Ja ieslēdz atslēgšanu ar passkey, atslēgu izveido un glabā tava ierīce vai tevis lietotais paroļu pārvaldnieks (piemēram, Google, Apple vai Microsoft) saskaņā ar viņu noteikumiem. Lietotne saņem tikai slepenu vērtību, ar ko atver šifrētos datus: tā nekad nesaņem tavu pirksta nospiedumu, seju vai ierīces kodu."],
+    ["h", "5. Mitināšana"],
+    ["p", "Lietotne ir publicēta GitHub Pages (GitHub Inc.), kas, tāpat kā jebkura vietne, saņem katra pieprasījuma tehniskos datus (IP adrese, pārlūks, datums un laiks). Nav lietošanas analītikas, reklāmu vai sīkdatņu."],
+    ["h", "6. Tavas tiesības"],
+    ["p", "Tu kontrolē visus datus: tos izdzēs no ierīces, kā aprakstīts 2. sadaļā. Tokenu vari atsaukt jebkurā laikā sava GitHub konta iestatījumos. Lietotnes izveidotie issue paliek tavā repozitorijā, līdz tos aizver vai izdzēs GitHub. Datiem, ko apstrādā GitHub, piemērojams tā paziņojums un tiesības, ko tas tev piešķir."]
+  ],
+  "terms": [
+    ["h", "1. Lietotnes lietošana"],
+    ["p", "Cantierino vari brīvi lietot personiskiem mērķiem. Kods ir pieejams ar MIT licenci."],
+    ["h", "2. Tavs GitHub konts"],
+    ["p", "Tu atbildi par ievadītajiem tokeniem un to, ko tie atļauj. Iesakām fine-grained tokenus, kas ierobežoti ar nepieciešamajiem repozitorijiem, ar rakstīšanas piekļuvi tikai issue un ar derīguma termiņu. GitHub lietošanai ar lietotnes starpniecību joprojām piemērojami GitHub pakalpojumu sniegšanas noteikumi. Lietotne izveido issue tikai pēc tava apstiprinājuma."],
+    ["h", "3. Nav garantijas"],
+    ["p", "Lietotne tiek nodrošināta “tāda, kāda tā ir”. Izstrādātājs negarantē, ka tā ir bez kļūdām, vienmēr pieejama, saderīga ar nākotnes GitHub izmaiņām vai piemērota konkrētam mērķim. Rādītie dati var būt nepilnīgi vai novecojuši."],
+    ["h", "4. Atbildības ierobežojums"],
+    ["p", "Likumā pieļautajā apjomā izstrādātājs nenes atbildību par zaudējumiem, kas rodas, lietojot vai nespējot lietot lietotni tavā ierīcē, tostarp par datu zudumu, tokena ļaunprātīgu izmantošanu un darbībām tavā GitHub kontā."],
+    ["h", "5. Izmaiņas"],
+    ["p", "Šie noteikumi var mainīties ar jaunām lietotnes versijām: tādā gadījumā lūgsim tev tiem piekrist vēlreiz."]
+  ]
+}

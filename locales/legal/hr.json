@@ -1,0 +1,40 @@
+{
+  "title": "Obavijest o privatnosti i uvjeti korištenja aplikacije Cantierino",
+  "updated": "Verzija {v}",
+  "summary": [
+    "Cantierino čita tvoje GitHub repozitorije pomoću tokena koji uneseš. Razvojni programer nikada ne prima niti vidi tvoj token ni tvoje podatke.",
+    "Tokeni i podaci ostaju samo na ovom uređaju, šifrirani tvojim PIN-om (ili passkeyjem, ako ga uključiš).",
+    "Aplikacija komunicira samo s GitHubom. Kad pošalješ odluku ili promijeniš prioritet, u tvom repozitoriju u tvoje ime kreira issue.",
+    "Nije potreban korisnički račun za aplikaciju, a nema ni oglasa, analitike ni kolačića.",
+    "Aplikaciju koristiš na vlastitu odgovornost: pročitaj izjavu o odricanju od odgovornosti u nastavku."
+  ],
+  "disclaimerTitle": "Odricanje od odgovornosti",
+  "disclaimer": "Aplikacija se pruža besplatno „takva kakva jest”, bez jamstava bilo koje vrste. Instaliranjem i korištenjem na svom uređaju pristaješ da razvojni programer ne odgovara za izravnu ili neizravnu štetu, gubitak podataka, kvarove uređaja, radnje poduzete na tvom GitHub računu tokenom koji si unio (uključujući issue kreirane slanjem odluka) ni za odluke donesene na temelju onoga što aplikacija prikazuje. Ti biraš dopuštenja i rok trajanja tokena te čuvaš svoj PIN: ako ga zaboraviš, spremljeni podaci ne mogu se povratiti i morat ćeš ponovno povezati GitHub.",
+  "approve": "Izričito prihvaćam odricanje od odgovornosti.",
+  "privacy": [
+    ["h", "1. Tko je odgovoran"],
+    ["p", "Cantierino je besplatna aplikacija otvorenog koda koju Marketto razvija neprofesionalno. Razvojni programer nema poslužitelje te ne prima niti pohranjuje podatke koje koristiš: obrada se odvija na tvom uređaju u isključivo osobne ili kućanske svrhe (čl. 2. st. 2. toč. (c) Uredbe (EU) 2016/679). Pitanja: github.com/Marketto/cantierino/issues."],
+    ["h", "2. Koji podaci i gdje"],
+    ["p", "Na uređaju, u pohrani preglednika, aplikacija sprema: GitHub tokene koje uneseš (jedan po vlasniku repozitorija) s rokom isteka, repozitorij i datoteku s podacima koje odabereš, popis repozitorija koje pratiš i kopiju zadnjih preuzetih podataka. Sve je to šifrirano (AES-GCM) ključem zaštićenim tvojim PIN-om i, ako ga uključiš, passkeyjem. Jezik, tema i privole spremaju se nešifrirano. Sve brišeš opcijom „Zaboravi sve” na stranici GitHub u Postavkama ili brisanjem podataka web-mjesta u pregledniku."],
+    ["h", "3. GitHub"],
+    ["p", "Aplikacija komunicira izravno iz tvog preglednika s api.github.com pomoću tvog tokena, bez posrednih poslužitelja. Čita popis repozitorija kojima token može pristupiti, datoteku s podacima, commitove, pull requestove i otvorene issueje. Piše samo kad to zatražiš: kreira issue u repozitoriju s podacima kad pošalješ odluku ili zahtjev za promjenu prioriteta. GitHub Inc. obrađuje te podatke prema vlastitoj obavijesti (GitHub General Privacy Statement)."],
+    ["h", "4. Passkey"],
+    ["p", "Ako uključiš otključavanje passkeyjem, ključ stvara i čuva tvoj uređaj ili upravitelj lozinki koji koristiš (na primjer Googleov, Appleov ili Microsoftov), prema njihovim pravilima. Aplikacija prima samo tajnu vrijednost kojom se otvaraju šifrirani podaci: nikada ne prima tvoj otisak prsta, lice ni kod uređaja."],
+    ["h", "5. Hosting"],
+    ["p", "Aplikacija je objavljena na GitHub Pagesu (GitHub Inc.), koji, kao i svako web-mjesto, prima tehničke podatke svakog zahtjeva (IP adresa, preglednik, datum i vrijeme). Nema analitike korištenja, oglasa ni kolačića."],
+    ["h", "6. Tvoja prava"],
+    ["p", "Ti nadzireš sve podatke: brišeš ih s uređaja kako je opisano u odjeljku 2. Token možeš opozvati u bilo kojem trenutku u postavkama svog GitHub računa. Issuei koje aplikacija kreira ostaju u tvom repozitoriju dok ih ne zatvoriš ili obrišeš na GitHubu. Za podatke koje obrađuje GitHub vrijede njegova obavijest i prava koja ti ona daje."]
+  ],
+  "terms": [
+    ["h", "1. Korištenje aplikacije"],
+    ["p", "Cantierino možeš slobodno koristiti u osobne svrhe. Kod je dostupan pod licencom MIT."],
+    ["h", "2. Tvoj GitHub račun"],
+    ["p", "Odgovoran si za tokene koje uneseš i za ono što oni dopuštaju. Preporučujemo tokene tipa fine-grained, ograničene na repozitorije koji su ti potrebni, s pravom pisanja samo za issuee i s rokom isteka. Korištenje GitHuba putem aplikacije i dalje podliježe GitHubovim Uvjetima korištenja. Aplikacija kreira issuee tek nakon tvoje potvrde."],
+    ["h", "3. Bez jamstva"],
+    ["p", "Aplikacija se pruža „takva kakva jest”. Razvojni programer ne jamči da je bez pogrešaka, da je uvijek dostupna, da je kompatibilna s budućim promjenama GitHuba ni da je prikladna za određenu svrhu. Prikazani podaci mogu biti nepotpuni ili zastarjeli."],
+    ["h", "4. Ograničenje odgovornosti"],
+    ["p", "U mjeri dopuštenoj zakonom, razvojni programer ne odgovara za štetu nastalu korištenjem aplikacije na tvom uređaju ili nemogućnošću njezina korištenja, uključujući gubitak podataka, zlouporabu tokena i radnje poduzete na tvom GitHub računu."],
+    ["h", "5. Izmjene"],
+    ["p", "Ovi se uvjeti mogu mijenjati s novim verzijama aplikacije: u tom ćemo te slučaju zamoliti da ih ponovno prihvatiš."]
+  ]
+}

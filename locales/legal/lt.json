@@ -1,0 +1,40 @@
+{
+  "title": "Cantierino privatumo pranešimas ir naudojimo sąlygos",
+  "updated": "Versija {v}",
+  "summary": [
+    "Cantierino skaito tavo GitHub saugyklas su tavo įvestu prieigos raktu. Kūrėjas niekada negauna ir nemato nei tavo prieigos rakto, nei duomenų.",
+    "Prieigos raktai ir duomenys lieka tik šiame įrenginyje, užšifruoti tavo PIN (arba passkey, jei jį įjungsi).",
+    "Programėlė bendrauja tik su GitHub. Kai išsiunti sprendimą ar pakeiti prioritetą, ji tavo vardu sukuria issue tavo saugykloje.",
+    "Programėlės paskyros nereikia, nėra reklamos, analitikos ar slapukų.",
+    "Programėle naudojiesi savo rizika: perskaityk toliau pateiktą atsakomybės apribojimą."
+  ],
+  "disclaimerTitle": "Atsakomybės apribojimas",
+  "disclaimer": "Programėlė teikiama nemokamai „tokia, kokia yra“, be jokių garantijų. Ją įdiegdamas ir naudodamas savo įrenginyje sutinki, kad kūrėjas neatsako už tiesioginę ar netiesioginę žalą, duomenų praradimą, įrenginio gedimus, veiksmus tavo GitHub paskyroje su tavo įvestu prieigos raktu (įskaitant issue, sukurtus siunčiant sprendimus) ar sprendimus, priimtus remiantis tuo, ką rodo programėlė. Prieigos rakto leidimus ir galiojimą pasirenki tu ir saugai savo PIN: jei jį pamirši, išsaugotų duomenų atkurti neįmanoma ir teks iš naujo prijungti GitHub.",
+  "approve": "Aiškiai sutinku su atsakomybės apribojimu.",
+  "privacy": [
+    ["h", "1. Kas atsakingas"],
+    ["p", "Cantierino yra nemokama atvirojo kodo programėlė, kurią neprofesionaliai kuria Marketto. Kūrėjas neturi serverių ir negauna bei nesaugo tavo naudojamų duomenų: duomenys tvarkomi tavo įrenginyje išimtinai asmeniniais ar namų ūkio tikslais (Reglamento (ES) 2016/679 2 straipsnio 2 dalies c punktas). Klausimai: github.com/Marketto/cantierino/issues."],
+    ["h", "2. Kokie duomenys ir kur"],
+    ["p", "Įrenginyje, naršyklės saugykloje, programėlė išsaugo: tavo įvestus GitHub prieigos raktus (po vieną kiekvienam saugyklų savininkui) su jų galiojimu, tavo pasirinktą duomenų saugyklą ir failą, sekamų saugyklų sąrašą ir paskutinių atsisiųstų duomenų kopiją. Visa tai užšifruota (AES-GCM) raktu, kurį saugo tavo PIN ir, jei įjungsi, passkey. Kalba, tema ir sutikimai saugomi neužšifruoti. Viską ištrini pasirinkęs „Pamiršti viską“ Nustatymų GitHub puslapyje arba išvalęs svetainės duomenis naršyklėje."],
+    ["h", "3. GitHub"],
+    ["p", "Programėlė bendrauja tiesiogiai iš tavo naršyklės su api.github.com naudodama tavo prieigos raktą, be tarpinių serverių. Ji skaito saugyklų, kurias prieigos raktas gali pasiekti, sąrašą, duomenų failą, commit, pull request ir atvirus issue. Rašo tik tau paprašius: sukuria issue duomenų saugykloje, kai išsiunti sprendimą ar prioriteto keitimo prašymą. GitHub Inc. šiuos duomenis tvarko pagal savo pranešimą (GitHub General Privacy Statement)."],
+    ["h", "4. Passkey"],
+    ["p", "Jei įjungsi atrakinimą su passkey, raktą sukuria ir saugo tavo įrenginys arba naudojama slaptažodžių tvarkyklė (pavyzdžiui, Google, Apple ar Microsoft) pagal jų taisykles. Programėlė gauna tik slaptą reikšmę, kuria atrakinami užšifruoti duomenys: ji niekada negauna tavo piršto atspaudo, veido ar įrenginio kodo."],
+    ["h", "5. Talpinimas"],
+    ["p", "Programėlė paskelbta GitHub Pages (GitHub Inc.), kuri, kaip ir bet kuri svetainė, gauna kiekvienos užklausos techninius duomenis (IP adresą, naršyklę, datą ir laiką). Naudojimo analitikos, reklamos ar slapukų nėra."],
+    ["h", "6. Tavo teisės"],
+    ["p", "Tu valdai visus duomenis: juos ištrini iš įrenginio, kaip aprašyta 2 skyriuje. Prieigos raktą gali bet kada atšaukti savo GitHub paskyros nustatymuose. Programėlės sukurti issue lieka tavo saugykloje, kol juos uždarysi ar ištrinsi GitHub. GitHub tvarkomiems duomenims taikomas jo paties pranešimas ir teisės, kurias jis tau suteikia."]
+  ],
+  "terms": [
+    ["h", "1. Programėlės naudojimas"],
+    ["p", "Cantierino gali laisvai naudoti asmeniniais tikslais. Kodas prieinamas pagal MIT licenciją."],
+    ["h", "2. Tavo GitHub paskyra"],
+    ["p", "Esi atsakingas už įvestus prieigos raktus ir tai, ką jie leidžia. Rekomenduojame fine-grained prieigos raktus, apribotus reikalingomis saugyklomis, su rašymo prieiga tik prie issue ir galiojimo pabaigos data. Naudojimui GitHub per programėlę ir toliau taikomos GitHub paslaugų teikimo sąlygos. Programėlė sukuria issue tik tau patvirtinus."],
+    ["h", "3. Jokių garantijų"],
+    ["p", "Programėlė teikiama „tokia, kokia yra“. Kūrėjas negarantuoja, kad ji be klaidų, visada prieinama, suderinama su būsimais GitHub pakeitimais ar tinkama konkrečiam tikslui. Rodomi duomenys gali būti neišsamūs ar pasenę."],
+    ["h", "4. Atsakomybės apribojimas"],
+    ["p", "Kiek leidžia įstatymai, kūrėjas neatsako už žalą, atsiradusią naudojant programėlę ar negalint ja naudotis tavo įrenginyje, įskaitant duomenų praradimą, netinkamą prieigos rakto naudojimą ir veiksmus tavo GitHub paskyroje."],
+    ["h", "5. Pakeitimai"],
+    ["p", "Šios sąlygos gali keistis išleidus naujas programėlės versijas: tokiu atveju paprašysime su jomis sutikti iš naujo."]
+  ]
+}

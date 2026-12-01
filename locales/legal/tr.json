@@ -1,0 +1,40 @@
+{
+  "title": "Cantierino gizlilik bildirimi ve kullanım koşulları",
+  "updated": "Sürüm {v}",
+  "summary": [
+    "Cantierino, girdiğin token ile GitHub depolarını okur. Geliştirici token'ını veya verilerini asla almaz ve görmez.",
+    "Token'lar ve veriler yalnızca bu cihazda, PIN'inle (veya açarsan bir passkey ile) şifrelenmiş olarak kalır.",
+    "Uygulama yalnızca GitHub ile konuşur. Bir karar gönderdiğinde veya bir önceliği değiştirdiğinde, senin adına deponda bir issue oluşturur.",
+    "Uygulama hesabı gerekmez; reklam, analitik veya çerez yoktur.",
+    "Uygulamayı kendi sorumluluğunda kullanırsın: aşağıdaki sorumluluk reddini oku."
+  ],
+  "disclaimerTitle": "Sorumluluk reddi",
+  "disclaimer": "Uygulama ücretsiz olarak, \"olduğu gibi\", hiçbir türde garanti verilmeksizin sunulur. Uygulamayı cihazına yükleyip kullanarak, geliştiricinin doğrudan veya dolaylı zararlardan, veri kaybından, cihaz arızalarından, girdiğin token ile GitHub hesabında yapılan işlemlerden (kararları gönderdiğinde oluşturulan issue'lar dahil) veya uygulamanın gösterdiklerine dayanarak verilen kararlardan sorumlu olmadığını kabul edersin. Token'ın izinlerini ve süre sonunu sen seçersin ve PIN'ini güvende tutarsın: unutursan kayıtlı veriler kurtarılamaz ve GitHub'ı yeniden bağlaman gerekir.",
+  "approve": "Sorumluluk reddini özellikle kabul ediyorum.",
+  "privacy": [
+    ["h", "1. Sorumlu kim"],
+    ["p", "Cantierino, Marketto tarafından profesyonel olmayan bir temelde geliştirilen ücretsiz ve açık kaynaklı bir uygulamadır. Geliştiricinin sunucusu yoktur ve kullandığın verileri almaz veya saklamaz: işleme tamamen cihazında, yalnızca kişisel veya ev içi amaçlarla gerçekleşir (AB 2016/679 sayılı Tüzüğün 2(2)(c) maddesi). Sorular: github.com/Marketto/cantierino/issues."],
+    ["h", "2. Hangi veriler ve nerede"],
+    ["p", "Cihazda, tarayıcının depolama alanında uygulama şunları kaydeder: girdiğin GitHub token'ları (her depo sahibi için bir tane) ve süre sonları, seçtiğin veri deposu ve dosyası, takip edilecek depoların listesi ve indirilen son verilerin bir kopyası. Bunların hepsi, PIN'inle ve açarsan bir passkey ile korunan bir anahtarla şifrelenir (AES-GCM). Dil, tema ve onaylar şifrelenmeden saklanır. Her şeyi, Ayarlar'daki GitHub sayfasında \"Her şeyi unut\" ile veya tarayıcıda sitenin verilerini temizleyerek silersin."],
+    ["h", "3. GitHub"],
+    ["p", "Uygulama, araya hiçbir sunucu girmeden, token'ını kullanarak doğrudan tarayıcından api.github.com ile konuşur. Token'ın erişebildiği depoların listesini, veri dosyasını, commit'leri, pull request'leri ve açık issue'ları okur. Yalnızca sen istediğinde yazar: bir karar veya öncelik değişikliği isteği gönderdiğinde veri deposunda bir issue oluşturur. GitHub Inc. bu verileri kendi bildirimi (GitHub Genel Gizlilik Beyanı) uyarınca işler."],
+    ["h", "4. Passkey"],
+    ["p", "Passkey ile kilit açmayı açarsan, anahtar cihazın veya kullandığın parola yöneticisi (örneğin Google, Apple veya Microsoft) tarafından, kendi kurallarına göre oluşturulur ve saklanır. Uygulama yalnızca şifrelenmiş verileri açmak için kullanılan gizli bir değer alır: parmak izini, yüzünü veya cihaz kodunu asla almaz."],
+    ["h", "5. Barındırma"],
+    ["p", "Uygulama, her web sitesi gibi her isteğin teknik verilerini (IP adresi, tarayıcı, tarih ve saat) alan GitHub Pages (GitHub Inc.) üzerinde yayımlanır. Kullanım analitiği, reklam veya çerez yoktur."],
+    ["h", "6. Hakların"],
+    ["p", "Tüm veriler senin kontrolündedir: 2. bölümde açıklandığı gibi onları cihazdan silersin. Bir token'ı istediğin zaman GitHub hesap ayarlarından iptal edebilirsin. Uygulamanın oluşturduğu issue'lar, GitHub'da kapatana veya silene kadar deponda kalır. GitHub tarafından işlenen veriler için kendi bildirimi ve size tanıdığı haklar geçerlidir."]
+  ],
+  "terms": [
+    ["h", "1. Uygulamayı kullanma"],
+    ["p", "Cantierino'yu kişisel amaçlarla özgürce kullanabilirsin. Kod MIT lisansı altında mevcuttur."],
+    ["h", "2. GitHub hesabın"],
+    ["p", "Girdiğin token'lardan ve onların izin verdiklerinden sen sorumlusun. İhtiyacın olan depolarla sınırlı, yalnızca issue'lara yazma erişimi olan ve süre sonu bulunan fine-grained token'lar öneririz. GitHub'ı uygulama üzerinden kullanmak, GitHub'ın Hizmet Şartları'na tabi olmaya devam eder. Uygulama issue'ları yalnızca sen onayladıktan sonra oluşturur."],
+    ["h", "3. Garanti yok"],
+    ["p", "Uygulama \"olduğu gibi\" sunulur. Geliştirici, uygulamanın hatasız, her zaman erişilebilir, GitHub'ın gelecekteki değişiklikleriyle uyumlu veya belirli bir amaca uygun olduğunu garanti etmez. Gösterilen veriler eksik veya güncel olmayabilir."],
+    ["h", "4. Sorumluluğun sınırlandırılması"],
+    ["p", "Yasaların izin verdiği ölçüde geliştirici, uygulamanın cihazında kullanılmasından veya kullanılamamasından doğan zararlardan, veri kaybı, bir token'ın kötüye kullanımı ve GitHub hesabında yapılan işlemler dahil, sorumlu değildir."],
+    ["h", "5. Değişiklikler"],
+    ["p", "Bu koşullar uygulamanın yeni sürümleriyle değişebilir: değişirse, onları yeniden kabul etmeni isteriz."]
+  ]
+}
