@@ -2,80 +2,39 @@
   "title": "Cantierino privacy notice and terms of use",
   "updated": "Version {v}",
   "summary": [
-    "The data you enter stays on this device: the developer does not receive or see it.",
-    "No account needed and no ads.",
-    "Anonymous usage statistics are optional and you can turn them off at any time in Settings.",
+    "Cantierino reads your GitHub repositories with the token you enter. The developer never receives or sees your token or your data.",
+    "Tokens and data stay only on this device, encrypted with your PIN (or with a passkey, if you turn it on).",
+    "The app talks only to GitHub. When you send a decision or change a priority, it creates an issue in your repository on your behalf.",
+    "No app account is needed, and there are no ads, analytics or cookies.",
     "You use the app at your own risk: read the disclaimer below."
   ],
   "disclaimerTitle": "Disclaimer",
-  "disclaimer": "The app is provided free of charge “as is”, without warranties of any kind. By installing and using it on your device you accept that the developer is not liable for direct or indirect damage, data loss, device malfunctions or decisions taken based on what the app shows. Back up important data with the export feature.",
-  "approve": "I specifically approve the disclaimer (Articles 1341 and 1342 of the Italian Civil Code).",
+  "disclaimer": "The app is provided free of charge \"as is\", without warranties of any kind. By installing and using it on your device you agree that the developer is not liable for direct or indirect damage, data loss, device malfunctions, actions taken on your GitHub account with the token you entered (including issues created when you send decisions) or decisions made based on what the app shows. You choose the token's permissions and expiry and you keep your PIN safe: if you forget it, the saved data cannot be recovered and you will have to connect GitHub again.",
+  "approve": "I specifically accept the disclaimer.",
   "privacy": [
-    [
-      "h",
-      "1. Who is responsible"
-    ],
-    [
-      "p",
-      "Cantierino is a free, open source app developed by Marketto on a non-professional basis. The developer does not receive or store the data you enter: processing takes place on your device for personal or household purposes (Art. 2(2)(c) of EU Regulation 2016/679). Questions: github.com/Marketto/cantierino/issues."
-    ],
-    [
-      "h",
-      "2. What data and where"
-    ],
-    [
-      "p",
-      "The data you enter and your settings (language, theme, consents) are saved only in the browser storage on this device. You delete them by clearing the site data in your browser or uninstalling the app."
-    ],
-    [
-      "h",
-      "3. External services"
-    ],
-    [
-      "p",
-      "The app is published on GitHub Pages (GitHub Inc.), which, like any website, receives the technical data of each request (IP address, browser, date and time). If you consent to statistics, the app sends GoatCounter only the name of anonymous events (e.g. “open”), with no cookies and no identifiers. [Add here every other service the app uses, for example the cloud chosen for saving.]"
-    ],
-    [
-      "h",
-      "4. Your rights"
-    ],
-    [
-      "p",
-      "You can withdraw consent to statistics at any time in Settings. For technical data processed by external services, their own privacy notices apply."
-    ]
+    ["h", "1. Who is responsible"],
+    ["p", "Cantierino is a free, open source app developed by Marketto on a non-professional basis. The developer has no servers and does not receive or store the data you use: processing happens on your device for purely personal or household purposes (Art. 2(2)(c) of EU Regulation 2016/679). Questions: github.com/Marketto/cantierino/issues."],
+    ["h", "2. What data and where"],
+    ["p", "On the device, in the browser's storage, the app saves: the GitHub tokens you enter (one per repository owner) with their expiry, the data repository and file you choose, the list of repositories to follow and a copy of the latest downloaded data. All of this is encrypted (AES-GCM) with a key protected by your PIN and, if you turn it on, by a passkey. Language, theme and consents are stored unencrypted. You delete everything with \"Forget everything\" on the GitHub page in Settings, or by clearing the site's data in the browser."],
+    ["h", "3. GitHub"],
+    ["p", "The app talks directly from your browser to api.github.com using your token, with no servers in between. It reads the list of repositories the token can access, the data file, commits, pull requests and open issues. It writes only when you ask: it creates an issue in the data repository when you send a decision or a priority change request. GitHub Inc. processes this data under its own notice (GitHub General Privacy Statement)."],
+    ["h", "4. Passkey"],
+    ["p", "If you turn on passkey unlock, the key is created and kept by your device or by the password manager you use (for example Google's, Apple's or Microsoft's), under their rules. The app only receives a secret value used to open the encrypted data: it never receives your fingerprint, face or device code."],
+    ["h", "5. Hosting"],
+    ["p", "The app is published on GitHub Pages (GitHub Inc.), which, like any website, receives the technical data of each request (IP address, browser, date and time). There are no usage analytics, ads or cookies."],
+    ["h", "6. Your rights"],
+    ["p", "You control all the data: you delete it from the device as described in section 2. You can revoke a token at any time from your GitHub account settings. Issues created by the app stay in your repository until you close or delete them on GitHub. For data processed by GitHub, its own notice and the rights it grants you apply."]
   ],
   "terms": [
-    [
-      "h",
-      "1. Using the app"
-    ],
-    [
-      "p",
-      "You may use Cantierino freely for personal purposes. The code is available under the MIT licence."
-    ],
-    [
-      "h",
-      "2. No warranty"
-    ],
-    [
-      "p",
-      "The app is provided “as is”. The developer does not guarantee that it is error-free, always available or fit for a particular purpose."
-    ],
-    [
-      "h",
-      "3. Limitation of liability"
-    ],
-    [
-      "p",
-      "To the extent permitted by law, the developer is not liable for damage arising from the use of, or inability to use, the app on your device, including data loss."
-    ],
-    [
-      "h",
-      "4. Changes"
-    ],
-    [
-      "p",
-      "These terms may change with new versions of the app: if so, we will ask you to accept them again."
-    ]
+    ["h", "1. Using the app"],
+    ["p", "You may use Cantierino freely for personal purposes. The code is available under the MIT license."],
+    ["h", "2. Your GitHub account"],
+    ["p", "You are responsible for the tokens you enter and what they allow. We recommend fine-grained tokens, limited to the repositories you need, with write access to issues only and an expiry date. Using GitHub through the app remains subject to GitHub's Terms of Service. The app creates issues only after you confirm."],
+    ["h", "3. No warranty"],
+    ["p", "The app is provided \"as is\". The developer does not guarantee that it is error-free, always available, compatible with future GitHub changes or fit for a particular purpose. The data shown may be incomplete or out of date."],
+    ["h", "4. Limitation of liability"],
+    ["p", "To the extent permitted by law, the developer is not liable for damage arising from using or being unable to use the app on your device, including data loss, misuse of a token and actions taken on your GitHub account."],
+    ["h", "5. Changes"],
+    ["p", "These terms may change with new versions of the app: if so, we will ask you to accept them again."]
   ]
 }
