@@ -4,6 +4,7 @@ import * as V from "./logic/vault.js";
 import { parseHub, projectsFromRepos } from "./logic/hub.js";
 import { tokenFor } from "./logic/gh.js";
 import * as gh from "./github.js";
+import { APP_VERSION } from "./version.js";
 
 const VKEY = "cantierino:vault", CKEY = "cantierino:cache", PREFIX = "cantierino:";
 const get = k => { try { return JSON.parse(localStorage.getItem(k)); } catch { return null; } };
@@ -56,7 +57,9 @@ let busy = null;
 export function refresh() { return (busy ||= doRefresh().finally(() => { busy = null; })); }
 async function doRefresh() {
   const sec = S.secrets, old = S.snap;
-  let hub = old?.hub ?? null, etag = old?.etag ?? null, sent = old?.sent ?? [];
+  // Copia letta da un'altra versione dell'app: si rilegge tutto il file (la vecchia versione può aver scartato campi nuovi).
+  const same = old?.v === APP_VERSION;
+  let hub = same ? old.hub : null, etag = same ? old.etag : null, sent = old?.sent ?? [];
   if (sec.data) {
     const token = tokenFor(sec.tokens, sec.data.repo);
     if (!token) throw new gh.GhError({ kind: "token" }, 0);
@@ -66,7 +69,7 @@ async function doRefresh() {
   } else hub = { projects: projectsFromRepos(sec.repos || []), updated: null };
   const since = new Date(Date.now() - 30 * 86400000).toISOString();
   const st = await gh.stats(sec.tokens, hub.projects.map(p => p.repo), since);
-  S.snap = { at: new Date().toISOString(), etag, hub, sent, ...st };
+  S.snap = { v: APP_VERSION, at: new Date().toISOString(), etag, hub, sent, ...st };
   put(CKEY, await V.sealWith(S.snap, S.dataKey));
   emit();
   return S.snap;
