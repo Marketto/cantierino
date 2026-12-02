@@ -2,6 +2,10 @@
 
 Una voce per versione, la più recente in alto. Ogni funzione visibile ha anche un passo nel wizard (`js/tour.js`).
 
+## 0.2.2
+- Corretto: le versioni nuove si attivano da sole quando apri l'app o ci rientri, senza doverla chiudere del tutto.
+- Corretto: la cache offline non salva più copie vecchie dei file.
+
 ## 0.2.1
 - Corretto: dopo un aggiornamento dell'app il file dati si rilegge da capo, così compaiono i campi nuovi (le spiegazioni delle decisioni).
 
