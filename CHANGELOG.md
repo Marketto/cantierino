@@ -2,6 +2,10 @@
 
 Una voce per versione, la più recente in alto. Ogni funzione visibile ha anche un passo nel wizard (`js/tour.js`).
 
+## 0.2.3
+- Corretto: se GitHub non dà le statistiche (limite di chiamate, lentezza) stato dei progetti e decisioni nuove si aggiornano lo stesso.
+- Al ritorno della rete i dati si aggiornano subito.
+
 ## 0.2.2
 - Corretto: le versioni nuove si attivano da sole quando apri l'app o ci rientri, senza doverla chiudere del tutto.
 - Corretto: la cache offline non salva più copie vecchie dei file.

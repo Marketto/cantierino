@@ -68,10 +68,14 @@ async function doRefresh() {
     sent = await gh.openDecisions(token, sec.data.repo).catch(() => sent);
   } else hub = { projects: projectsFromRepos(sec.repos || []), updated: null };
   const since = new Date(Date.now() - 30 * 86400000).toISOString();
-  const st = await gh.stats(sec.tokens, hub.projects.map(p => p.repo), since);
-  S.snap = { v: APP_VERSION, at: new Date().toISOString(), etag, hub, sent, ...st };
+  // Se le statistiche falliscono (limite, GitHub lento) stato e decisioni nuove si mostrano lo stesso, con le statistiche di prima.
+  let st, err = null;
+  try { st = await gh.stats(sec.tokens, hub.projects.map(p => p.repo), since); }
+  catch (e) { err = e; const { stats = {}, rate = null, unreachable = [], missingOwners = [], badTokens = [] } = old ?? {}; st = { stats, rate, unreachable, missingOwners, badTokens }; }
+  S.snap = { v: APP_VERSION, at: err ? (old?.at ?? new Date().toISOString()) : new Date().toISOString(), etag, hub, sent, ...st };
   put(CKEY, await V.sealWith(S.snap, S.dataKey));
   emit();
+  if (err) throw err;
   return S.snap;
 }
 

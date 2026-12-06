@@ -125,6 +125,7 @@ async function start() {
   update({ quiet: true });
   setInterval(() => { if (document.visibilityState === "visible") update({ quiet: true }); }, REFRESH_MS);
   document.addEventListener("visibilitychange", () => { if (document.visibilityState === "visible") update({ quiet: true }); });
+  addEventListener("online", () => update({ quiet: true })); // di nuovo in rete: dati freschi subito
 }
 setupUpdates(); // subito: una versione nuova già scaricata si attiva prima dello sblocco
 start();
