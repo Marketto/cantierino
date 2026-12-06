@@ -217,5 +217,13 @@
   "gh.pkOff": "Vingerafdruk of gezicht verwijderen",
   "gh.pkAdded": "Ontgrendelen met passkey staat aan.",
   "gh.pkRemoved": "Ontgrendelen met passkey verwijderd.",
-  "gh.lock": "Nu vergrendelen"
+  "gh.lock": "Nu vergrendelen",
+  "backup.title": "Reservekopie",
+  "backup.export": "Exporteren",
+  "backup.import": "Importeren",
+  "backup.note": "Het bestand bevat repo's, projecten en beslissingen: houd het privé. Het token zit er nooit in.",
+  "backup.done": "Instellingen geïmporteerd",
+  "backup.bad": "Dit bestand is geen Cantierino-reservekopie",
+  "tour.backup.t": "Reservekopie",
+  "tour.backup.p": "Via Instellingen › GitHub exporteer je instellingen en gegevens voor een ander apparaat. Het token blijft hier."
 }

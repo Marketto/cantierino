@@ -217,5 +217,13 @@
   "gh.pkOff": "Pašalinti piršto atspaudą ar veidą",
   "gh.pkAdded": "Atrakinimas su passkey įjungtas.",
   "gh.pkRemoved": "Atrakinimas su passkey pašalintas.",
-  "gh.lock": "Užrakinti dabar"
+  "gh.lock": "Užrakinti dabar",
+  "backup.title": "Atsarginė kopija",
+  "backup.export": "Eksportuoti",
+  "backup.import": "Importuoti",
+  "backup.note": "Faile yra saugyklos, projektai ir sprendimai: laikykite jį privačiai. Prieigos rakto jame niekada nėra.",
+  "backup.done": "Nustatymai importuoti",
+  "backup.bad": "Šis failas nėra Cantierino kopija",
+  "tour.backup.t": "Atsarginė kopija",
+  "tour.backup.p": "Nustatymai › GitHub eksportuosi nustatymus ir duomenis kitam įrenginiui. Prieigos raktas lieka čia."
 }

@@ -217,5 +217,13 @@
   "gh.pkOff": "Remove fingerprint or face",
   "gh.pkAdded": "Passkey unlock is on.",
   "gh.pkRemoved": "Passkey unlock removed.",
-  "gh.lock": "Lock now"
+  "gh.lock": "Lock now",
+  "backup.title": "Backup",
+  "backup.export": "Export",
+  "backup.import": "Import",
+  "backup.note": "The file contains repos, projects and decisions: keep it private. The token is never included.",
+  "backup.done": "Settings imported",
+  "backup.bad": "This file is not a Cantierino backup",
+  "tour.backup.t": "Backup",
+  "tour.backup.p": "In Settings › GitHub you can export settings and data for another device. The token stays here."
 }

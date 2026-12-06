@@ -217,5 +217,13 @@
   "gh.pkOff": "Ujjlenyomat vagy arc eltávolítása",
   "gh.pkAdded": "A passkey-es feloldás be van kapcsolva.",
   "gh.pkRemoved": "A passkey-es feloldás eltávolítva.",
-  "gh.lock": "Zárolás most"
+  "gh.lock": "Zárolás most",
+  "backup.title": "Biztonsági másolat",
+  "backup.export": "Exportálás",
+  "backup.import": "Importálás",
+  "backup.note": "A fájl tárolókat, projekteket és döntéseket tartalmaz: tartsd titokban. A token soha nincs benne.",
+  "backup.done": "Beállítások importálva",
+  "backup.bad": "Ez a fájl nem Cantierino-másolat",
+  "tour.backup.t": "Biztonsági másolat",
+  "tour.backup.p": "A Beállítások › GitHub alatt exportálhatod a beállításokat és adatokat egy másik eszközre. A token itt marad."
 }

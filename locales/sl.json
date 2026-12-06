@@ -217,5 +217,13 @@
   "gh.pkOff": "Odstrani prstni odtis ali obraz",
   "gh.pkAdded": "Odklepanje s passkey je vklopljeno.",
   "gh.pkRemoved": "Odklepanje s passkey odstranjeno.",
-  "gh.lock": "Zakleni zdaj"
+  "gh.lock": "Zakleni zdaj",
+  "backup.title": "Varnostna kopija",
+  "backup.export": "Izvozi",
+  "backup.import": "Uvozi",
+  "backup.note": "Datoteka vsebuje repozitorije, projekte in odločitve: hrani jo zasebno. Žetona v njej ni nikoli.",
+  "backup.done": "Nastavitve uvožene",
+  "backup.bad": "Ta datoteka ni kopija Cantierina",
+  "tour.backup.t": "Varnostna kopija",
+  "tour.backup.p": "V Nastavitve › GitHub izvoziš nastavitve in podatke za drugo napravo. Žeton ostane tukaj."
 }

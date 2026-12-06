@@ -217,5 +217,13 @@
   "gh.pkOff": "Fingerabdruck oder Gesicht entfernen",
   "gh.pkAdded": "Entsperren per Passkey ist aktiv.",
   "gh.pkRemoved": "Entsperren per Passkey entfernt.",
-  "gh.lock": "Jetzt sperren"
+  "gh.lock": "Jetzt sperren",
+  "backup.title": "Sicherungskopie",
+  "backup.export": "Exportieren",
+  "backup.import": "Importieren",
+  "backup.note": "Die Datei enthält Repos, Projekte und Entscheidungen: halte sie privat. Das Token ist nie enthalten.",
+  "backup.done": "Einstellungen importiert",
+  "backup.bad": "Diese Datei ist keine Cantierino-Sicherung",
+  "tour.backup.t": "Sicherungskopie",
+  "tour.backup.p": "Unter Einstellungen › GitHub exportierst du Einstellungen und Daten für ein anderes Gerät. Das Token bleibt hier."
 }

@@ -217,5 +217,13 @@
   "gh.pkOff": "Neħħi s-swaba' jew il-wiċċ",
   "gh.pkAdded": "Il-ftuħ bil-passkey huwa mixgħul.",
   "gh.pkRemoved": "Il-ftuħ bil-passkey tneħħa.",
-  "gh.lock": "Agħlaq issa"
+  "gh.lock": "Agħlaq issa",
+  "backup.title": "Kopja ta' riżerva",
+  "backup.export": "Esporta",
+  "backup.import": "Importa",
+  "backup.note": "Il-fajl fih repożitorji, proġetti u deċiżjonijiet: żommu privat. It-token qatt ma jkun fih.",
+  "backup.done": "Settings importati",
+  "backup.bad": "Dan il-fajl mhuwiex kopja ta' Cantierino",
+  "tour.backup.t": "Kopja ta' riżerva",
+  "tour.backup.p": "F'Settings › GitHub tesporta s-settings u d-data għal apparat ieħor. It-token jibqa' hawn."
 }

@@ -217,5 +217,13 @@
   "gh.pkOff": "Retirer l'empreinte ou le visage",
   "gh.pkAdded": "Le déverrouillage par passkey est activé.",
   "gh.pkRemoved": "Déverrouillage par passkey retiré.",
-  "gh.lock": "Verrouiller maintenant"
+  "gh.lock": "Verrouiller maintenant",
+  "backup.title": "Sauvegarde",
+  "backup.export": "Exporter",
+  "backup.import": "Importer",
+  "backup.note": "Le fichier contient dépôts, projets et décisions : garde-le privé. Le jeton n'y est jamais.",
+  "backup.done": "Réglages importés",
+  "backup.bad": "Ce fichier n'est pas une sauvegarde de Cantierino",
+  "tour.backup.t": "Sauvegarde",
+  "tour.backup.p": "Dans Réglages › GitHub, tu exportes réglages et données pour un autre appareil. Le jeton reste ici."
 }

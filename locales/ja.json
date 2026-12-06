@@ -217,5 +217,13 @@
   "gh.pkOff": "指紋または顔を削除",
   "gh.pkAdded": "パスキーでのロック解除がオンです。",
   "gh.pkRemoved": "パスキーでのロック解除を削除しました。",
-  "gh.lock": "今すぐロック"
+  "gh.lock": "今すぐロック",
+  "backup.title": "バックアップ",
+  "backup.export": "書き出す",
+  "backup.import": "読み込む",
+  "backup.note": "ファイルにはリポジトリ、プロジェクト、決定が含まれます。非公開にしてください。トークンは含まれません。",
+  "backup.done": "設定を読み込みました",
+  "backup.bad": "このファイルは Cantierino のバックアップではありません",
+  "tour.backup.t": "バックアップ",
+  "tour.backup.p": "設定 › GitHub から、設定とデータを別の端末用に書き出せます。トークンはここに残ります。"
 }

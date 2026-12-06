@@ -217,5 +217,13 @@
   "gh.pkOff": "지문이나 얼굴 삭제",
   "gh.pkAdded": "패스키 잠금 해제가 켜져 있어요.",
   "gh.pkRemoved": "패스키 잠금 해제를 삭제했어요.",
-  "gh.lock": "지금 잠그기"
+  "gh.lock": "지금 잠그기",
+  "backup.title": "백업",
+  "backup.export": "내보내기",
+  "backup.import": "가져오기",
+  "backup.note": "파일에는 저장소, 프로젝트, 결정이 들어 있습니다. 비공개로 보관하세요. 토큰은 절대 포함되지 않습니다.",
+  "backup.done": "설정을 가져왔습니다",
+  "backup.bad": "이 파일은 Cantierino 백업이 아닙니다",
+  "tour.backup.t": "백업",
+  "tour.backup.p": "설정 › GitHub에서 다른 기기용으로 설정과 데이터를 내보낼 수 있습니다. 토큰은 여기에 남습니다."
 }

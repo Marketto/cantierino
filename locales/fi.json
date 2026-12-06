@@ -217,5 +217,13 @@
   "gh.pkOff": "Poista sormenjälki tai kasvot",
   "gh.pkAdded": "Avaaminen passkeyllä on käytössä.",
   "gh.pkRemoved": "Avaaminen passkeyllä poistettu.",
-  "gh.lock": "Lukitse nyt"
+  "gh.lock": "Lukitse nyt",
+  "backup.title": "Varmuuskopio",
+  "backup.export": "Vie",
+  "backup.import": "Tuo",
+  "backup.note": "Tiedosto sisältää repot, projektit ja päätökset: pidä se yksityisenä. Tunnus ei ole koskaan mukana.",
+  "backup.done": "Asetukset tuotu",
+  "backup.bad": "Tämä tiedosto ei ole Cantierinon varmuuskopio",
+  "tour.backup.t": "Varmuuskopio",
+  "tour.backup.p": "Kohdasta Asetukset › GitHub viet asetukset ja tiedot toiselle laitteelle. Tunnus jää tänne."
 }

@@ -217,5 +217,13 @@
   "gh.pkOff": "Elimina l'empremta o la cara",
   "gh.pkAdded": "El desbloqueig amb passkey està activat.",
   "gh.pkRemoved": "Desbloqueig amb passkey eliminat.",
-  "gh.lock": "Bloqueja ara"
+  "gh.lock": "Bloqueja ara",
+  "backup.title": "Còpia de seguretat",
+  "backup.export": "Exporta",
+  "backup.import": "Importa",
+  "backup.note": "El fitxer conté repositoris, projectes i decisions: guarda'l en privat. El token no hi és mai.",
+  "backup.done": "Configuració importada",
+  "backup.bad": "Aquest fitxer no és una còpia de Cantierino",
+  "tour.backup.t": "Còpia de seguretat",
+  "tour.backup.p": "A Configuració › GitHub exportes la configuració i les dades per a un altre dispositiu. El token es queda aquí."
 }

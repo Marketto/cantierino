@@ -217,5 +217,13 @@
   "gh.pkOff": "Fjarlægja fingrafar eða andlit",
   "gh.pkAdded": "Aflæsing með passkey er í gangi.",
   "gh.pkRemoved": "Aflæsing með passkey fjarlægð.",
-  "gh.lock": "Læsa núna"
+  "gh.lock": "Læsa núna",
+  "backup.title": "Afrit",
+  "backup.export": "Flytja út",
+  "backup.import": "Flytja inn",
+  "backup.note": "Skráin inniheldur geymslur, verkefni og ákvarðanir: haltu henni leyndri. Tókinn er aldrei með.",
+  "backup.done": "Stillingar fluttar inn",
+  "backup.bad": "Þessi skrá er ekki afrit af Cantierino",
+  "tour.backup.t": "Afrit",
+  "tour.backup.p": "Í Stillingar › GitHub flytur þú út stillingar og gögn fyrir annað tæki. Tókinn verður eftir hér."
 }

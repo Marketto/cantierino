@@ -60,7 +60,7 @@ const layout = () => {
 
 async function audit(page, where) {
   for (const p of await page.evaluate(layout)) add(`${where}: ${p}`.replace(/@\d+px/, ""), `${where} · ${p}`);
-  await page.addScriptTag({ content: AXE });
+  await page.evaluate(AXE); // evaluate non passa dalla CSP della pagina (addScriptTag sì)
   const res = await page.evaluate(async () => (await axe.run(document, { runOnly: { type: "tag", values: ["wcag2a", "wcag2aa", "wcag21a", "wcag21aa", "wcag22aa"] } })).violations
     .map(v => ({ id: v.id, n: v.nodes.length, t: v.nodes[0]?.target?.join(" ") })));
   for (const v of res) add(`axe ${v.id} ${where.split("@")[0]}`, `${where} · axe ${v.id} (${v.n}): ${v.t}`);
@@ -80,6 +80,7 @@ for (const run of RUNS) {
   await routeGitHub(ctx); // GitHub finto: dati inventati, nessuna rete
   const page = await ctx.newPage();
   const errors = []; page.on("pageerror", e => errors.push(e.message));
+  page.on("console", m => { if (/Content Security Policy/.test(m.text())) errors.push(m.text()); }); // R-SEC-01: niente bloccato dalla CSP
   await page.goto(URL0); await page.waitForTimeout(600);
   const shot = async name => { if (SHOTS) await page.screenshot({ path: `${SHOTS}/${name}-${theme}-${w}.png` }); };
   const full = w === 390; // i passi del primo avvio si controllano a 390 px in ogni tema

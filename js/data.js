@@ -5,6 +5,7 @@ import { parseHub, projectsFromRepos } from "./logic/hub.js";
 import { tokenFor } from "./logic/gh.js";
 import * as gh from "./github.js";
 import { APP_VERSION } from "./version.js";
+import { makeBackup, readBackup, applySettings } from "./logic/backup.js";
 
 const VKEY = "cantierino:vault", CKEY = "cantierino:cache", PREFIX = "cantierino:";
 const get = k => { try { return JSON.parse(localStorage.getItem(k)); } catch { return null; } };
@@ -81,3 +82,13 @@ async function doRefresh() {
 
 /** Segna una decisione come inviata subito, senza aspettare il prossimo aggiornamento. */
 export function markSent(title) { if (S.snap) { S.snap = { ...S.snap, sent: [...S.snap.sent, title] }; emit(); } }
+
+/** R-DATI-04: copia di impostazioni e istantanea, mai i token. */
+export const exportBackup = () => makeBackup(APP_VERSION, S.secrets, S.snap);
+/** Importa una copia: tiene i token di questo dispositivo, mostra subito l'istantanea, poi si aggiorna. */
+export async function importBackup(text) {
+  const b = readBackup(text);
+  await setSecrets(applySettings(S.secrets, b.settings));
+  if (b.snap) { S.snap = { ...b.snap, v: null, etag: null }; put(CKEY, await V.sealWith(S.snap, S.dataKey)); emit(); }
+  return b;
+}

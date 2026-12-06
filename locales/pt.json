@@ -217,5 +217,13 @@
   "gh.pkOff": "Remover impressão digital ou rosto",
   "gh.pkAdded": "O desbloqueio com passkey está ativo.",
   "gh.pkRemoved": "Desbloqueio com passkey removido.",
-  "gh.lock": "Bloquear agora"
+  "gh.lock": "Bloquear agora",
+  "backup.title": "Cópia de segurança",
+  "backup.export": "Exportar",
+  "backup.import": "Importar",
+  "backup.note": "O ficheiro contém repositórios, projetos e decisões: mantém-no privado. O token nunca é incluído.",
+  "backup.done": "Definições importadas",
+  "backup.bad": "Este ficheiro não é uma cópia do Cantierino",
+  "tour.backup.t": "Cópia de segurança",
+  "tour.backup.p": "Em Definições › GitHub exportas definições e dados para outro dispositivo. O token fica aqui."
 }

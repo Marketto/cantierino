@@ -217,5 +217,13 @@
   "gh.pkOff": "移除指纹或面容",
   "gh.pkAdded": "通行密钥解锁已开启。",
   "gh.pkRemoved": "通行密钥解锁已移除。",
-  "gh.lock": "立即锁定"
+  "gh.lock": "立即锁定",
+  "backup.title": "备份",
+  "backup.export": "导出",
+  "backup.import": "导入",
+  "backup.note": "文件包含仓库、项目和决定：请妥善保密。令牌永远不会包含在内。",
+  "backup.done": "设置已导入",
+  "backup.bad": "此文件不是 Cantierino 备份",
+  "tour.backup.t": "备份",
+  "tour.backup.p": "在 设置 › GitHub 中可以为其他设备导出设置和数据。令牌留在这里。"
 }

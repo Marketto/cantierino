@@ -217,5 +217,13 @@
   "gh.pkOff": "Parmak izini veya yüzü kaldır",
   "gh.pkAdded": "Passkey ile kilit açma etkin.",
   "gh.pkRemoved": "Passkey ile kilit açma kaldırıldı.",
-  "gh.lock": "Şimdi kilitle"
+  "gh.lock": "Şimdi kilitle",
+  "backup.title": "Yedek",
+  "backup.export": "Dışa aktar",
+  "backup.import": "İçe aktar",
+  "backup.note": "Dosya depoları, projeleri ve kararları içerir: gizli tut. Belirteç asla dahil edilmez.",
+  "backup.done": "Ayarlar içe aktarıldı",
+  "backup.bad": "Bu dosya bir Cantierino yedeği değil",
+  "tour.backup.t": "Yedek",
+  "tour.backup.p": "Ayarlar › GitHub bölümünden ayarları ve verileri başka bir cihaz için dışa aktarırsın. Belirteç burada kalır."
 }

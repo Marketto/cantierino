@@ -217,5 +217,13 @@
   "gh.pkOff": "Ta bort fingeravtryck eller ansikte",
   "gh.pkAdded": "Upplåsning med passkey är på.",
   "gh.pkRemoved": "Upplåsning med passkey är borttagen.",
-  "gh.lock": "Lås nu"
+  "gh.lock": "Lås nu",
+  "backup.title": "Säkerhetskopia",
+  "backup.export": "Exportera",
+  "backup.import": "Importera",
+  "backup.note": "Filen innehåller repon, projekt och beslut: håll den privat. Token finns aldrig med.",
+  "backup.done": "Inställningar importerade",
+  "backup.bad": "Den här filen är inte en Cantierino-säkerhetskopia",
+  "tour.backup.t": "Säkerhetskopia",
+  "tour.backup.p": "Under Inställningar › GitHub exporterar du inställningar och data till en annan enhet. Token stannar här."
 }

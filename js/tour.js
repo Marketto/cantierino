@@ -9,6 +9,7 @@ export const STEPS = [
   { id: "mascot", v: "0.1.0", sel: "#mascot" },
   { id: "tabs", v: "0.1.0", sel: "#tabs" },
   { id: "tools", v: "0.1.0", sel: ".tools" },
+  { id: "backup", v: "0.3.0", sel: "#settingsBtn" },
   { id: "end", v: "0.1.0" },
 ];
 const KEY = "cantierino:tourSeen";

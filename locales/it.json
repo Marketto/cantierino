@@ -217,5 +217,13 @@
   "gh.pkOff": "Togli impronta o volto",
   "gh.pkAdded": "Sblocco con passkey attivo.",
   "gh.pkRemoved": "Sblocco con passkey tolto.",
-  "gh.lock": "Blocca ora"
+  "gh.lock": "Blocca ora",
+  "backup.title": "Copia di sicurezza",
+  "backup.export": "Esporta",
+  "backup.import": "Importa",
+  "backup.note": "Il file contiene repo, progetti e decisioni: tienilo privato. Il token non c'è mai.",
+  "backup.done": "Impostazioni importate",
+  "backup.bad": "Questo file non è una copia di Cantierino",
+  "tour.backup.t": "Copia di sicurezza",
+  "tour.backup.p": "Da Impostazioni › GitHub esporti impostazioni e dati per un altro dispositivo. Il token resta qui."
 }

@@ -217,5 +217,13 @@
   "gh.pkOff": "Noņemt pirksta nospiedumu vai seju",
   "gh.pkAdded": "Atslēgšana ar passkey ir ieslēgta.",
   "gh.pkRemoved": "Atslēgšana ar passkey noņemta.",
-  "gh.lock": "Aizslēgt tagad"
+  "gh.lock": "Aizslēgt tagad",
+  "backup.title": "Rezerves kopija",
+  "backup.export": "Eksportēt",
+  "backup.import": "Importēt",
+  "backup.note": "Failā ir repozitoriji, projekti un lēmumi: glabā to privāti. Tokena tajā nekad nav.",
+  "backup.done": "Iestatījumi importēti",
+  "backup.bad": "Šis fails nav Cantierino kopija",
+  "tour.backup.t": "Rezerves kopija",
+  "tour.backup.p": "Iestatījumi › GitHub vari eksportēt iestatījumus un datus citai ierīcei. Tokens paliek šeit."
 }

@@ -217,5 +217,13 @@
   "gh.pkOff": "Odebrat otisk prstu nebo obličej",
   "gh.pkAdded": "Odemykání přes passkey je zapnuto.",
   "gh.pkRemoved": "Odemykání přes passkey odebráno.",
-  "gh.lock": "Zamknout hned"
+  "gh.lock": "Zamknout hned",
+  "backup.title": "Záloha",
+  "backup.export": "Exportovat",
+  "backup.import": "Importovat",
+  "backup.note": "Soubor obsahuje repozitáře, projekty a rozhodnutí: uchovejte ho v soukromí. Token v něm nikdy není.",
+  "backup.done": "Nastavení importováno",
+  "backup.bad": "Tento soubor není záloha Cantierina",
+  "tour.backup.t": "Záloha",
+  "tour.backup.p": "V Nastavení › GitHub exportuješ nastavení a data pro jiné zařízení. Token zůstává tady."
 }

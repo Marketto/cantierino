@@ -217,5 +217,13 @@
   "gh.pkOff": "Elimină amprenta sau fața",
   "gh.pkAdded": "Deblocarea cu passkey este activată.",
   "gh.pkRemoved": "Deblocarea cu passkey a fost eliminată.",
-  "gh.lock": "Blochează acum"
+  "gh.lock": "Blochează acum",
+  "backup.title": "Copie de rezervă",
+  "backup.export": "Exportă",
+  "backup.import": "Importă",
+  "backup.note": "Fișierul conține depozite, proiecte și decizii: păstrează-l privat. Tokenul nu este inclus niciodată.",
+  "backup.done": "Setări importate",
+  "backup.bad": "Acest fișier nu este o copie Cantierino",
+  "tour.backup.t": "Copie de rezervă",
+  "tour.backup.p": "Din Setări › GitHub exporți setări și date pentru alt dispozitiv. Tokenul rămâne aici."
 }

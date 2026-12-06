@@ -217,5 +217,13 @@
   "gh.pkOff": "Bain méarloirg nó aghaidh",
   "gh.pkAdded": "Tá díghlasáil passkey ar siúl.",
   "gh.pkRemoved": "Baineadh an díghlasáil passkey.",
-  "gh.lock": "Glasáil anois"
+  "gh.lock": "Glasáil anois",
+  "backup.title": "Cúltaca",
+  "backup.export": "Easpórtáil",
+  "backup.import": "Iompórtáil",
+  "backup.note": "Tá stórais, tionscadail agus cinntí sa chomhad: coinnigh príobháideach é. Ní bhíonn an comhartha ann riamh.",
+  "backup.done": "Socruithe iompórtáilte",
+  "backup.bad": "Ní cúltaca Cantierino é an comhad seo",
+  "tour.backup.t": "Cúltaca",
+  "tour.backup.p": "In Socruithe › GitHub easpórtálann tú socruithe agus sonraí do ghléas eile. Fanann an comhartha anseo."
 }

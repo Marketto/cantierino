@@ -54,6 +54,10 @@ export function showGitHub({ onChanged, onLock }) {
       <div class="btns start"><button type="button" class="btn soft" id="pinBtn">${esc(t("gh.changePin"))}</button>
         <button type="button" class="btn soft" id="pkBtn" hidden>${ic("flag")}${esc(t(data.hasPasskey() ? "gh.pkOff" : "gh.pkOn"))}</button>
         <button type="button" class="btn soft" id="lockBtn">${esc(t("gh.lock"))}</button></div></fieldset>
+    <fieldset class="field"><legend>${esc(t("backup.title"))}</legend><p class="note">${esc(t("backup.note"))}</p>
+      <div class="btns start"><button type="button" class="btn soft" id="bkExport">${ic("install")}${esc(t("backup.export"))}</button>
+        <button type="button" class="btn soft" id="bkImport">${ic("folder")}${esc(t("backup.import"))}</button></div>
+      <input type="file" id="bkFile" accept="application/json,.json" hidden></fieldset>
     <button type="button" class="btn danger js" id="forget">${ic("trash")}${esc(t("forget.button"))}</button><p class="note">${esc(t("forget.note"))}</p></form>`;
   const $ = s => d.querySelector(s);
   d.querySelectorAll("[data-w]").forEach(e => { e.style.width = e.dataset.w + "%"; });
@@ -84,6 +88,17 @@ export function showGitHub({ onChanged, onLock }) {
     if (data.hasPasskey()) { data.removePasskey(); toast(t("gh.pkRemoved")); d.close(); return; }
     try { const k = await register(t("app.name")); await data.setPasskey(k.id, k.key); toast(t("gh.pkAdded")); d.close(); }
     catch { toast(t("conn.pkFail")); }
+  };
+  $("#bkExport").onclick = () => {
+    const url = URL.createObjectURL(new Blob([data.exportBackup()], { type: "application/json" }));
+    const a = document.createElement("a"); a.href = url; a.download = `cantierino-${localDay()}.json`; a.click();
+    setTimeout(() => URL.revokeObjectURL(url), 1000);
+  };
+  $("#bkImport").onclick = () => $("#bkFile").click();
+  $("#bkFile").onchange = async e => {
+    const f = e.target.files?.[0]; if (!f) return;
+    try { await data.importBackup(await f.text()); toast(t("backup.done")); d.close(); onChanged?.(); }
+    catch { toast(t("backup.bad")); }
   };
   $("#lockBtn").onclick = () => { d.close(); onLock?.(); };
   armed($("#forget"), t("forget.confirm"), () => { data.forgetAll(); location.reload(); });

@@ -217,5 +217,13 @@
   "gh.pkOff": "Fanger oder Gesiicht ewechhuelen",
   "gh.pkAdded": "D'Entspären mam Passkey ass un.",
   "gh.pkRemoved": "D'Entspären mam Passkey gouf ewechgeholl.",
-  "gh.lock": "Elo spären"
+  "gh.lock": "Elo spären",
+  "backup.title": "Sécherheetskopie",
+  "backup.export": "Exportéieren",
+  "backup.import": "Importéieren",
+  "backup.note": "De Fichier enthält Repos, Projeten an Entscheedungen: halt en privat. Den Token ass ni dran.",
+  "backup.done": "Astellungen importéiert",
+  "backup.bad": "Dëse Fichier ass keng Cantierino-Kopie",
+  "tour.backup.t": "Sécherheetskopie",
+  "tour.backup.p": "An Astellungen › GitHub exportéiers du Astellungen an Daten fir en anert Gerät. Den Token bleift hei."
 }

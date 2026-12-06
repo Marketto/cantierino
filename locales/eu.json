@@ -217,5 +217,13 @@
   "gh.pkOff": "Kendu hatz-marka edo aurpegia",
   "gh.pkAdded": "Passkey bidezko desblokeoa aktibatuta dago.",
   "gh.pkRemoved": "Passkey bidezko desblokeoa kendu da.",
-  "gh.lock": "Blokeatu orain"
+  "gh.lock": "Blokeatu orain",
+  "backup.title": "Segurtasun-kopia",
+  "backup.export": "Esportatu",
+  "backup.import": "Inportatu",
+  "backup.note": "Fitxategiak biltegiak, proiektuak eta erabakiak ditu: gorde pribatuan. Tokena ez dago inoiz.",
+  "backup.done": "Ezarpenak inportatuta",
+  "backup.bad": "Fitxategi hau ez da Cantierinoren kopia bat",
+  "tour.backup.t": "Segurtasun-kopia",
+  "tour.backup.p": "Ezarpenak › GitHub atalean ezarpenak eta datuak esportatzen dituzu beste gailu baterako. Tokena hemen geratzen da."
 }

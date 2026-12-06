@@ -217,5 +217,13 @@
   "gh.pkOff": "Eemalda sõrmejälg või nägu",
   "gh.pkAdded": "Avamine passkey'ga on sisse lülitatud.",
   "gh.pkRemoved": "Avamine passkey'ga eemaldatud.",
-  "gh.lock": "Lukusta kohe"
+  "gh.lock": "Lukusta kohe",
+  "backup.title": "Varukoopia",
+  "backup.export": "Ekspordi",
+  "backup.import": "Impordi",
+  "backup.note": "Fail sisaldab hoidlaid, projekte ja otsuseid: hoia see privaatsena. Tokenit selles kunagi pole.",
+  "backup.done": "Seaded imporditud",
+  "backup.bad": "See fail ei ole Cantierino varukoopia",
+  "tour.backup.t": "Varukoopia",
+  "tour.backup.p": "Seaded › GitHub alt ekspordid seaded ja andmed teise seadme jaoks. Token jääb siia."
 }

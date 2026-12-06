@@ -217,5 +217,13 @@
   "gh.pkOff": "Hiq gjurmën e gishtit ose fytyrën",
   "gh.pkAdded": "Zhbllokimi me passkey është aktiv.",
   "gh.pkRemoved": "Zhbllokimi me passkey u hoq.",
-  "gh.lock": "Kyç tani"
+  "gh.lock": "Kyç tani",
+  "backup.title": "Kopje rezervë",
+  "backup.export": "Eksporto",
+  "backup.import": "Importo",
+  "backup.note": "Skedari përmban depo, projekte dhe vendime: mbaje privat. Tokeni nuk përfshihet kurrë.",
+  "backup.done": "Cilësimet u importuan",
+  "backup.bad": "Ky skedar nuk është kopje e Cantierino",
+  "tour.backup.t": "Kopje rezervë",
+  "tour.backup.p": "Te Cilësimet › GitHub eksporton cilësimet dhe të dhënat për një pajisje tjetër. Tokeni mbetet këtu."
 }

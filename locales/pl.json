@@ -217,5 +217,13 @@
   "gh.pkOff": "Usuń odcisk palca lub twarz",
   "gh.pkAdded": "Odblokowanie passkey jest włączone.",
   "gh.pkRemoved": "Odblokowanie passkey usunięte.",
-  "gh.lock": "Zablokuj teraz"
+  "gh.lock": "Zablokuj teraz",
+  "backup.title": "Kopia zapasowa",
+  "backup.export": "Eksportuj",
+  "backup.import": "Importuj",
+  "backup.note": "Plik zawiera repozytoria, projekty i decyzje: zachowaj go dla siebie. Tokenu nigdy w nim nie ma.",
+  "backup.done": "Ustawienia zaimportowane",
+  "backup.bad": "Ten plik nie jest kopią Cantierino",
+  "tour.backup.t": "Kopia zapasowa",
+  "tour.backup.p": "W Ustawienia › GitHub wyeksportujesz ustawienia i dane na inne urządzenie. Token zostaje tutaj."
 }
