@@ -2,6 +2,9 @@
 
 Una voce per versione, la più recente in alto. Ogni funzione visibile ha anche un passo nel wizard (`js/tour.js`).
 
+## 0.3.1
+- Icona nuova sul modello di Ottoteca: mascotte centrata sugli occhi, rifinita (contorno, ombre, lucido), gradiente pastello.
+
 ## 0.3.0
 - Copia di sicurezza: in Impostazioni › GitHub esporti e importi impostazioni e dati (mai il token), per esempio per passare a un altro telefono.
 - Sicurezza: Content Security Policy, l'app può parlare solo con GitHub.
