@@ -10,7 +10,8 @@ Specifiche di quest'app:
 1. Scelte fatte alla creazione (mascotte, musica, cloud, statistiche) in `js/config.js`: cambiale lì.
 2. Prima i requisiti (`docs/REQUISITI.md`), poi il codice. Lavoro in sospeso in `docs/TODO.md`.
    Modifiche dell'interfaccia e funzioni nuove: prima la pagina di proposte da scegliere (skill `proposte`, archivio in `docs/proposte/`).
-3. Consegna = `npm test` + `npm run check` verdi, commit e push su `main` (skill `rilascio`).
+3. **Pulizia**: file temporanei, report, schermate e copie di prova li cancella a fine attività chi li ha creati (agente, skill, strumento, test), quando non servono più; restano solo gli archivi voluti (es. `docs/proposte/`).
+4. Consegna = `npm test` + `npm run check` verdi, commit e push su `main` (skill `rilascio`).
 
 ## Router
 | Se la richiesta parla di… | Skill | Agente | Modello · effort |
